@@ -1,0 +1,375 @@
+{
+ "updated": "2026-12-25",
+ "places": [
+  {
+   "id": "nyhavn",
+   "name": "Nyhavn",
+   "city": "København",
+   "status": "ready",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/nyhavn-n-00.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-n-01.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-n-02.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-n-03.webp",
+       "dawn"
+      ],
+      [
+       "img/nyhavn-n-04.webp",
+       "dawn"
+      ],
+      [
+       "img/nyhavn-n-05.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-n-06.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-n-07.webp",
+       "morning"
+      ],
+      [
+       "img/nyhavn-n-08.webp",
+       "morning"
+      ],
+      [
+       "img/nyhavn-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/nyhavn-n-10.webp",
+       "afternoon"
+      ],
+      [
+       "img/nyhavn-n-11.webp",
+       "afternoon"
+      ],
+      [
+       "img/nyhavn-n-12.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-n-13.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/nyhavn-n-15.webp",
+       "dusk"
+      ],
+      [
+       "img/nyhavn-n-16.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-n-17.webp",
+       "night"
+      ]
+     ],
+     "start": 10,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn.heic",
+     "mb": 85
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/nyhavn-jul-00.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-jul-01.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-jul-02.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-jul-03.webp",
+       "dawn"
+      ],
+      [
+       "img/nyhavn-jul-04.webp",
+       "dawn"
+      ],
+      [
+       "img/nyhavn-jul-05.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-jul-06.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-jul-07.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-jul-08.webp",
+       "morning"
+      ],
+      [
+       "img/nyhavn-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/nyhavn-jul-10.webp",
+       "afternoon"
+      ],
+      [
+       "img/nyhavn-jul-11.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-jul-12.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-jul-13.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/nyhavn-jul-15.webp",
+       "dusk"
+      ],
+      [
+       "img/nyhavn-jul-16.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-jul-17.webp",
+       "night"
+      ]
+     ],
+     "start": 16,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Jul.heic",
+     "mb": 88
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/nyhavn-ny-00.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-ny-01.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-ny-02.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-ny-03.webp",
+       "dawn"
+      ],
+      [
+       "img/nyhavn-jul-04.webp",
+       "dawn"
+      ],
+      [
+       "img/nyhavn-jul-05.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-jul-06.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-jul-07.webp",
+       "sunrise"
+      ],
+      [
+       "img/nyhavn-jul-08.webp",
+       "morning"
+      ],
+      [
+       "img/nyhavn-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/nyhavn-jul-10.webp",
+       "afternoon"
+      ],
+      [
+       "img/nyhavn-jul-11.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-jul-12.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-jul-13.webp",
+       "sunset"
+      ],
+      [
+       "img/nyhavn-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/nyhavn-ny-15.webp",
+       "dusk"
+      ],
+      [
+       "img/nyhavn-ny-16.webp",
+       "night"
+      ],
+      [
+       "img/nyhavn-ny-17.webp",
+       "night"
+      ]
+     ],
+     "start": 0,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar.heic",
+     "mb": 91
+    }
+   },
+   "thumb": "img/nyhavn-t.webp"
+  },
+  {
+   "id": "christianshavn",
+   "name": "Christianshavn",
+   "city": "København",
+   "status": "working",
+   "thumb": "img/kanal-t.webp"
+  },
+  {
+   "id": "soerne",
+   "name": "Søerne",
+   "city": "København",
+   "status": "waiting",
+   "thumb": "img/soerne2-t.webp"
+  },
+  {
+   "id": "opera",
+   "name": "Operaen",
+   "city": "København",
+   "status": "waiting",
+   "thumb": "img/opera2-t.webp"
+  },
+  {
+   "id": "rosenborg",
+   "name": "Rosenborg",
+   "city": "København",
+   "status": "waiting",
+   "thumb": "img/rosenborg2-t.webp"
+  },
+  {
+   "id": "aerial",
+   "name": "Fra luften",
+   "city": "København",
+   "status": "waiting",
+   "thumb": "img/aerial2-t.webp"
+  },
+  {
+   "id": "amalien",
+   "name": "Amalienborg",
+   "city": "København",
+   "status": "waiting",
+   "thumb": "img/amalien2-t.webp"
+  },
+  {
+   "id": "langelinie",
+   "name": "Langelinie",
+   "city": "København",
+   "status": "waiting",
+   "thumb": "img/langelinie2-t.webp"
+  },
+  {
+   "id": "copenhill",
+   "name": "CopenHill",
+   "city": "København",
+   "status": "waiting",
+   "thumb": "img/copenhill2-t.webp"
+  },
+  {
+   "id": "aaen",
+   "name": "Åen",
+   "city": "Aarhus",
+   "status": "waiting",
+   "thumb": "img/aaen2-t.webp"
+  },
+  {
+   "id": "aarhus",
+   "name": "Isbjerget",
+   "city": "Aarhus",
+   "status": "waiting",
+   "thumb": "img/aarhus_o2-t.webp"
+  },
+  {
+   "id": "gamleby",
+   "name": "Den Gamle By",
+   "city": "Aarhus",
+   "status": "waiting",
+   "thumb": "img/gamleby2-t.webp"
+  },
+  {
+   "id": "domkirken",
+   "name": "Domkirken",
+   "city": "Aarhus",
+   "status": "waiting",
+   "thumb": "img/domkirken2-t.webp"
+  },
+  {
+   "id": "moesgaard",
+   "name": "Moesgaard",
+   "city": "Aarhus",
+   "status": "waiting",
+   "thumb": "img/moesgaard2-t.webp"
+  },
+  {
+   "id": "aros",
+   "name": "ARoS",
+   "city": "Aarhus",
+   "status": "waiting",
+   "thumb": "img/aros2-t.webp"
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-25",
+   "en": "Christianshavn is next. This is a test picture of the new version. The boats, trees and houses have been rebuilt, and the computer is now working on the winter skies.",
+   "da": "Christianshavn er den næste. Her er et testbillede af den nye udgave. Både, træer og huse er bygget om, og computeren er i gang med vinterhimlen.",
+   "img": "img/kanal.webp"
+  },
+  {
+   "date": "2026-12-25",
+   "en": "Small things in the air: an airliner on its way from Kastrup, a propeller plane, a vapour trail and real stars at night. You have to look for them.",
+   "da": "Små ting i luften: et passagerfly på vej fra Kastrup, et propelfly, en flystribe og rigtige stjerner om natten. Man skal lede lidt efter dem.",
+   "img": "img/luft-nat.webp"
+  },
+  {
+   "date": "2026-12-25",
+   "en": "Nyhavn is ready for Christmas and New Year, with snow on the roofs, stalls on the quay and fireworks over the harbour.",
+   "da": "Nyhavn er klar til jul og nytår med sne på tagene, boder på kajen og fyrværkeri over havnen.",
+   "img": "img/nyhavn-jul-16.webp"
+  },
+  {
+   "date": "2026-12-24",
+   "en": "The summer day in Nyhavn is finished. People, sails, windows and clouds were redone several times before it looked right.",
+   "da": "Sommerdagen i Nyhavn er færdig. Mennesker, sejl, vinduer og skyer blev lavet om flere gange, før det så rigtigt ud.",
+   "img": "img/nyhavn-n-10.webp"
+  }
+ ]
+}

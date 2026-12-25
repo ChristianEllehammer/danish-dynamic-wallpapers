@@ -23,7 +23,8 @@ const day=s=>new Date(s+'T12:00').toLocaleDateString(L=='da'?'da-DK':'en-US',{da
 const ed=()=>pl.editions[v],pre=k=>{const f=ed().frames[k%ed().frames.length];new Image().src=f[0]};
 let q=0;function show(){const f=ed().frames[i],m=el('img',{src:f[0],alt:`${pl.name}, ${T[L][v]}, ${T[L][f[1]]}`}),n=++q;
  $('r').max=ed().frames.length-1;$('r').value=i;$('r').setAttribute('aria-valuetext',T[L][f[1]]);$('t').textContent=T[L][f[1]];
- m.decode().catch(()=>{}).then(()=>{if(n!=q)return;$('stage').append(m);m.offsetWidth;m.className='on';setTimeout(()=>{while($('stage').firstChild!=m&&m.parentNode)$('stage').firstChild.remove()},520);pre(i+1)})}
+ const g=$('stage'),w=setTimeout(()=>{if(n!=q)return;const c=el('img',{src:f[2],alt:m.alt});c.decode().catch(()=>{}).then(()=>{if(n!=q||m.parentNode)return;c.className='on';g.replaceChildren(c)})},120);
+ m.decode().catch(()=>{}).then(()=>{clearTimeout(w);if(n!=q)return;$('stage').append(m);m.offsetWidth;m.className='on';setTimeout(()=>{while($('stage').firstChild!=m&&m.parentNode)$('stage').firstChild.remove()},520);pre(i+1)})}
 function stop(){clearInterval(tm);tm=0;$('pl').textContent=T[L].play}
 function pick(p,e){stop();pl=p;v=e;i=ed().start;text();show()}
 function text(){const t=T[L];document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);$('me').href='https://christianellehammer.dk/'+(L=='da'?'da/':'');$('lang').textContent=t.o;$('lang').lang=L=='da'?'en':'da';$('pl').textContent=tm?t.stop:t.play;$('r').setAttribute('aria-label',t.time);
@@ -31,7 +32,7 @@ function text(){const t=T[L];document.documentElement.lang=L;document.querySelec
  const dl=ed().download;$('dl').hidden=!dl;if(dl){$('dl').href=dl;$('dl').textContent=`${t.dl} ${pl.name}, ${L=='en'&&v!='n'?t[v]:t[v].toLowerCase()}`}$('dlnote').textContent=dl?t.size({version:ed().version,date:day(ed().date),mb:ed().mb}):t.nodl;
  $('nm').textContent=pl.name+', '+pl.city;$('stt').textContent=pl.status=='ready'?t.ready:ed().test?t.test:t.first;$('t').textContent=t[ed().frames[i][1]];
  $('upd').textContent=t.upd(day(D.updated));$('count').textContent=t.count(D.places.filter(p=>p.status=='ready').length,D.places.length);
- $('log').replaceChildren(...D.log.map(x=>el('li',{},el('img',{src:x.img,alt:'',loading:'lazy'}),el('time',{dateTime:x.date,textContent:day(x.date)}),el('p',{textContent:x[L]}))));
+ $('log').replaceChildren(...D.log.slice(0,4).map(x=>el('li',{},el('img',{src:x.img,alt:'',loading:'lazy'}),el('time',{dateTime:x.date,textContent:day(x.date)}),el('p',{textContent:x[L]}))));
  $('grid').replaceChildren(...D.places.map(p=>{const b=el('button',{type:'button',onclick:()=>{pick(p,v);$('stage').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}},el('img',{src:p.thumb,alt:'',loading:'lazy'}),el('h3',{textContent:p.name}),el('p',{textContent:p.city}),el('p',{textContent:t[p.status],className:p.status}));b.setAttribute('aria-current',p==pl);return el('li',{},b)}));
  $('how').replaceChildren(...t.how.map(x=>el('li',{textContent:x})))}
 $('lang').onclick=()=>{L=L=='da'?'en':'da';try{localStorage.setItem('lang',L)}catch{}text()};

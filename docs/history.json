@@ -1,0 +1,184 @@
+{
+ "versions": [
+  {
+   "v": "0.1",
+   "d": "2026-12-22",
+   "en": "A street in the right style, seen straight on. Pretty at night, but the houses were invented.",
+   "da": "En gade i den rigtige stil, set lige forfra. Pæn om natten, men husene var fundet på.",
+   "img": "img/ver-0.webp",
+   "thumb": "img/ver-0-t.webp"
+  },
+  {
+   "v": "0.2",
+   "d": "2026-12-23",
+   "en": "New angle and the real houses, built from photographs and OpenStreetMap. The sky was still a photo.",
+   "da": "Ny vinkel og de rigtige huse, bygget efter fotos og OpenStreetMap. Himlen var stadig et foto.",
+   "img": "img/ver-1.webp",
+   "thumb": "img/ver-1-t.webp"
+  },
+  {
+   "v": "0.3",
+   "d": "2026-12-24",
+   "en": "The photo is gone. Sky and clouds are computed, the sun stands where it does in Copenhagen, and the first new people have moved in.",
+   "da": "Fotoet er væk. Himmel og skyer bliver beregnet, solen står, hvor den står i København, og de første nye mennesker er flyttet ind.",
+   "img": "img/ver-2.webp",
+   "thumb": "img/ver-2-t.webp"
+  },
+  {
+   "v": "0.4",
+   "d": "2026-12-24",
+   "en": "Flags and parasols hang like cloth, walls have rain marks, and the signs are measured from photos of the street.",
+   "da": "Flag og parasoller hænger som stof, murene har spor af regn, og skiltene er målt efter fotos af gaden.",
+   "img": "img/ver-3.webp",
+   "thumb": "img/ver-3-t.webp"
+  },
+  {
+   "v": "0.5",
+   "d": "2026-12-24",
+   "en": "Faces, eyes and hair were redone. The far end of the canal now shows the buildings and bridges that are there.",
+   "da": "Ansigter, øjne og hår er lavet om. For enden af kanalen står nu de bygninger og broer, der er der i virkeligheden.",
+   "img": "img/ver-4.webp",
+   "thumb": "img/ver-4-t.webp"
+  },
+  {
+   "v": "1.0",
+   "d": "2026-12-25",
+   "en": "First release. The whole picture was searched for faults, the clouds got sharp edges, and Christmas and New Year came along.",
+   "da": "Første udgivelse. Hele billedet er gennemgået for fejl, skyerne har fået skarpe kanter, og jul og nytår er kommet med.",
+   "img": "img/ver-5.webp",
+   "thumb": "img/ver-5-t.webp"
+  }
+ ],
+ "next": {
+  "en": "Next, 1.1: proper bottles and jars on the shelves of the Christmas stall, and letters that stay inside the round signs.",
+  "da": "Næste, 1.1: rigtige flasker og glas på hylderne i juleboden og bogstaver, der holder sig inde på de runde skilte."
+ },
+ "challenges": [
+  {
+   "id": "himmel",
+   "a": "img/ch-himmel-a.webp",
+   "b": "img/ch-himmel-b.webp",
+   "en": [
+    "The sky looked pasted on",
+    "Every place used photos of skies, so the light on the houses never quite matched. Now the air, the clouds and the sun are computed together, and the same sun lights everything."
+   ],
+   "da": [
+    "Himlen lignede noget, der var klistret på",
+    "Alle steder brugte fotos af himmel, så lyset på husene passede aldrig helt. Nu bliver luft, skyer og sol beregnet sammen, og den samme sol lyser på det hele."
+   ],
+   "r": 1.538
+  },
+  {
+   "id": "folk",
+   "a": "img/ch-folk-a.webp",
+   "b": "img/ch-folk-b.webp",
+   "en": [
+    "The same people everywhere",
+    "Sixteen figures filled the whole street, some of them walking into each other. More than 200 different people took their place, with room between them and bikes on kickstands."
+   ],
+   "da": [
+    "De samme mennesker overalt",
+    "Seksten figurer fyldte hele gaden, og nogle af dem gik ind i hinanden. Mere end 200 forskellige mennesker har taget deres plads med luft imellem sig og cykler på støtteben."
+   ],
+   "r": 1.337
+  },
+  {
+   "id": "flag",
+   "a": "img/ch-flag-a.webp",
+   "b": "img/ch-flag-b.webp",
+   "en": [
+    "A flag made of cardboard",
+    "It stood straight out with no wind to hold it. The new one is cloth with weight, hung from the pole in a light breeze and left to settle."
+   ],
+   "da": [
+    "Et flag af pap",
+    "Det stod lige ud, uden at der var vind til at holde det. Det nye er stof med vægt, hængt op på stangen i en let brise."
+   ],
+   "r": 1.119
+  },
+  {
+   "id": "slid",
+   "a": "img/ch-slid-a.webp",
+   "b": "img/ch-slid-b.webp",
+   "en": [
+    "Too clean to be true",
+    "The paint was perfect and the glass was flat. The first attempt at wear made the street look abandoned, so most of it was turned down again until it matched photos."
+   ],
+   "da": [
+    "For pænt til at være sandt",
+    "Malingen var perfekt, og glasset var helt fladt. Første forsøg med slid fik gaden til at se forladt ud, så det meste blev skruet ned igen, indtil det passede med fotos."
+   ],
+   "r": 1.593
+  },
+  {
+   "id": "skilt",
+   "a": "img/ch-skilt-a.webp",
+   "b": "img/ch-skilt-b.webp",
+   "en": [
+    "Right name, wrong sign",
+    "The computer wrote Hong Kong in red letters and was satisfied. The real sign has dragons, a hanging drum and a copper lantern, so it was built again from photos."
+   ],
+   "da": [
+    "Rigtigt navn, forkert skilt",
+    "Computeren skrev Hong Kong med røde bogstaver og var tilfreds. Det rigtige skilt har drager, en hængende tromle og en kobberlygte, så det blev bygget igen efter fotos."
+   ],
+   "r": 1.495
+  },
+  {
+   "id": "skyer",
+   "a": "img/ch-skyer-a.webp",
+   "b": "img/ch-skyer-b.webp",
+   "en": [
+    "Clouds like cotton wool",
+    "They had been computed too coarsely for such a large picture. With more detail they got the small torn edges that real clouds have."
+   ],
+   "da": [
+    "Skyer som vat",
+    "De var beregnet for groft til så stort et billede. Med flere detaljer fik de de små, flossede kanter, som rigtige skyer har."
+   ],
+   "r": 2.091
+  },
+  {
+   "id": "fyrvaerkeri",
+   "a": "img/ch-fyrvaerkeri-a.webp",
+   "b": "img/ch-fyrvaerkeri-b.webp",
+   "en": [
+    "Fireworks from a cartoon",
+    "The sparks were thick and all moved alike. Now each one is slowed by the air, pulled down by gravity and pushed by the wind."
+   ],
+   "da": [
+    "Fyrværkeri fra en tegnefilm",
+    "Gnisterne var tykke og bevægede sig ens. Nu bliver hver enkelt bremset af luften, trukket ned af tyngdekraften og skubbet af vinden."
+   ],
+   "r": 1.538
+  },
+  {
+   "id": "baggrund",
+   "a": "img/ch-baggrund-a.webp",
+   "b": "img/ch-baggrund-b.webp",
+   "en": [
+    "What is at the end of the canal?",
+    "The first background was a guess. The warehouse, both bridges and the trees now follow photographs of the harbour."
+   ],
+   "da": [
+    "Hvad er der for enden af kanalen?",
+    "Den første baggrund var et gæt. Pakhuset, begge broer og træerne følger nu fotos af havnen."
+   ],
+   "r": 1.906
+  },
+  {
+   "id": "kirstine",
+   "a": "img/ch-kirstine-a.webp",
+   "b": "img/ch-kirstine-b.webp",
+   "en": [
+    "A boat that mirrored the sun",
+    "Early in the morning in Christianshavn the stern of Kirstine turned white. The paint was as shiny as a window. A duller, older coat brought the name back."
+   ],
+   "da": [
+    "En båd, der spejlede solen",
+    "Tidligt om morgenen på Christianshavn blev agterenden på Kirstine helt hvid. Malingen var lige så blank som en rude. En mattere, ældre maling fik navnet tilbage."
+   ],
+   "r": 1.538
+  }
+ ]
+}

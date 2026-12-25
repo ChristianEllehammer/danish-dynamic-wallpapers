@@ -84,7 +84,9 @@
      ],
      "start": 10,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn.heic",
-     "mb": 85
+     "mb": 85,
+     "version": "1.0",
+     "date": "2026-12-25"
     },
     "jul": {
      "frames": [
@@ -163,7 +165,9 @@
      ],
      "start": 16,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Jul.heic",
-     "mb": 88
+     "mb": 88,
+     "version": "1.0",
+     "date": "2026-12-25"
     },
     "ny": {
      "frames": [
@@ -242,7 +246,9 @@
      ],
      "start": 0,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar.heic",
-     "mb": 91
+     "mb": 91,
+     "version": "1.0",
+     "date": "2026-12-25"
     }
    },
    "thumb": "img/nyhavn-t.webp"
@@ -252,101 +258,1018 @@
    "name": "Christianshavn",
    "city": "København",
    "status": "working",
-   "thumb": "img/kanal-t.webp"
+   "thumb": "img/kanal-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/christianshavn2-test-n-0.webp",
+       "afternoon"
+      ],
+      [
+       "img/christianshavn2-test-n-1.webp",
+       "sunset"
+      ],
+      [
+       "img/christianshavn2-test-n-2.webp",
+       "night"
+      ],
+      [
+       "img/christianshavn2-test-n-3.webp",
+       "dawn"
+      ]
+     ],
+     "start": 0,
+     "test": true
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/christianshavn2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/christianshavn2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/christianshavn2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/christianshavn2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/christianshavn2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/christianshavn2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/christianshavn2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/christianshavn2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "soerne",
    "name": "Søerne",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/soerne2-t.webp"
+   "thumb": "img/soerne2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/soerne2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/soerne2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/soerne2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/soerne2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/soerne2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/soerne2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/soerne2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/soerne2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/soerne2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/soerne2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/soerne2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/soerne2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "opera",
    "name": "Operaen",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/opera2-t.webp"
+   "thumb": "img/opera2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/opera2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/opera2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/opera2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/opera2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/opera2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/opera2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/opera2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/opera2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/opera2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/opera2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/opera2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/opera2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "rosenborg",
    "name": "Rosenborg",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/rosenborg2-t.webp"
+   "thumb": "img/rosenborg2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/rosenborg2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/rosenborg2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/rosenborg2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/rosenborg2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/rosenborg2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/rosenborg2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/rosenborg2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/rosenborg2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/rosenborg2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/rosenborg2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/rosenborg2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/rosenborg2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "aerial",
    "name": "Fra luften",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/aerial2-t.webp"
+   "thumb": "img/aerial2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/aerial2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/aerial2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/aerial2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aerial2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/aerial2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/aerial2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/aerial2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aerial2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/aerial2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/aerial2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/aerial2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aerial2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "amalien",
    "name": "Amalienborg",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/amalien2-t.webp"
+   "thumb": "img/amalien2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/amalien2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/amalien2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/amalien2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/amalien2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/amalien2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/amalien2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/amalien2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/amalien2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/amalien2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/amalien2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/amalien2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/amalien2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "langelinie",
    "name": "Langelinie",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/langelinie2-t.webp"
+   "thumb": "img/langelinie2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/langelinie2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/langelinie2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/langelinie2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/langelinie2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/langelinie2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/langelinie2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/langelinie2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/langelinie2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/langelinie2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/langelinie2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/langelinie2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/langelinie2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "copenhill",
    "name": "CopenHill",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/copenhill2-t.webp"
+   "thumb": "img/copenhill2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/copenhill2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/copenhill2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/copenhill2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/copenhill2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/copenhill2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/copenhill2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/copenhill2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/copenhill2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/copenhill2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/copenhill2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/copenhill2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/copenhill2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "aaen",
    "name": "Åen",
    "city": "Aarhus",
    "status": "waiting",
-   "thumb": "img/aaen2-t.webp"
+   "thumb": "img/aaen2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/aaen2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/aaen2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/aaen2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aaen2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/aaen2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/aaen2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/aaen2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aaen2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/aaen2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/aaen2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/aaen2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aaen2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "aarhus",
    "name": "Isbjerget",
    "city": "Aarhus",
    "status": "waiting",
-   "thumb": "img/aarhus_o2-t.webp"
+   "thumb": "img/aarhus_o2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/aarhus_o2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/aarhus_o2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/aarhus_o2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aarhus_o2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/aarhus_o2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/aarhus_o2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/aarhus_o2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aarhus_o2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/aarhus_o2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/aarhus_o2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/aarhus_o2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aarhus_o2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "gamleby",
    "name": "Den Gamle By",
    "city": "Aarhus",
    "status": "waiting",
-   "thumb": "img/gamleby2-t.webp"
+   "thumb": "img/gamleby2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/gamleby2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/gamleby2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/gamleby2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/gamleby2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/gamleby2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/gamleby2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/gamleby2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/gamleby2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/gamleby2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/gamleby2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/gamleby2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/gamleby2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "domkirken",
    "name": "Domkirken",
    "city": "Aarhus",
    "status": "waiting",
-   "thumb": "img/domkirken2-t.webp"
+   "thumb": "img/domkirken2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/domkirken2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/domkirken2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/domkirken2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/domkirken2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/domkirken2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/domkirken2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/domkirken2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/domkirken2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/domkirken2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/domkirken2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/domkirken2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/domkirken2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "moesgaard",
    "name": "Moesgaard",
    "city": "Aarhus",
    "status": "waiting",
-   "thumb": "img/moesgaard2-t.webp"
+   "thumb": "img/moesgaard2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/moesgaard2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/moesgaard2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/moesgaard2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/moesgaard2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/moesgaard2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/moesgaard2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/moesgaard2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/moesgaard2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/moesgaard2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/moesgaard2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/moesgaard2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/moesgaard2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   },
   {
    "id": "aros",
    "name": "ARoS",
    "city": "Aarhus",
    "status": "waiting",
-   "thumb": "img/aros2-t.webp"
+   "thumb": "img/aros2-t.webp",
+   "editions": {
+    "n": {
+     "frames": [
+      [
+       "img/aros2-n-05.webp",
+       "morning"
+      ],
+      [
+       "img/aros2-n-09.webp",
+       "midday"
+      ],
+      [
+       "img/aros2-n-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aros2-n-00.webp",
+       "night"
+      ]
+     ],
+     "start": 1
+    },
+    "jul": {
+     "frames": [
+      [
+       "img/aros2-jul-05.webp",
+       "morning"
+      ],
+      [
+       "img/aros2-jul-09.webp",
+       "midday"
+      ],
+      [
+       "img/aros2-jul-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aros2-jul-00.webp",
+       "night"
+      ]
+     ],
+     "start": 2
+    },
+    "ny": {
+     "frames": [
+      [
+       "img/aros2-ny-05.webp",
+       "morning"
+      ],
+      [
+       "img/aros2-ny-09.webp",
+       "midday"
+      ],
+      [
+       "img/aros2-ny-14.webp",
+       "dusk"
+      ],
+      [
+       "img/aros2-ny-00.webp",
+       "night"
+      ]
+     ],
+     "start": 3
+    }
+   }
   }
  ],
  "log": [
+  {
+   "date": "2026-12-25",
+   "en": "You can now look around all fifteen places, and see how Nyhavn changed from the first draft to the finished picture.",
+   "da": "Du kan nu se dig omkring alle femten steder og følge Nyhavn fra det første udkast til det færdige billede.",
+   "img": "img/versioner.webp"
+  },
   {
    "date": "2026-12-25",
    "en": "Christianshavn is next. This is a test picture of the new version. The boats, trees and houses have been rebuilt, and the computer is now working on the winter skies.",

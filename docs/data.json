@@ -102,10 +102,10 @@
      ],
      "start": 10,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn.heic",
-     "video": "video/nyhavn-n-preview.mp4",
      "mb": 85,
      "version": "1.0",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "video": "video/nyhavn-n-preview.mp4"
     },
     "jul": {
      "frames": [
@@ -202,10 +202,10 @@
      ],
      "start": 16,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Jul.heic",
-     "video": "video/nyhavn-jul-preview.mp4",
      "mb": 88,
      "version": "1.0",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "video": "video/nyhavn-jul-preview.mp4"
     },
     "ny": {
      "frames": [
@@ -302,10 +302,10 @@
      ],
      "start": 0,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar.heic",
-     "video": "video/nyhavn-ny-preview.mp4",
      "mb": 91,
      "version": "1.0",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "video": "video/nyhavn-ny-preview.mp4"
     }
    },
    "thumb": "img/nyhavn-t.webp"
@@ -371,27 +371,23 @@
     "ny": {
      "frames": [
       [
-       "img/christianshavn2-ny-05.webp",
-       "morning",
-       "img/christianshavn2-ny-05-s.webp"
-      ],
-      [
-       "img/christianshavn2-ny-09.webp",
-       "midday",
-       "img/christianshavn2-ny-09-s.webp"
-      ],
-      [
-       "img/christianshavn2-ny-14.webp",
-       "dusk",
-       "img/christianshavn2-ny-14-s.webp"
-      ],
-      [
-       "img/christianshavn2-ny-00.webp",
+       "img/christianshavn2-test-ny-0.webp",
        "night",
-       "img/christianshavn2-ny-00-s.webp"
+       "img/christianshavn2-test-ny-0-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1.webp",
+       "night",
+       "img/christianshavn2-test-ny-1-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-2.webp",
+       "midday",
+       "img/christianshavn2-test-ny-2-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0,
+     "test": true
     }
    }
   },
@@ -1489,6 +1485,12 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-26",
+   "en": "New Year's Eve on Christianshavn, as a test picture. The fireworks are now cut from real photographs, and many more people are out on the quays. The finished set is being rendered.",
+   "da": "Nytårsaften på Christianshavn som testbillede. Fyrværkeriet er nu klippet ud af rigtige fotografier, og der er kommet mange flere mennesker på kajerne. Computeren er i gang med det færdige sæt.",
+   "img": "img/nytaar-christianshavn.webp"
+  },
   {
    "date": "2026-12-25",
    "en": "You can now look around all fifteen places, and see how Nyhavn changed from the first draft to the finished picture.",

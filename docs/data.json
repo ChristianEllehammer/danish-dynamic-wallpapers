@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "places": [
   {
    "id": "nyhavn",
@@ -102,6 +102,7 @@
      ],
      "start": 10,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn.heic",
+     "video": "video/nyhavn-n-preview.mp4",
      "mb": 85,
      "version": "1.0",
      "date": "2026-12-25"
@@ -201,6 +202,7 @@
      ],
      "start": 16,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Jul.heic",
+     "video": "video/nyhavn-jul-preview.mp4",
      "mb": 88,
      "version": "1.0",
      "date": "2026-12-25"
@@ -300,6 +302,7 @@
      ],
      "start": 0,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar.heic",
+     "video": "video/nyhavn-ny-preview.mp4",
      "mb": 91,
      "version": "1.0",
      "date": "2026-12-25"

@@ -470,4 +470,119 @@ const storyScenes = {
       ]
     ]
   },
+  "life": {
+    "focus": "48% 47%",
+    "before": 0,
+    "after": 1,
+    "initialCompare": true,
+    "initial": 1,
+    "versions": [
+      {
+        "file": "life-boat-before",
+        "label": [
+          "Boat before",
+          "Båd før"
+        ],
+        "alt": [
+          "The side of a moored boat before the work on fenders and hull.",
+          "Siden af en fortøjet båd før arbejdet med fendere og skrog."
+        ]
+      },
+      {
+        "file": "life-boat-after",
+        "label": [
+          "Boat after",
+          "Båd efter"
+        ],
+        "alt": [
+          "The boat with its rails, ropes and fenders in place.",
+          "Båden med ræling, reb og fendere på plads."
+        ]
+      },
+      {
+        "file": "life-bus",
+        "label": [
+          "Bus",
+          "Bus"
+        ],
+        "alt": [
+          "A yellow city bus crossing the far bridge.",
+          "En gul bybus krydser broen i baggrunden."
+        ],
+        "single": true
+      },
+      {
+        "file": "life-gull",
+        "label": [
+          "Gull",
+          "Måge"
+        ],
+        "alt": [
+          "A gull in flight above the harbour.",
+          "En måge i luften over havnen."
+        ],
+        "single": true,
+        "credit": {
+          "title": "Seagull by Dayvable, adapted · CC BY 4.0",
+          "url": "https://sketchfab.com/3d-models/dc42ffc81c86480e9e7f7752fa134174"
+        }
+      },
+      {
+        "file": "life-snow",
+        "label": [
+          "Tracks",
+          "Spor"
+        ],
+        "alt": [
+          "A close view of tracks in the snow.",
+          "Spor i sneen set tæt på."
+        ],
+        "single": true
+      }
+    ],
+    "counts": [
+      [
+        2,
+        "Saved boat views here",
+        "Gemte visninger af båden her"
+      ],
+      [
+        4,
+        "Saved bus tests",
+        "Gemte busprøver"
+      ]
+    ],
+    "en": [
+      [
+        "A yellow bus crosses the bridge. A gull passes over the water. In the snow, tracks show where people have walked.",
+        "Even the boats need signs of use. Compare the ropes and bumpers along the hull."
+      ],
+      [
+        "Agents worked on separate parts of the scene. The boat and bridge work included a bus. Birds and snow tracks had their own builders.",
+        "Their work went into one scene so the time of day and the camera stayed the same.",
+        "Put the pieces together"
+      ],
+      [
+        "The build places the boat details and bus model, then brings in people, birds and tracks. Footprints are added after the people, where the ground is walked on.",
+        "The bird library supplies separate posed meshes for flight and perching. A time slot decides which objects are visible in each render.",
+        "One scene, many parts"
+      ]
+    ],
+    "da": [
+      [
+        "En gul bus krydser broen. En måge flyver over vandet. I sneen ses spor efter dem, der er gået forbi.",
+        "Også bådene bærer præg af brug. Sammenlign reb og fendere langs skroget."
+      ],
+      [
+        "Agenterne arbejdede med hver sin del. Arbejdet med både og bro omfattede en bus. Fugle og spor i sneen blev bygget særskilt.",
+        "Delene kom ind i samme scene, så tidspunkt og kamera passede sammen.",
+        "Saml delene"
+      ],
+      [
+        "Byggerækken placerer båddetaljer og busmodel og tilføjer derefter folk, fugle og spor. Fodspor lægges efter menneskene, hvor der bliver gået.",
+        "Fuglebiblioteket leverer modeller med forskellige stillinger til flugt og hvile. Tidspunktet afgør, hvilke objekter der er synlige i hvert billede.",
+        "Én scene med mange dele"
+      ]
+    ]
+  },
 };

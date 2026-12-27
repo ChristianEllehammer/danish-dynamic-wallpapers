@@ -836,8 +836,8 @@ const storyScenes = {
           "00.09"
         ],
         "alt": [
-          "Nyhavn at 00:09 in the New Year preview.",
-          "Nyhavn kl. 00.09 i nytårsprøven."
+          "Nyhavn at 00:09 in the New Year edition.",
+          "Nyhavn kl. 00.09 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -857,8 +857,8 @@ const storyScenes = {
           "06.32"
         ],
         "alt": [
-          "Nyhavn at 06:32 in the New Year preview.",
-          "Nyhavn kl. 06.32 i nytårsprøven."
+          "Nyhavn at 06:32 in the New Year edition.",
+          "Nyhavn kl. 06.32 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -874,8 +874,8 @@ const storyScenes = {
           "07.18"
         ],
         "alt": [
-          "Nyhavn at 07:18 in the New Year preview.",
-          "Nyhavn kl. 07.18 i nytårsprøven."
+          "Nyhavn at 07:18 in the New Year edition.",
+          "Nyhavn kl. 07.18 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -891,8 +891,8 @@ const storyScenes = {
           "07.51"
         ],
         "alt": [
-          "Nyhavn at 07:51 in the New Year preview.",
-          "Nyhavn kl. 07.51 i nytårsprøven."
+          "Nyhavn at 07:51 in the New Year edition.",
+          "Nyhavn kl. 07.51 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -908,8 +908,8 @@ const storyScenes = {
           "08.22"
         ],
         "alt": [
-          "Nyhavn at 08:22 in the New Year preview.",
-          "Nyhavn kl. 08.22 i nytårsprøven."
+          "Nyhavn at 08:22 in the New Year edition.",
+          "Nyhavn kl. 08.22 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -925,8 +925,8 @@ const storyScenes = {
           "08.56"
         ],
         "alt": [
-          "Nyhavn at 08:56 in the New Year preview.",
-          "Nyhavn kl. 08.56 i nytårsprøven."
+          "Nyhavn at 08:56 in the New Year edition.",
+          "Nyhavn kl. 08.56 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -942,8 +942,8 @@ const storyScenes = {
           "09.10"
         ],
         "alt": [
-          "Nyhavn at 09:10 in the New Year preview.",
-          "Nyhavn kl. 09.10 i nytårsprøven."
+          "Nyhavn at 09:10 in the New Year edition.",
+          "Nyhavn kl. 09.10 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -959,8 +959,8 @@ const storyScenes = {
           "09.37"
         ],
         "alt": [
-          "Nyhavn at 09:37 in the New Year preview.",
-          "Nyhavn kl. 09.37 i nytårsprøven."
+          "Nyhavn at 09:37 in the New Year edition.",
+          "Nyhavn kl. 09.37 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -976,8 +976,8 @@ const storyScenes = {
           "10.57"
         ],
         "alt": [
-          "Nyhavn at 10:57 in the New Year preview.",
-          "Nyhavn kl. 10.57 i nytårsprøven."
+          "Nyhavn at 10:57 in the New Year edition.",
+          "Nyhavn kl. 10.57 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -993,8 +993,8 @@ const storyScenes = {
           "12.09"
         ],
         "alt": [
-          "Nyhavn at 12:09 in the New Year preview.",
-          "Nyhavn kl. 12.09 i nytårsprøven."
+          "Nyhavn at 12:09 in the New Year edition.",
+          "Nyhavn kl. 12.09 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1010,8 +1010,8 @@ const storyScenes = {
           "13.20"
         ],
         "alt": [
-          "Nyhavn at 13:20 in the New Year preview.",
-          "Nyhavn kl. 13.20 i nytårsprøven."
+          "Nyhavn at 13:20 in the New Year edition.",
+          "Nyhavn kl. 13.20 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1027,8 +1027,8 @@ const storyScenes = {
           "14.41"
         ],
         "alt": [
-          "Nyhavn at 14:41 in the New Year preview.",
-          "Nyhavn kl. 14.41 i nytårsprøven."
+          "Nyhavn at 14:41 in the New Year edition.",
+          "Nyhavn kl. 14.41 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1044,8 +1044,8 @@ const storyScenes = {
           "15.07"
         ],
         "alt": [
-          "Nyhavn at 15:07 in the New Year preview.",
-          "Nyhavn kl. 15.07 i nytårsprøven."
+          "Nyhavn at 15:07 in the New Year edition.",
+          "Nyhavn kl. 15.07 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1061,8 +1061,8 @@ const storyScenes = {
           "15.21"
         ],
         "alt": [
-          "Nyhavn at 15:21 in the New Year preview.",
-          "Nyhavn kl. 15.21 i nytårsprøven."
+          "Nyhavn at 15:21 in the New Year edition.",
+          "Nyhavn kl. 15.21 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1078,8 +1078,8 @@ const storyScenes = {
           "15.55"
         ],
         "alt": [
-          "Nyhavn at 15:55 in the New Year preview.",
-          "Nyhavn kl. 15.55 i nytårsprøven."
+          "Nyhavn at 15:55 in the New Year edition.",
+          "Nyhavn kl. 15.55 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1087,8 +1087,8 @@ const storyScenes = {
             "url": "https://polyhaven.com/a/evening_field"
           },
           {
-            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
-            "url": "credits.html"
+            "title": ["Firework photographs", "Fyrværkerifotos"],
+            "url": ["credits.html?lang=en#new-year-fireworks", "credits.html?lang=da#nytaarsfyrvaerkeri"]
           }
         ]
       },
@@ -1099,8 +1099,8 @@ const storyScenes = {
           "16.26"
         ],
         "alt": [
-          "Nyhavn at 16:26 in the New Year preview.",
-          "Nyhavn kl. 16.26 i nytårsprøven."
+          "Nyhavn at 16:26 in the New Year edition.",
+          "Nyhavn kl. 16.26 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1108,8 +1108,8 @@ const storyScenes = {
             "url": "https://polyhaven.com/a/etzwihl"
           },
           {
-            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
-            "url": "credits.html"
+            "title": ["Firework photographs", "Fyrværkerifotos"],
+            "url": ["credits.html?lang=en#new-year-fireworks", "credits.html?lang=da#nytaarsfyrvaerkeri"]
           }
         ]
       },
@@ -1120,8 +1120,8 @@ const storyScenes = {
           "16.59"
         ],
         "alt": [
-          "Nyhavn at 16:59 in the New Year preview.",
-          "Nyhavn kl. 16.59 i nytårsprøven."
+          "Nyhavn at 16:59 in the New Year edition.",
+          "Nyhavn kl. 16.59 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1129,8 +1129,8 @@ const storyScenes = {
             "url": "https://polyhaven.com/a/straw_rolls_field_01"
           },
           {
-            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
-            "url": "credits.html"
+            "title": ["Firework photographs", "Fyrværkerifotos"],
+            "url": ["credits.html?lang=en#new-year-fireworks", "credits.html?lang=da#nytaarsfyrvaerkeri"]
           }
         ]
       },
@@ -1141,8 +1141,8 @@ const storyScenes = {
           "17.45"
         ],
         "alt": [
-          "Nyhavn at 17:45 in the New Year preview.",
-          "Nyhavn kl. 17.45 i nytårsprøven."
+          "Nyhavn at 17:45 in the New Year edition.",
+          "Nyhavn kl. 17.45 i nytårsudgaven."
         ],
         "credit": [
           {
@@ -1150,8 +1150,8 @@ const storyScenes = {
             "url": "https://polyhaven.com/a/citrus_orchard_road_puresky"
           },
           {
-            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
-            "url": "credits.html"
+            "title": ["Firework photographs", "Fyrværkerifotos"],
+            "url": ["credits.html?lang=en#new-year-fireworks", "credits.html?lang=da#nytaarsfyrvaerkeri"]
           }
         ]
       }
@@ -1165,7 +1165,7 @@ const storyScenes = {
     ],
     "en": [
       [
-        "In this New Year preview, the camera stays put as Nyhavn goes from midnight fireworks through sunrise and back into evening.",
+        "In the New Year edition, the camera stays put as Nyhavn goes from midnight fireworks through sunrise and back into evening.",
         "On a Mac, the wallpaper can change by itself as the sun moves."
       ],
       [
@@ -1175,13 +1175,13 @@ const storyScenes = {
       ],
       [
         "The wallpaper is a HEIC image collection. Its solar metadata pairs each picture index with a sun altitude and azimuth.",
-        "This preview uses the same fixed camera throughout. The time slider walks through the actual render slots.",
+        "The same camera stays in place throughout the series. The time slider walks through the actual render slots.",
         "How the Mac picks a picture"
       ]
     ],
     "da": [
       [
-        "I denne nytårsprøve bliver kameraet stående, mens lyset over Nyhavn skifter fra midnatsfyrværkeri til solopgang og tilbage til aften.",
+        "I nytårsudgaven bliver kameraet stående, mens lyset over Nyhavn skifter fra midnatsfyrværkeri til solopgang og tilbage til aften.",
         "På en Mac kan baggrunden skifte af sig selv, mens solen flytter sig."
       ],
       [
@@ -1191,7 +1191,7 @@ const storyScenes = {
       ],
       [
         "Baggrunden er en HEIC-fil med flere billeder. Dens soldata kobler hvert billednummer til solens højde og retning.",
-        "Denne prøve bruger samme kamera hele vejen. Tidsskyderen går gennem de gemte tidspunkter.",
+        "Kameraet står samme sted gennem hele serien. Tidsskyderen går gennem de gemte tidspunkter.",
         "Sådan vælger Mac billedet"
       ]
     ]

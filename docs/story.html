@@ -144,6 +144,7 @@
     .archive-viewer figcaption { margin-top: .55rem; color: var(--soft); font-size: .8rem; min-height: 2.6em; }
     .archive-viewer-nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: .65rem; }
 
+    .story-credits { margin: 1.4rem 0 0; font-size: .75rem; color: var(--soft); }
     .story-footer { border-top: 1px solid var(--line); padding: .6rem var(--paper-edge) .8rem; }
     .story-footer-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .3rem; }
     .story-footer-top h2 { margin: 0; font-size: 1.11rem; }
@@ -289,6 +290,7 @@
         <ul class="depth-entries" id="depth-entries"></ul>
       </details>
       <section id="archive" class="archive" aria-label="Render archive" hidden></section>
+      <p class="story-credits"><a id="story-credits" href="credits.html?lang=en">Image and model credits</a></p>
     </main>
 
     <div class="story-footer">
@@ -668,6 +670,9 @@
         languageButton.lang = language === "da" ? "en" : "da";
         languageButton.textContent = languageButton.lang.toUpperCase();
         nameControl(languageButton, t.language);
+        const credits = byId("story-credits");
+        credits.href = `credits.html?lang=${language}`;
+        credits.textContent = t.credits;
         document.querySelector(".levels").setAttribute("aria-label", t.level);
         for (const [n, button] of levelButtons.entries()) {
           button.textContent = t.levels[n];

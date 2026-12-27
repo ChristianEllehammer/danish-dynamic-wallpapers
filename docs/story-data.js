@@ -381,4 +381,93 @@ const storyScenes = {
       ]
     ]
   },
+  "fireworks": {
+    "focus": "61% 20%",
+    "before": 0,
+    "after": 2,
+    "initialCompare": true,
+    "versions": [
+      {
+        "file": "fire-first",
+        "label": [
+          "First sparks",
+          "Første gnister"
+        ],
+        "alt": [
+          "Large round bursts above the harbour in the first test.",
+          "Store runde brag over havnen i den første prøve."
+        ]
+      },
+      {
+        "file": "fire-physics",
+        "label": [
+          "Spark trails",
+          "Gnistspor"
+        ],
+        "alt": [
+          "Thin, even trails in the spark simulation.",
+          "Tynde, jævne spor i gnistberegningen."
+        ]
+      },
+      {
+        "file": "fire-midnight",
+        "label": [
+          "Street bursts",
+          "Brag fra gaden"
+        ],
+        "alt": [
+          "Uneven bursts with visible smoke hang above the harbour at midnight.",
+          "Skæve brag med synlig røg hænger over havnen ved midnat."
+        ],
+        "credit": {
+          "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
+          "url": "credits.html"
+        }
+      }
+    ],
+    "counts": [
+      [
+        4,
+        "Documented firework builders",
+        "Dokumenterede byggemetoder"
+      ],
+      [
+        6,
+        "Saved tests in the comparison archive",
+        "Gemte prøver i sammenligningsarkivet"
+      ]
+    ],
+    "en": [
+      [
+        "The early fireworks filled the sky with big, round bursts. The team wanted the uneven flashes and smoke of a street at New Year.",
+        "In the later picture, the bursts overlap and the trails disappear behind the roofs."
+      ],
+      [
+        "The agent checked New Year photos from Copenhagen and compared the test renders from the same view.",
+        "The reference photos showed small launches, smoke and clusters firing close together. Those features became the tests for the next picture.",
+        "What to look for"
+      ],
+      [
+        "The spark simulation calculated drag, gravity and wind. The later build hung adapted photo cut-outs on flat surfaces placed at different depths.",
+        "The placement hides the tails behind rooftops. Local lights and exposure changes affect how the smoke and fireworks read.",
+        "Sparks, smoke and exposure"
+      ]
+    ],
+    "da": [
+      [
+        "Det tidlige fyrværkeri fyldte himlen med store, runde brag. Holdet ville have de ujævne blink og røgen fra en nytårsgade.",
+        "I det senere billede overlapper bragene, og sporene forsvinder bag tagene."
+      ],
+      [
+        "Agenten fandt nytårsfotos fra København og sammenlignede prøvebilleder fra samme synsvinkel.",
+        "Fotos viste små opsendelser, røg og brag tæt på hinanden. Det blev tjeklisten til næste billede.",
+        "Se efter det her"
+      ],
+      [
+        "I gnistberegningen virkede luftmodstand, tyngde og vind. Senere blev bearbejdede fotoudklip sat på flader i forskellig afstand i scenen.",
+        "Placeringen skjuler spor bag tagene. Lys i scenen og eksponeringen afgør, hvordan røg og fyrværkeri ses.",
+        "Gnister, røg og eksponering"
+      ]
+    ]
+  },
 };

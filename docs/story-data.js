@@ -1171,14 +1171,14 @@ const storyScenes = {
         "file": "archive-wall",
         "label": [
           "Version wall",
-          "Alle udgaver"
+          "Oversigt"
         ],
         "alt": [
           "Six saved Nyhavn versions, arranged in reading order.",
           "Seks gemte Nyhavn-versioner i læserækkefølge."
         ],
         "credit": {
-          "title": "Image and model credits / Billed- og modelkreditering",
+          "title": ["Image and model credits", "Billed- og modelkreditering"],
           "url": "credits.html"
         },
         "fit": true
@@ -1194,7 +1194,7 @@ const storyScenes = {
           "En gade i den rigtige stil, set lige forfra. Pæn om natten, men husene var fundet på."
         ],
         "credit": {
-          "title": "Image and model credits / Billed- og modelkreditering",
+          "title": ["Image and model credits", "Billed- og modelkreditering"],
           "url": "credits.html"
         }
       },
@@ -1209,7 +1209,7 @@ const storyScenes = {
           "Ny vinkel og de rigtige huse, bygget efter fotos og OpenStreetMap. Himlen var stadig et foto."
         ],
         "credit": {
-          "title": "Image and model credits / Billed- og modelkreditering",
+          "title": ["Image and model credits", "Billed- og modelkreditering"],
           "url": "credits.html"
         }
       },
@@ -1224,7 +1224,7 @@ const storyScenes = {
           "Fotoet er væk. Himmel og skyer bliver beregnet, solen står, hvor den står i København, og de første nye mennesker er flyttet ind."
         ],
         "credit": {
-          "title": "Image and model credits / Billed- og modelkreditering",
+          "title": ["Image and model credits", "Billed- og modelkreditering"],
           "url": "credits.html"
         }
       },
@@ -1239,7 +1239,7 @@ const storyScenes = {
           "Flag og parasoller hænger som stof, murene har spor af regn, og skiltene er målt efter fotos af gaden."
         ],
         "credit": {
-          "title": "Image and model credits / Billed- og modelkreditering",
+          "title": ["Image and model credits", "Billed- og modelkreditering"],
           "url": "credits.html"
         }
       },
@@ -1254,7 +1254,7 @@ const storyScenes = {
           "Ansigter, øjne og hår er lavet om. For enden af kanalen står nu de bygninger og broer, der er der i virkeligheden."
         ],
         "credit": {
-          "title": "Image and model credits / Billed- og modelkreditering",
+          "title": ["Image and model credits", "Billed- og modelkreditering"],
           "url": "credits.html"
         }
       },
@@ -1269,7 +1269,7 @@ const storyScenes = {
           "Første udgivelse. Hele billedet er gennemgået for fejl, skyerne har fået skarpe kanter, og jul og nytår er kommet med."
         ],
         "credit": {
-          "title": "Image and model credits / Billed- og modelkreditering",
+          "title": ["Image and model credits", "Billed- og modelkreditering"],
           "url": "credits.html"
         }
       }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "places": [
   {
    "id": "nyhavn",
@@ -250,153 +250,128 @@
     "ny": {
      "frames": [
       [
-       "img/nyhavn-ny-00.webp",
+       "img/story/day-00.webp",
        "night",
-       "img/nyhavn-ny-00-s.webp"
+       "img/nyhavn-ny11-00-s.webp"
       ],
       [
-       "img/nyhavn-ny-01.webp",
+       "img/story/day-01.webp",
        "night",
-       "img/nyhavn-ny-01-s.webp"
+       "img/nyhavn-ny11-01-s.webp"
       ],
       [
-       "img/nyhavn-ny-02.webp",
+       "img/story/day-02.webp",
        "night",
-       "img/nyhavn-ny-02-s.webp"
+       "img/nyhavn-ny11-02-s.webp"
       ],
       [
-       "img/nyhavn-ny-03.webp",
+       "img/story/day-03.webp",
        "dawn",
-       "img/nyhavn-ny-03-s.webp"
+       "img/nyhavn-ny11-03-s.webp"
       ],
       [
-       "img/nyhavn-jul-04.webp",
+       "img/story/day-04.webp",
        "dawn",
-       "img/nyhavn-jul-04-s.webp"
+       "img/nyhavn-ny11-04-s.webp"
       ],
       [
-       "img/nyhavn-jul-05.webp",
+       "img/story/day-05.webp",
        "sunrise",
-       "img/nyhavn-jul-05-s.webp"
+       "img/nyhavn-ny11-05-s.webp"
       ],
       [
-       "img/nyhavn-jul-06.webp",
+       "img/story/day-06.webp",
        "sunrise",
-       "img/nyhavn-jul-06-s.webp"
+       "img/nyhavn-ny11-06-s.webp"
       ],
       [
-       "img/nyhavn-jul-07.webp",
+       "img/story/day-07.webp",
        "sunrise",
-       "img/nyhavn-jul-07-s.webp"
+       "img/nyhavn-ny11-07-s.webp"
       ],
       [
-       "img/nyhavn-jul-08.webp",
+       "img/story/day-08.webp",
        "morning",
-       "img/nyhavn-jul-08-s.webp"
+       "img/nyhavn-ny11-08-s.webp"
       ],
       [
-       "img/nyhavn-jul-09.webp",
+       "img/story/day-09.webp",
        "midday",
-       "img/nyhavn-jul-09-s.webp"
+       "img/nyhavn-ny11-09-s.webp"
       ],
       [
-       "img/nyhavn-jul-10.webp",
+       "img/story/day-10.webp",
        "afternoon",
-       "img/nyhavn-jul-10-s.webp"
+       "img/nyhavn-ny11-10-s.webp"
       ],
       [
-       "img/nyhavn-jul-11.webp",
+       "img/story/day-11.webp",
        "sunset",
-       "img/nyhavn-jul-11-s.webp"
+       "img/nyhavn-ny11-11-s.webp"
       ],
       [
-       "img/nyhavn-jul-12.webp",
+       "img/story/day-12.webp",
        "sunset",
-       "img/nyhavn-jul-12-s.webp"
+       "img/nyhavn-ny11-12-s.webp"
       ],
       [
-       "img/nyhavn-jul-13.webp",
+       "img/story/day-13.webp",
        "sunset",
-       "img/nyhavn-jul-13-s.webp"
+       "img/nyhavn-ny11-13-s.webp"
       ],
       [
-       "img/nyhavn-ny-14.webp",
+       "img/story/day-14.webp",
        "dusk",
-       "img/nyhavn-ny-14-s.webp"
+       "img/nyhavn-ny11-14-s.webp"
       ],
       [
-       "img/nyhavn-ny-15.webp",
+       "img/story/day-15.webp",
        "dusk",
-       "img/nyhavn-ny-15-s.webp"
+       "img/nyhavn-ny11-15-s.webp"
       ],
       [
-       "img/nyhavn-ny-16.webp",
+       "img/story/day-16.webp",
        "night",
-       "img/nyhavn-ny-16-s.webp"
+       "img/nyhavn-ny11-16-s.webp"
       ],
       [
-       "img/nyhavn-ny-17.webp",
+       "img/story/day-17.webp",
        "night",
-       "img/nyhavn-ny-17-s.webp"
+       "img/nyhavn-ny11-17-s.webp"
       ]
      ],
      "play": [
-      "img/nyhavn-ny-00-p.webp",
-      "img/nyhavn-ny-01-p.webp",
-      "img/nyhavn-ny-02-p.webp",
-      "img/nyhavn-ny-03-p.webp",
-      "img/nyhavn-ny-04-p.webp",
-      "img/nyhavn-ny-05-p.webp",
-      "img/nyhavn-ny-06-p.webp",
-      "img/nyhavn-ny-07-p.webp",
-      "img/nyhavn-ny-08-p.webp",
-      "img/nyhavn-ny-09-p.webp",
-      "img/nyhavn-ny-10-p.webp",
-      "img/nyhavn-ny-11-p.webp",
-      "img/nyhavn-ny-12-p.webp",
-      "img/nyhavn-ny-13-p.webp",
-      "img/nyhavn-ny-14-p.webp",
-      "img/nyhavn-ny-15-p.webp",
-      "img/nyhavn-ny-16-p.webp",
-      "img/nyhavn-ny-17-p.webp"
+      "img/nyhavn-ny11-00-s.webp",
+      "img/nyhavn-ny11-01-s.webp",
+      "img/nyhavn-ny11-02-s.webp",
+      "img/nyhavn-ny11-03-s.webp",
+      "img/nyhavn-ny11-04-s.webp",
+      "img/nyhavn-ny11-05-s.webp",
+      "img/nyhavn-ny11-06-s.webp",
+      "img/nyhavn-ny11-07-s.webp",
+      "img/nyhavn-ny11-08-s.webp",
+      "img/nyhavn-ny11-09-s.webp",
+      "img/nyhavn-ny11-10-s.webp",
+      "img/nyhavn-ny11-11-s.webp",
+      "img/nyhavn-ny11-12-s.webp",
+      "img/nyhavn-ny11-13-s.webp",
+      "img/nyhavn-ny11-14-s.webp",
+      "img/nyhavn-ny11-15-s.webp",
+      "img/nyhavn-ny11-16-s.webp",
+      "img/nyhavn-ny11-17-s.webp"
      ],
      "start": 0,
-     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar.heic",
-     "mb": 91,
-     "version": "1.0",
-     "date": "2026-12-25",
-     "video": "video/nyhavn-ny-preview.mp4"
-    },
-    "ny11": {
-     "frames": [
-      [
-       "img/nyhavn2-test-ny11-1227-0.webp",
-       "midday",
-       "img/nyhavn2-test-ny11-1227-0-s.webp"
-      ],
-      [
-       "img/nyhavn2-test-ny11-1227-1.webp",
-       "sunset",
-       "img/nyhavn2-test-ny11-1227-1-s.webp"
-      ],
-      [
-       "img/nyhavn2-test-ny11-1227-2.webp",
-       "night",
-       "img/nyhavn2-test-ny11-1227-2-s.webp"
-      ]
-     ],
-     "start": 2,
-     "test": true,
-     "note": {
-      "en": "Test pictures from Dec 27. No download yet. One firework tail, the clouds, the flags and the snow without footprints will be redone.",
-      "da": "Testbilleder fra 27. december. Kan ikke hentes endnu. En af fyrværkeriets haler, skyerne, flagene og sneen uden fodspor bliver lavet om."
-     }
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar-1.1.heic",
+     "mb": 67,
+     "version": "1.1",
+     "date": "2026-12-28",
+     "video": "video/nyhavn-ny11-preview.mp4"
     }
    },
    "thumb": "img/nyhavn-t.webp",
    "note": {
-    "en": "Ready. New Year 1.1 is on its way",
-    "da": "Klar. Nytår 1.1 er på vej"
+    "en": "New Year 1.1 is ready.",
+    "da": "Nytår 1.1 er klar."
    }
   },
   {
@@ -4477,6 +4452,12 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-28",
+   "img": "img/nyhavn-ny11-00-s.webp",
+   "en": "The new Nyhavn New Year wallpaper is ready. It follows 18 moments from midnight fireworks through winter daylight and back into evening.",
+   "da": "Den nye nytårsbaggrund fra Nyhavn er klar. Den følger 18 tidspunkter fra midnatsfyrværkeri gennem vinterdagen og tilbage til aften."
+  },
   {
    "date": "2026-12-27",
    "en": "The fireworks have been redone once more. They are now cut out of real photographs from one New Year’s night in Copenhagen, and the sky is brown with smoke. This is a test picture: the red tail in the middle still ends in front of a roof.",

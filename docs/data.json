@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "places": [
   {
    "id": "nyhavn",
@@ -306,16 +306,45 @@
      "version": "1.0",
      "date": "2026-12-25",
      "video": "video/nyhavn-ny-preview.mp4"
+    },
+    "ny11": {
+     "frames": [
+      [
+       "img/nyhavn2-test-ny11-1227-0.webp",
+       "midday",
+       "img/nyhavn2-test-ny11-1227-0-s.webp"
+      ],
+      [
+       "img/nyhavn2-test-ny11-1227-1.webp",
+       "sunset",
+       "img/nyhavn2-test-ny11-1227-1-s.webp"
+      ],
+      [
+       "img/nyhavn2-test-ny11-1227-2.webp",
+       "night",
+       "img/nyhavn2-test-ny11-1227-2-s.webp"
+      ]
+     ],
+     "start": 2,
+     "test": true,
+     "note": {
+      "en": "Test pictures from Dec 27. No download yet. One firework tail, the clouds, the flags and the snow without footprints will be redone.",
+      "da": "Testbilleder fra 27. december. Kan ikke hentes endnu. En af fyrværkeriets haler, skyerne, flagene og sneen uden fodspor bliver lavet om."
+     }
     }
    },
-   "thumb": "img/nyhavn-t.webp"
+   "thumb": "img/nyhavn-t.webp",
+   "note": {
+    "en": "Ready. New Year 1.1 is on its way",
+    "da": "Klar. Nytår 1.1 er på vej"
+   }
   },
   {
    "id": "christianshavn",
    "name": "Christianshavn",
    "city": "København",
-   "status": "working",
-   "thumb": "img/kanal-t.webp",
+   "status": "waiting",
+   "thumb": "img/christianshavn2-t-1227.webp",
    "editions": {
     "n": {
      "frames": [
@@ -371,24 +400,32 @@
     "ny": {
      "frames": [
       [
-       "img/christianshavn2-test-ny-0.webp",
+       "img/christianshavn2-test-ny-1227-0.webp",
        "night",
-       "img/christianshavn2-test-ny-0-s.webp"
+       "img/christianshavn2-test-ny-1227-0-s.webp"
       ],
       [
-       "img/christianshavn2-test-ny-1.webp",
+       "img/christianshavn2-test-ny-1227-1.webp",
        "night",
-       "img/christianshavn2-test-ny-1-s.webp"
+       "img/christianshavn2-test-ny-1227-1-s.webp"
       ],
       [
-       "img/christianshavn2-test-ny-2.webp",
+       "img/christianshavn2-test-ny-1227-2.webp",
        "midday",
-       "img/christianshavn2-test-ny-2-s.webp"
+       "img/christianshavn2-test-ny-1227-2-s.webp"
       ]
      ],
      "start": 0,
-     "test": true
+     "test": true,
+     "note": {
+      "en": "Test pictures. No download yet. The fireworks here are an earlier version, and some of the tails stop in mid-air.",
+      "da": "Testbilleder. Kan ikke hentes endnu. Fyrværkeriet er en tidligere udgave her, og nogle af halerne stopper midt i luften."
+     }
     }
+   },
+   "note": {
+    "en": "Continues after Nyhavn",
+    "da": "Fortsætter efter Nyhavn"
    }
   },
   {
@@ -1486,9 +1523,27 @@
  ],
  "log": [
   {
+   "date": "2026-12-27",
+   "en": "The fireworks have been redone once more. They are now cut out of real photographs from one New Year’s night in Copenhagen, and the sky is brown with smoke. This is a test picture: the red tail in the middle still ends in front of a roof.",
+   "da": "Fyrværkeriet er lavet om endnu en gang. Nu er det klippet ud af rigtige fotografier fra én nytårsnat i København, og himlen er brun af røg. Det er et testbillede: Den røde hale i midten ender stadig foran et tag.",
+   "img": "img/test-nyhavn-1227-nat.webp"
+  },
+  {
+   "date": "2026-12-27",
+   "en": "Nyhavn will be finished before the other places. A new New Year edition is on its way, and the other seasons follow. This is a test picture. The clouds still look like cotton wool, and there are too many flags on the masts, so both will be redone.",
+   "da": "Nyhavn bliver gjort færdig før de andre steder. En ny nytårsudgave er på vej, og så følger de andre årstider. Det her er et testbillede. Skyerne ligner stadig vat, og der er for mange flag på masterne, så begge dele bliver lavet om.",
+   "img": "img/test-nyhavn-1227-dag.webp"
+  },
+  {
+   "date": "2026-12-27",
+   "en": "Every bicycle used to be the same model in one of eight colours. There are now 33 kinds, cargo bikes among them. The picture is a test from Christianshavn. Nyhavn has 59 bicycles, all different, but the ships hide most of them.",
+   "da": "Før var alle cykler den samme model i en af otte farver. Nu er der 33 slags, også ladcykler. Billedet er en test fra Christianshavn. I Nyhavn står der 59 cykler, og de er alle forskellige, men skibene skjuler de fleste.",
+   "img": "img/test-cykler-1227.webp"
+  },
+  {
    "date": "2026-12-26",
-   "en": "New Year's Eve on Christianshavn, as a test picture. The fireworks are now cut from real photographs, and many more people are out on the quays. The finished set is being rendered.",
-   "da": "Nytårsaften på Christianshavn som testbillede. Fyrværkeriet er nu klippet ud af rigtige fotografier, og der er kommet mange flere mennesker på kajerne. Computeren er i gang med det færdige sæt.",
+   "en": "New Year's Eve on Christianshavn, as a test picture. The fireworks are now cut from real photographs, and many more people are out on the quays. Christianshavn now waits until Nyhavn is finished.",
+   "da": "Nytårsaften på Christianshavn som testbillede. Fyrværkeriet er nu klippet ud af rigtige fotografier, og der er kommet mange flere mennesker på kajerne. Nu venter Christianshavn, til Nyhavn er færdig.",
    "img": "img/nytaar-christianshavn.webp"
   },
   {
@@ -1499,8 +1554,8 @@
   },
   {
    "date": "2026-12-25",
-   "en": "Christianshavn is next. This is a test picture of the new version. The boats, trees and houses have been rebuilt, and the computer is now working on the winter skies.",
-   "da": "Christianshavn er den næste. Her er et testbillede af den nye udgave. Både, træer og huse er bygget om, og computeren er i gang med vinterhimlen.",
+   "en": "A test picture of the new Christianshavn. The boats, trees and houses have been rebuilt.",
+   "da": "Et testbillede af det nye Christianshavn. Både, træer og huse er bygget om.",
    "img": "img/kanal.webp"
   },
   {
@@ -1514,12 +1569,109 @@
    "en": "Nyhavn is ready for Christmas and New Year, with snow on the roofs, stalls on the quay and fireworks over the harbour.",
    "da": "Nyhavn er klar til jul og nytår med sne på tagene, boder på kajen og fyrværkeri over havnen.",
    "img": "img/nyhavn-jul-16.webp"
-  },
+  }
+ ],
+ "older": [
   {
    "date": "2026-12-24",
    "en": "The summer day in Nyhavn is finished. People, sails, windows and clouds were redone several times before it looked right.",
    "da": "Sommerdagen i Nyhavn er færdig. Mennesker, sejl, vinduer og skyer blev lavet om flere gange, før det så rigtigt ud.",
    "img": "img/nyhavn-n-10.webp"
   }
- ]
+ ],
+ "sliders": [
+  {
+   "id": "ild-1227",
+   "a": "img/sl-ild-1227-a.webp",
+   "b": "img/sl-ild-1227-b.webp",
+   "en": [
+    "Fireworks",
+    "On the left is version 1.0, where every spark was computed. On the right is the new test, cut out of photographs of New Year’s fireworks in Copenhagen. The colour of the sky and the light on the water follow along."
+   ],
+   "da": [
+    "Fyrværkeri",
+    "Til venstre er version 1.0, hvor hver gnist blev beregnet. Til højre er den nye test, klippet ud af fotografier af nytårsfyrværkeri i København. Himlens farve og lyset på vandet følger med."
+   ],
+   "r": 1.538
+  },
+  {
+   "id": "cykler-1227",
+   "a": "img/sl-cykler-1227-a.webp",
+   "b": "img/sl-cykler-1227-b.webp",
+   "en": [
+    "Bicycles",
+    "A corner of Christianshavn. The people are the same, and the row of identical bicycles has been replaced. The new picture is a small test in brighter light."
+   ],
+   "da": [
+    "Cykler",
+    "Et hjørne af Christianshavn. Menneskene er de samme, og rækken af ens cykler er skiftet ud. Det nye billede er en lille test i lysere vejr."
+   ],
+   "r": 1.538
+  }
+ ],
+ "progress": [
+  {
+   "en": "Footprints in the snow where people have walked.",
+   "da": "Fodspor i sneen, hvor folk har gået."
+  },
+  {
+   "en": "Clouds that look real. Two methods are being tried against each other.",
+   "da": "Skyer, der ser rigtige ud. To metoder bliver prøvet mod hinanden."
+  },
+  {
+   "en": "Flags: fewer on the masts, the Danish flag at the stern where it belongs, and a better red.",
+   "da": "Flag: færre på masterne, Dannebrog agter på skibet, hvor det hører til, og en bedre rød."
+  },
+  {
+   "en": "A city bus on the bridge in some of the pictures.",
+   "da": "En bybus på broen i nogle af billederne."
+  },
+  {
+   "en": "Birds, and aircraft on their way to and from the airport.",
+   "da": "Fugle, og fly på vej til og fra lufthavnen."
+  },
+  {
+   "en": "Canal tour boats and more sailing boats for spring and summer.",
+   "da": "Kanalrundfartsbåde og flere sejlbåde til forår og sommer."
+  },
+  {
+   "en": "Houses, boats and quay, compared with photographs of the real place. The first round found 25 faults.",
+   "da": "Huse, både og kaj, sammenlignet med fotografier af det rigtige sted. Første runde fandt 25 fejl."
+  }
+ ],
+ "order": [
+  {
+   "en": "New Year",
+   "da": "Nytår"
+  },
+  {
+   "en": "Winter",
+   "da": "Vinter"
+  },
+  {
+   "en": "Spring",
+   "da": "Forår"
+  },
+  {
+   "en": "Summer",
+   "da": "Sommer"
+  },
+  {
+   "en": "Autumn",
+   "da": "Efterår"
+  },
+  {
+   "en": "Christmas",
+   "da": "Jul"
+  }
+ ],
+ "order_now": 0,
+ "order_note": {
+  "en": "Then come the other places. Christianshavn and Søerne are furthest along, and Søerne becomes three wallpapers: Søpavillonen, Dronning Louises Bro and the Planetarium.",
+  "da": "Så kommer de andre steder. Christianshavn og Søerne er længst fremme, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
+ },
+ "later": {
+  "en": "Later I would like to build Børsen together with Christiansborg, its neighbour on the canal. Palads, Dyrehaven, Bakken and Tivoli are on my wish list too. These are only ideas. Nothing has been agreed with anyone, and some of the places need permission first.",
+  "da": "Senere vil jeg gerne bygge Børsen sammen med Christiansborg, som er nabo ved kanalen. Palads, Dyrehaven, Bakken og Tivoli står også på min ønskeliste. Det er kun ideer. Der er ikke aftalt noget med nogen, og nogle af stederne kræver tilladelse først."
+ }
 }

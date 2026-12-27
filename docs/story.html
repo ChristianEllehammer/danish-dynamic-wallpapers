@@ -153,6 +153,7 @@
       .workflow ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .workflow li:nth-child(3) button::before { display: none; }
       .versions button { flex: 1; }
+      .versions.wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .story-footer { position: sticky; bottom: 0; z-index: 2; background: var(--bg); padding-inline: var(--paper-edge); }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -381,6 +382,7 @@
         const scene = storyScenes[key];
         const strip = byId("versions");
         strip.hidden = ["workflow", "day"].includes(scene.mode);
+        strip.classList.toggle("wall", scene.mode === "wall");
         if (scene.mode === "day") return;
         if (scene.mode === "workflow") {
           const steps = byId("workflow-steps");
@@ -445,7 +447,9 @@
             node.lastChild.append(item("span", ` · ${t.coming}`, "sr"));
           }
         });
-        byId("coming-count").textContent = t.comingCount(storyChapters.length - available.length);
+        const pending = storyChapters.length - available.length;
+        byId("coming-count").hidden = pending === 0;
+        byId("coming-count").textContent = pending ? t.comingCount(pending) : "";
         const nextIndex = available.indexOf(key) + 1;
         byId("previous").disabled = nextIndex === 1;
         byId("previous").title = t.previous;

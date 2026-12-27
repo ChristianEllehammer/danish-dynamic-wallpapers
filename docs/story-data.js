@@ -1153,4 +1153,168 @@ const storyScenes = {
       ]
     ]
   },
+  "what-it-took": {
+    "focus": "50% 50%",
+    "before": null,
+    "after": 0,
+    "initialCompare": false,
+    "mode": "wall",
+    "versions": [
+      {
+        "file": "archive-wall",
+        "label": [
+          "Version wall",
+          "Alle udgaver"
+        ],
+        "alt": [
+          "Six saved Nyhavn versions, arranged in reading order.",
+          "Seks gemte Nyhavn-versioner i læserækkefølge."
+        ],
+        "credit": {
+          "title": "Image and model credits / Billed- og modelkreditering",
+          "url": "credits.html"
+        },
+        "fit": true
+      },
+      {
+        "file": "archive-1",
+        "label": [
+          "0.1",
+          "0.1"
+        ],
+        "alt": [
+          "A street in the right style, seen straight on. Pretty at night, but the houses were invented.",
+          "En gade i den rigtige stil, set lige forfra. Pæn om natten, men husene var fundet på."
+        ],
+        "credit": {
+          "title": "Image and model credits / Billed- og modelkreditering",
+          "url": "credits.html"
+        }
+      },
+      {
+        "file": "archive-2",
+        "label": [
+          "0.2",
+          "0.2"
+        ],
+        "alt": [
+          "New angle and the real houses, built from photographs and OpenStreetMap. The sky was still a photo.",
+          "Ny vinkel og de rigtige huse, bygget efter fotos og OpenStreetMap. Himlen var stadig et foto."
+        ],
+        "credit": {
+          "title": "Image and model credits / Billed- og modelkreditering",
+          "url": "credits.html"
+        }
+      },
+      {
+        "file": "archive-3",
+        "label": [
+          "0.3",
+          "0.3"
+        ],
+        "alt": [
+          "The photo is gone. Sky and clouds are computed, the sun stands where it does in Copenhagen, and the first new people have moved in.",
+          "Fotoet er væk. Himmel og skyer bliver beregnet, solen står, hvor den står i København, og de første nye mennesker er flyttet ind."
+        ],
+        "credit": {
+          "title": "Image and model credits / Billed- og modelkreditering",
+          "url": "credits.html"
+        }
+      },
+      {
+        "file": "archive-4",
+        "label": [
+          "0.4",
+          "0.4"
+        ],
+        "alt": [
+          "Flags and parasols hang like cloth, walls have rain marks, and the signs are measured from photos of the street.",
+          "Flag og parasoller hænger som stof, murene har spor af regn, og skiltene er målt efter fotos af gaden."
+        ],
+        "credit": {
+          "title": "Image and model credits / Billed- og modelkreditering",
+          "url": "credits.html"
+        }
+      },
+      {
+        "file": "archive-5",
+        "label": [
+          "0.5",
+          "0.5"
+        ],
+        "alt": [
+          "Faces, eyes and hair were redone. The far end of the canal now shows the buildings and bridges that are there.",
+          "Ansigter, øjne og hår er lavet om. For enden af kanalen står nu de bygninger og broer, der er der i virkeligheden."
+        ],
+        "credit": {
+          "title": "Image and model credits / Billed- og modelkreditering",
+          "url": "credits.html"
+        }
+      },
+      {
+        "file": "archive-6",
+        "label": [
+          "1.0",
+          "1.0"
+        ],
+        "alt": [
+          "First release. The whole picture was searched for faults, the clouds got sharp edges, and Christmas and New Year came along.",
+          "Første udgivelse. Hele billedet er gennemgået for fejl, skyerne har fået skarpe kanter, og jul og nytår er kommet med."
+        ],
+        "credit": {
+          "title": "Image and model credits / Billed- og modelkreditering",
+          "url": "credits.html"
+        }
+      }
+    ],
+    "counts": [
+      [
+        6,
+        "Versions in the site history",
+        "Versioner i sidens historik"
+      ],
+      [
+        570,
+        "Saved tests, all places",
+        "Gemte prøver, alle steder"
+      ],
+      [
+        6,
+        "Days with timeline notes",
+        "Dage med notater"
+      ]
+    ],
+    "en": [
+      [
+        "The first street and the released street tell different stories. Look along the row to see when the real buildings, people and details appeared.",
+        "Christian kept looking for things that felt wrong. That gave the next round a place to start."
+      ],
+      [
+        "Agents could build and test many changes, but missed things in their own pictures. Repeated faces, invented signs and floating parts made it through early checks.",
+        "Photos, saved comparisons and a person looking closely made each correction more specific.",
+        "What the agents missed"
+      ],
+      [
+        "Blender and Cycles built and rendered the 3D scenes. Python assembled the parts and prepared the pictures. A Swift tool packaged the dynamic wallpaper.",
+        "OpenStreetMap supplied mapped shapes. The credits list the source images, textures and models, including material from Poly Haven and MakeHuman.",
+        "Tools and materials"
+      ]
+    ],
+    "da": [
+      [
+        "Den første gade og den udgivne gade fortæller hver sin historie. Se billederne i rækkefølge, og læg mærke til, hvornår de rigtige huse, mennesker og detaljer kommer til.",
+        "Christian blev ved med at se efter det, der føltes forkert. Så havde næste runde et sted at begynde."
+      ],
+      [
+        "Agenterne kunne bygge og prøve mange ændringer, men overså ting i deres egne billeder. Ens ansigter, opdigtede skilte og svævende dele slap forbi de første tjek.",
+        "Fotos, gemte sammenligninger og et menneske, der kiggede tæt på, gjorde hver rettelse mere konkret.",
+        "Det overså agenterne"
+      ],
+      [
+        "Blender og Cycles byggede og tegnede 3D-scenerne. Python samlede delene og klargjorde billederne. Et værktøj i Swift pakkede den dynamiske baggrund.",
+        "OpenStreetMap leverede kortets former. Krediteringen viser kilderne til billeder, overflader og modeller, blandt andet fra Poly Haven og MakeHuman.",
+        "Værktøjer og materialer"
+      ]
+    ]
+  },
 };

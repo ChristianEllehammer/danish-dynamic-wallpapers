@@ -231,4 +231,73 @@ const storyScenes = {
       ]
     ]
   },
+  "look-closer": {
+    "focus": "44% 42%",
+    "before": 0,
+    "after": 1,
+    "initialCompare": true,
+    "versions": [
+      {
+        "file": "sign-before",
+        "label": [
+          "First sign",
+          "Første skilt"
+        ],
+        "alt": [
+          "Plain red lettering on the first Hong Kong sign in the model.",
+          "Røde bogstaver på modellens første Hong Kong-skilt."
+        ]
+      },
+      {
+        "file": "sign-after",
+        "label": [
+          "Rebuilt sign",
+          "Nyt skilt"
+        ],
+        "alt": [
+          "Rebuilt Hong Kong sign with dragons, a hanging drum and lantern.",
+          "Genopbygget Hong Kong-skilt med drager, en hængende tromme og en lygte."
+        ]
+      }
+    ],
+    "counts": [
+      [
+        2,
+        "Saved sign views here",
+        "Gemte visninger af skiltet her"
+      ]
+    ],
+    "en": [
+      [
+        "The first sign had the right name. The dragons, the hanging drum and the lantern made it look like the place people know.",
+        "Drag across the model to see which pieces had to be built again."
+      ],
+      [
+        "Christian compared the render with a photo and pointed out that small features made the street recognisable.",
+        "The agent listed the parts to measure, rebuilt them and made another picture from the same view.",
+        "From feedback to a new render"
+      ],
+      [
+        "The rebuild mapped points measured in photos onto the wall plane. Extruded outlines made the dragons and letters, and separate meshes made the drum and lantern.",
+        "The lettering has its own material so the tubes can glow with the café lights after dark.",
+        "Geometry and light"
+      ]
+    ],
+    "da": [
+      [
+        "Det første skilt havde det rigtige navn. Dragerne, den hængende tromme og lygten fik stedet til at ligne det, folk kender.",
+        "Træk hen over modellen for at se, hvilke dele der blev bygget om."
+      ],
+      [
+        "Christian sammenlignede billedet med et foto og pegede på, at små detaljer gjorde gaden genkendelig.",
+        "Agenten skrev delene ned, målte dem, byggede dem om og lavede et nyt billede fra samme vinkel.",
+        "Fra kommentar til nyt billede"
+      ],
+      [
+        "Punkter målt på fotos blev lagt ind på vægplanet. Omrids med tykkelse blev til drager og bogstaver. Trommen og lygten fik hver sin model.",
+        "Bogstavernes materiale lader rørene lyse sammen med caféens lys efter mørkets frembrud.",
+        "Form og lys"
+      ]
+    ]
+  },
 };

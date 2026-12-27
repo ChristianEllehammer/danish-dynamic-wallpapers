@@ -300,4 +300,85 @@ const storyScenes = {
       ]
     ]
   },
+  "gravity": {
+    "focus": "50% 30%",
+    "before": 0,
+    "after": 1,
+    "initialCompare": true,
+    "versions": [
+      {
+        "file": "gravity-stiff",
+        "label": [
+          "Stiff flag",
+          "Stift flag"
+        ],
+        "alt": [
+          "A flag sticks out flat without wind to hold it up.",
+          "Et flag står lige ud uden vind til at holde det oppe."
+        ]
+      },
+      {
+        "file": "gravity-cloth",
+        "label": [
+          "Hanging cloth",
+          "Hængende stof"
+        ],
+        "alt": [
+          "The flag hangs from the pole in loose folds.",
+          "Flaget hænger i løse folder fra stangen."
+        ]
+      },
+      {
+        "file": "gravity-bike",
+        "label": [
+          "Bicycles",
+          "Cykler"
+        ],
+        "alt": [
+          "Bicycle models with different frames and support against the ground.",
+          "Cykelmodeller med forskellige stel og støtte mod jorden."
+        ],
+        "single": true
+      }
+    ],
+    "counts": [
+      [
+        2,
+        "Saved flag views here",
+        "Gemte visninger af flaget her"
+      ]
+    ],
+    "en": [
+      [
+        "A flag stuck straight out when the wind was barely blowing. A bicycle stood upright with nothing to hold it.",
+        "The new flag hangs in folds. The bicycle gets a kickstand."
+      ],
+      [
+        "A complaint about a stiff flag became a test of how the cloth hangs. The other check was support under feet, wheels and objects.",
+        "The scene checker can point to suspicious gaps so an agent can look at the right spot in the picture.",
+        "Check the support"
+      ],
+      [
+        "The cloth test pins the hoist edge and lets gravity and wind move the mesh. The simulated points are saved and used to shape the flag in the scene.",
+        "Collision and support checks in scene coordinates flag possible gaps. The render shows which gaps are visible.",
+        "Cloth and contact"
+      ]
+    ],
+    "da": [
+      [
+        "Et flag stod lige ud, selv om det næsten ikke blæste. En cykel stod oprejst uden støtte.",
+        "Det nye flag hænger i folder. Cyklen får støtteben."
+      ],
+      [
+        "En kommentar om et stift flag blev til en prøve af, hvordan stoffet hænger. Samtidig blev støtten under fødder, hjul og ting tjekket.",
+        "Et script kan pege på mulige mellemrum, så en agent ved, hvor i billedet der skal kigges.",
+        "Tjek støtten"
+      ],
+      [
+        "Stofprøven fæstner kanten ved stangen. Tyngde og vind bevæger modellen. De beregnede punkter gemmes og former flaget i scenen.",
+        "Tjek af overlap og støtte i scenens koordinater finder mulige mellemrum. Billedet viser, hvilke man faktisk kan se.",
+        "Stof og kontakt"
+      ]
+    ]
+  },
 };

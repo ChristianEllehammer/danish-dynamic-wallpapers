@@ -66,12 +66,12 @@ const storyScenes = {
     ],
     counts: [[6, "Versions in the site history", "Versioner i sidens historik"], [570, "Saved tests, all places", "Gemte prøver, alle steder"], [6, "Days covered by project notes", "Dage dækket af projektnotater"]],
     en: [
-      ["Christian asked for a Mac background of Copenhagen that would change with the sun. The first street looked like Nyhavn from across the water. Its houses were made up.", "Once the agents used maps and photos, the canal began to look like a place you could stand."],
+      ["I asked for a Mac background of Copenhagen that would change with the sun. The first street looked like Nyhavn from across the water. Its houses were made up.", "Once the agents used maps and photos, the canal began to look like a place you could stand."],
       ["The request gave the agent a city and a format. The agent chose the skyline, the colours and the day-to-night sequence. It wrote the drawing code and packaged the pictures into one Mac wallpaper.", "The street was rebuilt after checking maps and photos.", "What the agent chose"],
       ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles, the part of Blender that traces light, drew the scene from a fixed camera.", "From drawing to 3D"],
     ],
     da: [
-      ["Christian bad om en Mac-baggrund med København, der skiftede med solen. Den første gade lignede Nyhavn set fra den anden side af vandet. Husene var fundet på.", "Da agenterne brugte kort og billeder, begyndte kanalen at ligne et sted, man kunne stå."],
+      ["Jeg bad om en Mac-baggrund med København, der skiftede med solen. Den første gade lignede Nyhavn set fra den anden side af vandet. Husene var fundet på.", "Da agenterne brugte kort og billeder, begyndte kanalen at ligne et sted, man kunne stå."],
       ["Opgaven gav agenten en by og et format. Agenten valgte silhuetten, farverne og rækken af billeder fra dag til nat. Den skrev tegnekoden og samlede billederne i én Mac-baggrund.", "Gaden blev bygget om efter kort og fotos.", "Det valgte agenten"],
       ["Den første prototype tegnede byens silhuet på et lærred på 2560 × 1664 og kunne gemme i dobbelt opløsning. Solens højde og retning styrede himlen, vinduernes lys og spejlingerne.", "Senere erstattede Blender den flade tegning med bygninger, både og vand i 3D. Cycles, den del af Blender der beregner lysets veje, tegnede motivet fra et fast kamera.", "Fra tegning til 3D"],
     ],
@@ -97,13 +97,13 @@ const storyScenes = {
     ],
     counts: [[5, "Saved rounds at this spot", "Gemte runder på dette sted"]],
     en: [
-      ["The same faces kept turning up on the quay. Then people stood too close, and one person seemed to sit in mid-air.", "Christian pointed out where to look. The agents made room between people and gave them something to do."],
-      ["Christian's comments became specific checks: look for repeated faces, give walkers room, and check that each person touches their chair.", "The project recipe gives a different agent the close-up inspection. They look at small squares for mistakes the builder might miss.", "Who checks the work"],
+      ["The same faces kept turning up on the quay. Then people stood too close, and one person seemed to sit in mid-air.", "I pointed out where to look. The agents made room between people and gave them something to do."],
+      ["My comments turned into specific checks. Look for repeated faces, give walkers room, and check that each person touches their chair.", "The project recipe gives a different agent the close-up inspection. They look at small squares for mistakes the builder might miss.", "Who checks the work"],
       ["The street plan gave walking lanes, standing groups and café guests separate positions. The crowd script swapped lookalike faces. Bodies, clothes and seated poses were revised.", "The seat check measured the points that make up the chair and the person's position in the chair's own coordinates. That exposed people hovering or sitting off-centre.", "How the seats were checked"],
     ],
     da: [
-      ["De samme ansigter dukkede op igen og igen på kajen. Så stod folk for tæt, og en sad tilsyneladende i luften.", "Christian pegede på, hvor man skulle kigge. Agenterne gav folk mere plads og noget at tage sig til."],
-      ["Christians kommentarer blev til konkrete tjek: Find ens ansigter, giv folk plads til at gå, og se efter, om hver person rører sin stol.", "Opskriften giver en anden agent opgaven med at kigge tæt på. Små felter afslører fejl, som den, der byggede scenen, kan have overset.", "Hvem tjekker arbejdet"],
+      ["De samme ansigter dukkede op igen og igen på kajen. Så stod folk for tæt, og en sad tilsyneladende i luften.", "Jeg pegede på, hvor agenterne skulle kigge. Agenterne gav folk mere plads og noget at tage sig til."],
+      ["Mine kommentarer blev til konkrete tjek. Find ens ansigter, giv folk plads til at gå, og se efter, om hver person rører sin stol.", "Opskriften giver en anden agent opgaven med at kigge tæt på. Små felter afslører fejl, som den, der byggede scenen, kan have overset.", "Hvem tjekker arbejdet"],
       ["Gadeplanen gav egne pladser til gående, stående grupper og cafégæster. Et script byttede om på ansigter, der lignede hinanden. Kroppe, tøj og siddestillinger blev rettet.", "Punkterne i stolens model og personens placering blev målt i stolens egne koordinater. Det afslørede folk, der svævede eller sad skævt.", "Sådan blev stolene tjekket"],
     ],
   },
@@ -269,7 +269,7 @@ const storyScenes = {
         "Drag across the model to see which pieces had to be built again."
       ],
       [
-        "Christian compared the render with a photo and pointed out that small features made the street recognisable.",
+        "I compared the render with a photo and pointed out that small features made the street recognisable.",
         "The agent listed the parts to measure, rebuilt them and made another picture from the same view.",
         "From feedback to a new render"
       ],
@@ -285,7 +285,7 @@ const storyScenes = {
         "Træk hen over modellen for at se, hvilke dele der blev bygget om."
       ],
       [
-        "Christian sammenlignede billedet med et foto og pegede på, at små detaljer gjorde gaden genkendelig.",
+        "Jeg sammenlignede billedet med et foto og pegede på, at små detaljer gjorde gaden genkendelig.",
         "Agenten skrev delene ned, målte dem, byggede dem om og lavede et nyt billede fra samme vinkel.",
         "Fra kommentar til nyt billede"
       ],
@@ -593,12 +593,12 @@ const storyScenes = {
       {
         "file": "people-4",
         "label": [
-          "Christian",
-          "Christian"
+          "Me",
+          "Mig"
         ],
         "process": [
-          "Christian sees a person sitting in mid-air on the quay and points to the exact spot.",
-          "Christian ser en person sidde i luften på kajen og peger på det præcise sted."
+          "I saw someone sitting in mid-air on the quay and pointed out the exact spot.",
+          "Jeg så en person sidde i luften på kajen og pegede på det præcise sted."
         ],
         "alt": [
           "The quay before the seating correction.",
@@ -694,7 +694,7 @@ const storyScenes = {
     "counts": [],
     "en": [
       [
-        "Christian chose the places and looked at the pictures. Agents did the building and turned his comments into another round of work.",
+        "I chose the places and reviewed the pictures. The agents built the scenes and used my feedback to refine them.",
         "Step through the diagram to see who did what."
       ],
       [
@@ -710,7 +710,7 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Christian valgte stederne og kiggede på billederne. Agenterne byggede dem og omsatte hans kommentarer til endnu en runde.",
+        "Jeg valgte stederne og gennemgik billederne. Agenterne byggede scenerne og brugte mine kommentarer til at rette dem til.",
         "Gå gennem diagrammet for at se, hvem der gjorde hvad."
       ],
       [

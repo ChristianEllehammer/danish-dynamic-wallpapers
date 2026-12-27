@@ -36,7 +36,6 @@
     .chapter-copy p { margin: 0 0 .85rem; }
     .chapter-quotes { margin: .85rem 0 0; padding-left: .95rem; border-left: 2px solid var(--line); }
     .chapter-quotes blockquote { margin: 0 0 .65rem; font: 500 1rem/1.35 var(--serif); }
-    .chapter-quotes cite { display: block; color: var(--soft); font: normal .73rem/1.3 system-ui, sans-serif; }
     .detail { border-left: 2px solid var(--line); padding-left: .95rem; margin-top: 1.15rem; }
     .detail h2 { margin: 0 0 .3rem; font: 650 .85rem/1.4 system-ui, sans-serif; }
     .detail p, .story-tail { color: var(--soft); font-size: .94rem; line-height: 1.55; }
@@ -643,7 +642,6 @@
           quote.append(item("p", language === "da" ? `»${text}«` : `“${text}”`));
           return quote;
         }));
-        if (quotes.length) byId("quotes").append(item("cite", "Christian"));
         const deep = byId("deep");
         deep.hidden = levelIndex === 0;
         byId("deep-title").textContent = t.deep;

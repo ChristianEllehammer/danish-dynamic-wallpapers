@@ -1,7 +1,7 @@
 const storyDepth = {
   "one-sentence": {
     agents: [
-      ["Brief", "Opgave", "Christian asked for a dynamic Mac wallpaper showing Copenhagen. The agent chose the first skyline and palette.", "Christian bad om en dynamisk Mac-baggrund med København. Agenten valgte den første silhuet og farvepalet."],
+      ["Brief", "Opgave", "I asked for a dynamic Mac wallpaper showing Copenhagen. The agent chose the first skyline and palette.", "Jeg bad om en dynamisk Mac-baggrund med København. Agenten valgte den første silhuet og farvepalet."],
       ["Tools", "Værktøjer", "Drawing code made the views. A separate packer put the pictures and the sun positions into one file.", "Tegnekode lavede billederne. Et andet værktøj samlede billederne og solens positioner i én fil."],
       ["Check", "Tjek", "The first gallery showed the same skyline over a day. That made it easy to inspect the change from daylight to night.", "Det første galleri viste samme silhuet gennem et døgn. Så var det muligt at tjekke skiftet fra dag til nat."],
       ["What had to change", "Det måtte ændres", "The skyline drew recognisable shapes, but the street was invented. The next brief was to build the actual harbour.", "Silhuetten havde genkendelige former, men gaden var opdigtet. Næste opgave var at bygge den rigtige havn."],
@@ -30,7 +30,7 @@ const storyDepth = {
   },
   "look-closer": {
     agents: [
-      ["Brief", "Opgave", "Christian spotted the difference between the model and a real street photo. The task was to rebuild the details that identified the place.", "Christian så forskellen mellem modellen og et foto af gaden. Opgaven blev at bygge de detaljer, der gjorde stedet genkendeligt."],
+      ["Brief", "Opgave", "I spotted the difference between the model and a real street photo. The task was to rebuild the details that identified the place.", "Jeg så forskellen mellem modellen og et foto af gaden. Opgaven blev at bygge de detaljer, der gjorde stedet genkendeligt."],
       ["Tools", "Værktøjer", "The agent used reference photos and a geometry script to replace the guessed sign with measured parts.", "Agenten brugte fotos og et script til at erstatte det omtrentlige skilt med opmålte dele."],
       ["Check", "Tjek", "Save the same crop before and after the edit so the lettering, shapes and supports can be checked directly.", "Gem det samme udsnit før og efter rettelsen, så bogstaver, former og ophæng kan sammenlignes direkte."],
     ],
@@ -46,7 +46,7 @@ const storyDepth = {
     agents: [
       ["Brief", "Opgave", "Give the quayside a believable mix of people, with room to move and somewhere to sit.", "Få kajen til at se ud, som om forskellige mennesker bruger den, med plads til at gå og sidde."],
       ["Tools", "Værktøjer", "The build used a library of bodies, faces, clothes and poses. A street plan gave them specific positions.", "Bygget brugte et bibliotek af kroppe, ansigter, tøj og stillinger. Gadeplanen gav dem bestemte pladser."],
-      ["What the first check missed", "Det overså det første tjek", "Repeated faces and a floating seated figure remained in a picture Christian saw. His notes turned both into concrete checks.", "Ens ansigter og en svævende person var stadig synlige på et billede, Christian så. Hans noter gjorde begge fejl konkrete at tjekke."],
+      ["What the first check missed", "Det overså det første tjek", "Repeated faces and a floating seated figure remained in a picture I saw. My notes turned both into concrete checks.", "Ens ansigter og en svævende person var stadig synlige på et billede, jeg så. Mine noter pegede på to ting, vi kunne tjekke."],
       ["Recheck", "Tjek igen", "Render the same part of the quay after the corrections. Check seat contact, gaze and room between figures.", "Lav et nyt billede af samme kajudsnit efter rettelserne. Tjek sædekontakt, blikretning og plads mellem figurerne."],
     ],
     modeling: [
@@ -117,9 +117,9 @@ const storyDepth = {
   },
   "the-team": {
     agents: [
-      ["Brief", "Opgave", "Christian's visual note identifies the symptom. The coordinator aims the task at an object and a check the builder can repeat.", "Christians billednote viser symptomet. Tovholderen retter opgaven mod et objekt og et tjek, som byggeren kan gentage."],
+      ["Brief", "Opgave", "I point out what looks wrong in the picture. The coordinator aims the task at an object and a check the builder can repeat.", "Jeg peger på det, der ser forkert ud i billedet. Tovholderen retter opgaven mod et objekt og et tjek, som byggeren kan gentage."],
       ["Tools", "Værktøjer", "Agents used local scripts, reference pictures, a shared scene and a render queue. A file fingerprint identifies the approved inputs to a job.", "Agenterne brugte scripts, referencebilleder, en fælles scene og en kø. Et filfingeraftryk identificerer de godkendte dele til jobbet."],
-      ["Check", "Tjek", "A checker reviews the new crop against the reported fault. Christian still decides whether the result feels right.", "En kontrollør sammenligner det nye udsnit med den fundne fejl. Christian vurderer stadig, om resultatet ser rigtigt ud."],
+      ["Check", "Tjek", "A checker reviews the new crop against the reported fault. I still decide whether the result feels right.", "En kontrollør sammenligner det nye udsnit med den fundne fejl. Jeg vurderer stadig, om resultatet ser rigtigt ud."],
       ["What gets sent back", "Det sendes tilbage", "A successful render is only a completed picture. If the scene still has the fault, the picture goes back with a specific place to inspect.", "En vellykket billedberegning giver et færdigt billede. Hvis scenen stadig har fejlen, sendes billedet tilbage med et bestemt sted at undersøge."],
     ],
     modeling: [

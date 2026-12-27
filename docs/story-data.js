@@ -137,4 +137,98 @@ const storyScenes = {
       ["Den beregnede metode gemte lufturo i skyernes rumfang og målte, hvor meget sollys der kom igennem. Fotometoden brugte HDR-billeder af hele himmelkuglen, rettede dagslyset ind efter den beregnede sol og tilpassede skyernes farver.", "Himlen blev også brugt som lyskilde og kunne ses i vandets spejling.", "Én himmel til lys og spejling"],
     ],
   },
+  "the-real-place": {
+    "focus": "31% 57%",
+    "before": 0,
+    "after": 1,
+    "initialCompare": false,
+    "initial": 0,
+    "versions": [
+      {
+        "file": "place-map",
+        "label": [
+          "Map",
+          "Kort"
+        ],
+        "alt": [
+          "Building outlines on either side of the Nyhavn canal.",
+          "Husenes omrids på begge sider af kanalen i Nyhavn."
+        ],
+        "credit": {
+          "title": "© OpenStreetMap contributors · ODbL",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      },
+      {
+        "file": "place-camera",
+        "label": [
+          "Camera",
+          "Kamera"
+        ],
+        "alt": [
+          "The camera position at the west end and its direction down the canal.",
+          "Kamerapunktet i vest og blikket ned ad kanalen."
+        ],
+        "credit": {
+          "title": "© OpenStreetMap contributors · ODbL",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      },
+      {
+        "file": "place-rebuilt",
+        "label": [
+          "Rebuilt street",
+          "Gaden genopbygget"
+        ],
+        "alt": [
+          "The rebuilt Nyhavn from the canal camera.",
+          "Det genopbyggede Nyhavn fra kameraet ved kanalen."
+        ],
+        "single": true,
+        "credit": {
+          "title": "© OpenStreetMap contributors · ODbL",
+          "url": "https://www.openstreetmap.org/copyright"
+        }
+      }
+    ],
+    "counts": [
+      [
+        2,
+        "Map views here",
+        "Kortvisninger her"
+      ]
+    ],
+    "en": [
+      [
+        "The first houses could have stood anywhere. The map showed where the canal bends and where the real houses stand.",
+        "The camera moved to the end of the canal, where you could look along both quays."
+      ],
+      [
+        "The agents looked up building outlines and compared the street with reference photos.",
+        "A camera view made it possible to spot a missing building, an invented sign or a bridge in the wrong place.",
+        "Check against the place"
+      ],
+      [
+        "OpenStreetMap outlines were projected into metres along and across the quay. Photo measurements set the front heights, windows and gables.",
+        "The camera was placed in scene coordinates and its view checked along the canal.",
+        "From outlines to façades"
+      ]
+    ],
+    "da": [
+      [
+        "De første huse kunne have stået hvor som helst. Kortet viste, hvor kanalen drejer, og hvor de rigtige huse står.",
+        "Kameraet flyttede til enden af kanalen, hvor man kan se langs begge kajer."
+      ],
+      [
+        "Agenterne slog husenes omrids op og sammenlignede gaden med fotos.",
+        "Fra kameraet kunne de se, om et hus manglede, et skilt var opdigtet, eller en bro lå forkert.",
+        "Tjek mod det rigtige sted"
+      ],
+      [
+        "OpenStreetMaps omrids blev omsat til meter langs og på tværs af kajen. Mål fra fotos bestemte facadehøjder, vinduer og gavle.",
+        "Kameraet blev placeret i scenens koordinater, og udsynet langs kanalen blev tjekket.",
+        "Fra omrids til facader"
+      ]
+    ]
+  },
 };

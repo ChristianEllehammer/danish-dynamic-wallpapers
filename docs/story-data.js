@@ -673,4 +673,105 @@ const storyScenes = {
       ]
     ]
   },
+  "the-fault-hunt": {
+    "focus": "35% 36%",
+    "before": 2,
+    "after": 3,
+    "initialCompare": false,
+    "initial": 0,
+    "versions": [
+      {
+        "file": "inspect-whole",
+        "label": [
+          "Whole picture",
+          "Hele billedet"
+        ],
+        "alt": [
+          "The complete canal view before a close inspection.",
+          "Hele kanalmotivet før et nærmere tjek."
+        ],
+        "single": true,
+        "fit": true
+      },
+      {
+        "file": "inspect-grid",
+        "label": [
+          "Inspection grid",
+          "Tjekfelter"
+        ],
+        "alt": [
+          "The same picture with eight columns and eight rows marked.",
+          "Samme billede med otte markerede rækker og kolonner."
+        ],
+        "single": true,
+        "fit": true
+      },
+      {
+        "file": "inspect-roof-before",
+        "label": [
+          "Roof before",
+          "Tag før"
+        ],
+        "alt": [
+          "Roof tiles overlap the lower glass on the dormers.",
+          "Tagsten dækker bunden af vinduerne i kvistene."
+        ]
+      },
+      {
+        "file": "inspect-roof-after",
+        "label": [
+          "Roof after",
+          "Tag efter"
+        ],
+        "alt": [
+          "The dormer window sits above a clear sill.",
+          "Kvistvinduet har nu fri bund over sålbænken."
+        ]
+      }
+    ],
+    "counts": [
+      [
+        64,
+        "Inspection squares",
+        "Felter til tjek"
+      ],
+      [
+        2,
+        "Saved roof views here",
+        "Gemte visninger af taget her"
+      ]
+    ],
+    "en": [
+      [
+        "From a distance, the street looked finished. Close up, roof tiles covered part of a window.",
+        "The team split the picture into squares. Open the grid, then compare the roof before and after the fix."
+      ],
+      [
+        "A second agent inspected crops of the image. Small squares made it possible to give a precise location for a fault.",
+        "The builder changed the scene and sent back the same crop to check that the repair worked.",
+        "Find it, then check it again"
+      ],
+      [
+        "The inspection tool split the full-size image into 640 × 416 pixel tiles. It enlarged the tiles and skipped sheets that contained almost no detail.",
+        "In the roof crop, the lower glass had overlapped the roof tiles. A board and sill separated them in the next build.",
+        "What the crop exposed"
+      ]
+    ],
+    "da": [
+      [
+        "På afstand så gaden færdig ud. Tæt på dækkede tagsten en del af et vindue.",
+        "Holdet delte billedet op i felter. Se felterne, og sammenlign derefter taget før og efter rettelsen."
+      ],
+      [
+        "En anden agent gennemgik udsnit af billedet. Små felter gjorde det muligt at pege præcist på en fejl.",
+        "Byggeren rettede scenen og sendte samme udsnit tilbage, så ændringen kunne tjekkes.",
+        "Find fejlen og tjek igen"
+      ],
+      [
+        "Tjekværktøjet delte det fulde billede i felter på 640 × 416 pixels. Det forstørrede felterne og sprang ark over, hvis de næsten ingen detaljer havde.",
+        "På udsnittet af taget lå glasset ind i tagstenene. Et bræt og en sålbænk skilte dem ad i næste udgave.",
+        "Det viste udsnittet"
+      ]
+    ]
+  },
 };

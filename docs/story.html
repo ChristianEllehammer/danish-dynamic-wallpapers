@@ -54,6 +54,14 @@
     .camera { transform-origin: var(--focus); transform: scale(var(--camera-scale)); }
     .story-frame.move { animation: approach 4.8s ease-out both; }
     .story-frame.interacting { animation-play-state: paused; }
+    .workflow { position: absolute; inset: 0; display: grid; align-content: center; gap: clamp(.85rem, 3vw, 2rem);
+      padding: clamp(1rem, 4vw, 4rem); background: color-mix(in srgb, var(--accent) 6%, var(--bg)); }
+    .workflow ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem;
+      list-style: none; margin: 0; padding: 0; }
+    .workflow button { position: relative; width: 100%; padding: .5rem .3rem; min-height: 3.1rem; text-wrap: balance; }
+    .workflow li + li button::before { content: ""; position: absolute; top: 50%; left: -.57rem; width: .56rem; height: 1px; background: var(--soft); }
+    .workflow p { margin: 0; min-height: 4.65em; color: var(--soft); font-size: clamp(.83rem, 1.25vw, 1.05rem); line-height: 1.55; }
+    .picture.fit { object-fit: contain; }
     .picture { max-width: none; object-fit: cover; object-position: var(--focus); pointer-events: none; }
     .before-layer { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--split, 48%)) 0 0); }
     .story-frame.comparing { cursor: ew-resize; touch-action: pan-y pinch-zoom; user-select: none; }
@@ -138,6 +146,8 @@
       .settings { justify-content: space-between; }
       .story-main { padding-top: 1.05rem; }
       .story-frame { aspect-ratio: 1.38; }
+      .workflow ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .workflow li:nth-child(3) button::before { display: none; }
       .versions button { flex: 1; }
       .story-footer { position: sticky; bottom: 0; z-index: 2; background: var(--bg); padding-inline: var(--paper-edge); }
     }
@@ -174,6 +184,10 @@
           <div id="frame" class="story-frame">
             <div class="camera"><img id="later" class="picture" alt="" draggable="false"></div>
             <div id="before-layer" class="before-layer" hidden><div class="camera"><img id="earlier" class="picture" alt="" draggable="false"></div></div>
+            <div class="workflow" id="workflow" hidden>
+              <ol id="workflow-steps"></ol>
+              <p id="workflow-note" aria-live="polite"></p>
+            </div>
             <input id="split" class="split-range" type="range" min="0" max="100" step="1" value="48" hidden>
             <span id="left-label" class="image-label left" aria-hidden="true" hidden></span>
             <span id="right-label" class="image-label right" aria-hidden="true" hidden></span>
@@ -260,6 +274,7 @@
       }
 
       function picture(node, version) {
+        node.classList.toggle("fit", Boolean(version.fit));
         node.alt = version.alt[language === "da" ? 1 : 0];
         const src = imageURL(version);
         if (node.getAttribute("src") !== src) node.src = src;
@@ -285,8 +300,21 @@
         const t = storyUI[language];
         const lang = language === "da" ? 1 : 0;
         const earlier = scene.versions[scene.before];
-        byId("compare").hidden = !earlier;
         const later = scene.versions[selected];
+        const workflow = scene.mode === "workflow";
+        byId("workflow").hidden = !workflow;
+        byId("later").parentNode.hidden = workflow;
+        byId("compare").hidden = !earlier;
+        if (workflow) {
+          const steps = byId("workflow-steps");
+          for (const [index, button] of [...steps.querySelectorAll("button")].entries()) {
+            button.textContent = scene.versions[index].label[lang];
+            button.setAttribute("aria-pressed", index === selected);
+          }
+          byId("workflow-note").textContent = later.alt[lang];
+          byId("picture-note").textContent = "";
+          return;
+        }
         frame.classList.toggle("comparing", comparing);
         byId("before-layer").hidden = !comparing;
         byId("line").hidden = !comparing;
@@ -314,10 +342,36 @@
         }
       }
 
+      function selectVersion(index) {
+        interact();
+        const scene = storyScenes[key];
+        const current = state.get(key);
+        current.comparing = current.comparing && comparable(scene, index);
+        current.selected = index;
+        byId("image-error").hidden = true;
+        drawPicture();
+      }
+
       function drawVersions() {
         const t = storyUI[language];
         const lang = language === "da" ? 1 : 0;
+        const scene = storyScenes[key];
         const strip = byId("versions");
+        strip.hidden = scene.mode === "workflow";
+        if (strip.hidden) {
+          const steps = byId("workflow-steps");
+          if (!steps.children.length) {
+            steps.replaceChildren(...scene.versions.map((_, index) => {
+              const row = item("li");
+              const button = item("button");
+              button.type = "button";
+              button.addEventListener("click", () => selectVersion(index));
+              row.append(button);
+              return row;
+            }));
+          }
+          return;
+        }
         strip.setAttribute("aria-label", t.versions);
         storyScenes[key].versions.forEach((version, index) => {
           let button = strip.children[index];
@@ -327,15 +381,7 @@
             const thumb = item("img");
             thumb.alt = "";
             button.append(thumb, item("span"));
-            button.addEventListener("click", () => {
-              interact();
-              const scene = storyScenes[key];
-              const current = state.get(key);
-              current.comparing = current.comparing && comparable(scene, index);
-              current.selected = index;
-              byId("image-error").hidden = true;
-              drawPicture();
-            });
+            button.addEventListener("click", () => selectVersion(index));
             strip.append(button);
           }
           button.firstChild.src = imageURL(version, true);
@@ -428,7 +474,7 @@
 
       function prepareNext() {
         const next = storyScenes[available[available.indexOf(key) + 1]];
-        if (!next) return;
+        if (!next || next.mode === "workflow") return;
         for (const index of new Set([next.initial ?? next.after, next.before].filter(Number.isInteger))) {
           const image = new Image();
           image.fetchPriority = "low";
@@ -589,7 +635,7 @@
 
       for (const id of ["earlier", "later"]) {
         byId(id).addEventListener("error", event => {
-          if (id === "later" || !event.target.closest("[hidden]")) byId("image-error").hidden = false;
+          if (!event.target.closest("[hidden]")) byId("image-error").hidden = false;
         });
       }
       byId("retry").addEventListener("click", () => {

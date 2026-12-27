@@ -585,4 +585,92 @@ const storyScenes = {
       ]
     ]
   },
+  "the-team": {
+    "focus": "50% 50%",
+    "before": null,
+    "after": 0,
+    "initialCompare": false,
+    "mode": "workflow",
+    "versions": [
+      {
+        "label": [
+          "Direction",
+          "Retning"
+        ],
+        "alt": [
+          "Christian picks the place and points out what does not look right.",
+          "Christian vælger stedet og peger på det, der ser forkert ud."
+        ]
+      },
+      {
+        "label": [
+          "Build",
+          "Byg"
+        ],
+        "alt": [
+          "A coordinator divides the work. Agents build parts of the scene and a shared build puts them together.",
+          "En tovholder fordeler arbejdet. Agenterne bygger hver sin del, og delene samles i én scene."
+        ]
+      },
+      {
+        "label": [
+          "Render",
+          "Lav billeder"
+        ],
+        "alt": [
+          "The render queue sends the scene and times to a PC with a graphics card. Another computer helps when idle.",
+          "Køen sender scenen og tidspunkterne til en pc med et grafikkort. En anden computer hjælper, når den er ledig."
+        ]
+      },
+      {
+        "label": [
+          "Check",
+          "Tjek"
+        ],
+        "alt": [
+          "Agents check crops. Christian looks at the full picture and can send it back for another round.",
+          "Agenterne tjekker udsnit. Christian ser på hele billedet og kan sende det tilbage til endnu en runde."
+        ]
+      }
+    ],
+    "counts": [
+      [
+        4,
+        "Steps in the diagram",
+        "Trin i diagrammet"
+      ]
+    ],
+    "en": [
+      [
+        "Christian chose the places and looked at the pictures. Agents did the building and turned his comments into another round of work.",
+        "Step through the diagram to see who did what."
+      ],
+      [
+        "A coordinator split up the work and joined the parts into one scene. Render jobs went into a queue.",
+        "A file fingerprint identified exactly which build the render request was approved to use. The resulting pictures went back for inspection.",
+        "The handoff"
+      ],
+      [
+        "The build recipe ran each component script in order and checked the fingerprints of the inputs. The main render queue ran on a PC with a graphics card.",
+        "The second computer could take a job when idle. Keeping the same build and time settings made the images comparable.",
+        "Shared setup"
+      ]
+    ],
+    "da": [
+      [
+        "Christian valgte stederne og kiggede på billederne. Agenterne byggede dem og omsatte hans kommentarer til endnu en runde.",
+        "Gå gennem diagrammet for at se, hvem der gjorde hvad."
+      ],
+      [
+        "En tovholder delte arbejdet op og samlede delene i én scene. Job til billedberegning kom i en kø.",
+        "Et fingeraftryk af filen viste præcis, hvilken udgave jobbet var godkendt til at bruge. Billederne blev sendt tilbage til tjek.",
+        "Sådan gik opgaven videre"
+      ],
+      [
+        "Byggeopskriften kørte delene i rækkefølge og tjekkede filernes fingeraftryk. Det meste billedarbejde kørte fra en kø på en pc med et grafikkort.",
+        "Den anden computer kunne tage et job, når den var ledig. Samme scene og tidsindstillinger gjorde billederne sammenlignelige.",
+        "Fælles opsætning"
+      ]
+    ]
+  },
 };

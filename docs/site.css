@@ -34,3 +34,4 @@ ol.how{padding-left:1.3rem;max-width:42rem}footer{margin-top:4rem;padding-block:
 [hidden]{display:none!important}
 .more{margin:1.5rem 0 0}.two{display:grid;gap:0 3rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}.two ul,.two ol{margin:0 0 1rem;padding-left:1.3rem;max-width:42rem}.two li{margin:.45rem 0}
 #order [aria-current]{font-weight:600}#order span{margin-left:.6rem;color:var(--accent)}
+.stage.busy img.on{opacity:.3}

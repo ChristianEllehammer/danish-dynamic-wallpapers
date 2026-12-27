@@ -323,6 +323,8 @@
       const byId = id => document.getElementById(id);
       const frame = byId("frame");
       const split = byId("split");
+      const storyImages = [byId("earlier"), byId("later")];
+      const failedImages = new WeakSet();
       const archive = byId("archive");
       const viewer = byId("archive-viewer");
       let archiveLanguage;
@@ -381,6 +383,12 @@
         return url;
       }
 
+      function savePictureState() {
+        const url = chapterURL(key);
+        history.replaceState(null, "", url);
+        byId("chapter-bar").querySelector('[aria-current="step"]').href = url.href;
+      }
+
       function imageURL(version, thumb = false) {
         return `img/story/${thumb ? version.thumb || version.file : version.file}${thumb ? "-thumb" : ""}.webp`;
       }
@@ -391,7 +399,15 @@
         const src = version.animated && !motion.matches
           ? imageURL({ file: version.animated })
           : imageURL(version);
-        if (node.getAttribute("src") !== src) node.src = src;
+        if (node.getAttribute("src") !== src) {
+          failedImages.delete(node);
+          node.src = src;
+        }
+      }
+
+      function showImageError() {
+        byId("image-error").hidden = !storyImages.some(image =>
+          failedImages.has(image) && !image.closest("[hidden]"));
       }
 
       function setBoundary(value) {
@@ -445,6 +461,7 @@
         split.hidden = !comparing;
         picture(byId("later"), later);
         if (comparing) picture(byId("earlier"), earlier);
+        showImageError();
         split.setAttribute("aria-label", t.slider);
         byId("left-label").textContent = workflow ? t.beforePhoto : earlier?.label[lang] || "";
         byId("right-label").textContent = workflow ? t.afterPhoto : later.label[lang];
@@ -549,9 +566,8 @@
           ? index === scene.after
           : current.comparing && comparable(scene, index);
         current.selected = index;
-        byId("image-error").hidden = true;
         drawPicture();
-        history.replaceState(null, "", chapterURL(key));
+        savePictureState();
       }
 
       function drawVersions() {
@@ -710,7 +726,6 @@
         const scene = storyScenes[key];
         frame.style.setProperty("--focus", scene.focus);
         frame.classList.remove("interacting", "move");
-        byId("image-error").hidden = true;
         drawText();
         drawVersions();
         drawPicture();
@@ -852,9 +867,8 @@
         if (current.comparing && !comparable(scene, current.selected)) {
           current.selected = scene.after;
         }
-        byId("image-error").hidden = true;
         drawPicture();
-        history.replaceState(null, "", chapterURL(key));
+        savePictureState();
       });
 
       function placeLine(event) {
@@ -888,12 +902,15 @@
         if (drag?.id !== event.pointerId) return;
         if (!drag.active && Math.abs(event.clientY - drag.y) < 7) placeLine(event);
         drag = null;
-        history.replaceState(null, "", chapterURL(key));
+        savePictureState();
       });
-      frame.addEventListener("pointercancel", () => { drag = null; });
+      frame.addEventListener("pointercancel", () => {
+        if (drag?.active) savePictureState();
+        drag = null;
+      });
       split.addEventListener("focus", interact);
       split.addEventListener("input", () => setBoundary(Number(split.value)));
-      split.addEventListener("change", () => history.replaceState(null, "", chapterURL(key)));
+      split.addEventListener("change", savePictureState);
 
       let touchStart = null;
       const main = document.querySelector("main");
@@ -921,16 +938,23 @@
         }
       });
 
-      for (const id of ["earlier", "later"]) {
-        byId(id).addEventListener("error", event => {
-          if (!event.target.closest("[hidden]")) byId("image-error").hidden = false;
+      for (const image of storyImages) {
+        image.addEventListener("error", () => {
+          if (image.hasAttribute("src")) failedImages.add(image);
+          showImageError();
+        });
+        image.addEventListener("load", () => {
+          failedImages.delete(image);
+          showImageError();
         });
       }
       byId("retry").addEventListener("click", () => {
-        byId("image-error").hidden = true;
-        for (const id of ["earlier", "later"]) byId(id).removeAttribute("src");
+        for (const image of storyImages) {
+          if (failedImages.has(image) && !image.closest("[hidden]")) image.removeAttribute("src");
+        }
         drawPicture();
-        byId("compare").focus();
+        const compare = byId("compare");
+        (compare.hidden ? byId("chapter-title") : compare).focus({preventScroll: true});
       });
       document.querySelector(".skip").addEventListener("click", event => {
         event.preventDefault();

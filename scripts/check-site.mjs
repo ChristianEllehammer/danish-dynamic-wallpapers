@@ -21,18 +21,41 @@ function read(path) {
   return readFileSync(new URL(path, docs), "utf8");
 }
 
+function checkStyles(css, source) {
+  for (const [, quoted, bare] of css.matchAll(/\burl\(\s*(?:["']([^"']+)["']|([^\s)]+))\s*\)/gi)) {
+    asset(quoted ?? bare, source);
+  }
+}
+
 for (const path of ["index.html", "history.html", "credits.html", "story.html"]) {
   const page = read(path);
-  for (const [, url] of page.matchAll(/\b(?:href|src)="([^"]+)"/g)) asset(url, path);
+  for (const [, url] of page.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
+    asset(url, path);
+    if (!/^(?:[a-z]+:|\/\/)/i.test(url) && url.split(/[?#]/)[0].endsWith(".css")) {
+      checkStyles(read(url), url);
+    }
+  }
+  for (const [, css] of page.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)) checkStyles(css, path);
   for (const [, code] of page.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)) {
     new Script(code, { filename: path });
   }
 }
 
 function checkMedia(value, source) {
-  if (typeof value === "string" && /^(img|video)\//.test(value)) asset(value, source);
-  if (value !== null && typeof value === "object") {
-    for (const child of Object.values(value)) checkMedia(child, source);
+  if (value === null || typeof value !== "object") return;
+  for (const [field, child] of Object.entries(value)) {
+    if (field === "frames") {
+      for (const [full, , thumb] of child) {
+        asset(full, source);
+        asset(thumb, source);
+      }
+    } else if (field === "play") {
+      for (const frame of child) asset(frame, source);
+    } else if (typeof child === "string" && ["img", "thumb", "a", "b", "video"].includes(field)) {
+      asset(child, source);
+    } else {
+      checkMedia(child, source);
+    }
   }
 }
 

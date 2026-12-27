@@ -19,7 +19,7 @@ const storyUI = {
     chapter: "Chapter", chapters: "Chapters", coming: "Coming", comingCount: count => `${count} coming`, previous: "Previous", next: "Next chapter",
     start: "Back to the start", versions: "Image versions", compare: "Compare",
     slider: "Reveal more of the earlier image", reveal: value => `${value}% earlier image`,
-    credits: "Image credits", earlier: "Earlier", later: "Later", skip: "Skip to chapter",
+    dayPlay: "Play the day", dayPause: "Pause the day", dayTime: "Time of day", credits: "Image credits", earlier: "Earlier", later: "Later", skip: "Skip to chapter",
     showVersion: name => `Show ${name}`, loadError: "The image could not load.", retry: "Try again",
   },
   da: {
@@ -27,7 +27,7 @@ const storyUI = {
     chapter: "Kapitel", chapters: "Kapitler", coming: "På vej", comingCount: count => `${count} på vej`, previous: "Forrige", next: "Næste kapitel",
     start: "Tilbage til start", versions: "Billedversioner", compare: "Sammenlign",
     slider: "Vis mere af det tidligere billede", reveal: value => `${value} % af det tidligere billede`,
-    credits: "Billedkreditering", earlier: "Tidligere", later: "Senere", skip: "Gå til kapitlet",
+    dayPlay: "Afspil døgnet", dayPause: "Sæt på pause", dayTime: "Tidspunkt", credits: "Billedkreditering", earlier: "Tidligere", later: "Senere", skip: "Gå til kapitlet",
     showVersion: name => `Vis ${name}`, loadError: "Billedet kunne ikke hentes.", retry: "Prøv igen",
   },
 };
@@ -771,6 +771,385 @@ const storyScenes = {
         "Tjekværktøjet delte det fulde billede i felter på 640 × 416 pixels. Det forstørrede felterne og sprang ark over, hvis de næsten ingen detaljer havde.",
         "På udsnittet af taget lå glasset ind i tagstenene. Et bræt og en sålbænk skilte dem ad i næste udgave.",
         "Det viste udsnittet"
+      ]
+    ]
+  },
+  "one-day": {
+    "focus": "31% 49%",
+    "before": null,
+    "after": 9,
+    "initialCompare": false,
+    "mode": "day",
+    "versions": [
+      {
+        "file": "day-00",
+        "label": [
+          "00:09",
+          "00.09"
+        ],
+        "alt": [
+          "Nyhavn at 00:09 in the New Year preview.",
+          "Nyhavn kl. 00.09 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Grzegorz Wronkowski / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/farmland_overcast"
+          },
+          {
+            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
+            "url": "credits.html"
+          }
+        ]
+      },
+      {
+        "file": "day-01",
+        "label": [
+          "06:32",
+          "06.32"
+        ],
+        "alt": [
+          "Nyhavn at 06:32 in the New Year preview.",
+          "Nyhavn kl. 06.32 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Greg Zaal / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/lenong_1"
+          }
+        ]
+      },
+      {
+        "file": "day-02",
+        "label": [
+          "07:18",
+          "07.18"
+        ],
+        "alt": [
+          "Nyhavn at 07:18 in the New Year preview.",
+          "Nyhavn kl. 07.18 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Jarod Guest, Sergej Majboroda / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/evening_road_01_puresky"
+          }
+        ]
+      },
+      {
+        "file": "day-03",
+        "label": [
+          "07:51",
+          "07.51"
+        ],
+        "alt": [
+          "Nyhavn at 07:51 in the New Year preview.",
+          "Nyhavn kl. 07.51 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Greg Zaal / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/umhlanga_sunrise"
+          }
+        ]
+      },
+      {
+        "file": "day-04",
+        "label": [
+          "08:22",
+          "08.22"
+        ],
+        "alt": [
+          "Nyhavn at 08:22 in the New Year preview.",
+          "Nyhavn kl. 08.22 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Dimitrios Savva, Jarod Guest / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/flamingo_pan"
+          }
+        ]
+      },
+      {
+        "file": "day-05",
+        "label": [
+          "08:56",
+          "08.56"
+        ],
+        "alt": [
+          "Nyhavn at 08:56 in the New Year preview.",
+          "Nyhavn kl. 08.56 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Dimitrios Savva, Jarod Guest / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/minedump_flats"
+          }
+        ]
+      },
+      {
+        "file": "day-06",
+        "label": [
+          "09:10",
+          "09.10"
+        ],
+        "alt": [
+          "Nyhavn at 09:10 in the New Year preview.",
+          "Nyhavn kl. 09.10 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Dimitrios Savva, Jarod Guest / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/fouriesburg_mountain_lookout"
+          }
+        ]
+      },
+      {
+        "file": "day-07",
+        "label": [
+          "09:37",
+          "09.37"
+        ],
+        "alt": [
+          "Nyhavn at 09:37 in the New Year preview.",
+          "Nyhavn kl. 09.37 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Greg Zaal, Jarod Guest / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/kloppenheim_06_puresky"
+          }
+        ]
+      },
+      {
+        "file": "day-08",
+        "label": [
+          "10:57",
+          "10.57"
+        ],
+        "alt": [
+          "Nyhavn at 10:57 in the New Year preview.",
+          "Nyhavn kl. 10.57 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Alexander Scholten / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/lake_pier"
+          }
+        ]
+      },
+      {
+        "file": "day-09",
+        "label": [
+          "12:09",
+          "12.09"
+        ],
+        "alt": [
+          "Nyhavn at 12:09 in the New Year preview.",
+          "Nyhavn kl. 12.09 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Andreas Mischok / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/oberer_kuhberg"
+          }
+        ]
+      },
+      {
+        "file": "day-10",
+        "label": [
+          "13:20",
+          "13.20"
+        ],
+        "alt": [
+          "Nyhavn at 13:20 in the New Year preview.",
+          "Nyhavn kl. 13.20 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Grzegorz Wronkowski / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/ludwikowice_farmland"
+          }
+        ]
+      },
+      {
+        "file": "day-11",
+        "label": [
+          "14:41",
+          "14.41"
+        ],
+        "alt": [
+          "Nyhavn at 14:41 in the New Year preview.",
+          "Nyhavn kl. 14.41 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Jarod Guest, Sergej Majboroda / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/quarry_04_puresky"
+          }
+        ]
+      },
+      {
+        "file": "day-12",
+        "label": [
+          "15:07",
+          "15.07"
+        ],
+        "alt": [
+          "Nyhavn at 15:07 in the New Year preview.",
+          "Nyhavn kl. 15.07 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Sergej Majboroda / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/sunset_in_the_chalk_quarry"
+          }
+        ]
+      },
+      {
+        "file": "day-13",
+        "label": [
+          "15:21",
+          "15.21"
+        ],
+        "alt": [
+          "Nyhavn at 15:21 in the New Year preview.",
+          "Nyhavn kl. 15.21 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Jarod Guest, Sergej Majboroda / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/industrial_sunset_puresky"
+          }
+        ]
+      },
+      {
+        "file": "day-14",
+        "label": [
+          "15:55",
+          "15.55"
+        ],
+        "alt": [
+          "Nyhavn at 15:55 in the New Year preview.",
+          "Nyhavn kl. 15.55 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Sergej Majboroda / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/evening_field"
+          },
+          {
+            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
+            "url": "credits.html"
+          }
+        ]
+      },
+      {
+        "file": "day-15",
+        "label": [
+          "16:26",
+          "16.26"
+        ],
+        "alt": [
+          "Nyhavn at 16:26 in the New Year preview.",
+          "Nyhavn kl. 16.26 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Adrian Kubasa / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/etzwihl"
+          },
+          {
+            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
+            "url": "credits.html"
+          }
+        ]
+      },
+      {
+        "file": "day-16",
+        "label": [
+          "16:59",
+          "16.59"
+        ],
+        "alt": [
+          "Nyhavn at 16:59 in the New Year preview.",
+          "Nyhavn kl. 16.59 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Sergej Majboroda / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/straw_rolls_field_01"
+          },
+          {
+            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
+            "url": "credits.html"
+          }
+        ]
+      },
+      {
+        "file": "day-17",
+        "label": [
+          "17:45",
+          "17.45"
+        ],
+        "alt": [
+          "Nyhavn at 17:45 in the New Year preview.",
+          "Nyhavn kl. 17.45 i nytårsprøven."
+        ],
+        "credit": [
+          {
+            "title": "Dimitrios Savva, Jarod Guest / Poly Haven · CC0",
+            "url": "https://polyhaven.com/a/citrus_orchard_road_puresky"
+          },
+          {
+            "title": "Firework photographs · Paulius Malinovskis · CC BY 2.0",
+            "url": "credits.html"
+          }
+        ]
+      }
+    ],
+    "counts": [
+      [
+        18,
+        "Pictures across the day",
+        "Billeder gennem døgnet"
+      ],
+      [
+        "5120 × 3328",
+        "Original pixels per picture",
+        "Pixels i hvert originalbillede"
+      ]
+    ],
+    "en": [
+      [
+        "The view stays put while the light changes. Step from midnight through sunrise, midday and the return of the fireworks.",
+        "On a Mac, the wallpaper can change by itself as the sun moves."
+      ],
+      [
+        "Before release, the team looks through the entire day, including the awkward transitions around sunrise and dusk.",
+        "The packaged file is opened again to check that each picture and its sun position are in the right place.",
+        "Check the whole day"
+      ],
+      [
+        "The wallpaper is a HEIC image collection. Its solar metadata pairs each picture index with a sun altitude and azimuth.",
+        "This preview uses the same fixed camera throughout. The time slider walks through the actual render slots.",
+        "How the Mac picks a picture"
+      ]
+    ],
+    "da": [
+      [
+        "Udsigten bliver på plads, mens lyset skifter. Gå fra midnat over solopgang og middag, til fyrværkeriet kommer tilbage.",
+        "På en Mac kan baggrunden skifte af sig selv, mens solen flytter sig."
+      ],
+      [
+        "Før udgivelse gennemgår holdet hele døgnet, også de svære skift omkring solopgang og skumring.",
+        "Den samlede fil åbnes igen for at tjekke, at hvert billede og solens position ligger det rigtige sted.",
+        "Tjek hele døgnet"
+      ],
+      [
+        "Baggrunden er en HEIC-fil med flere billeder. Dens soldata kobler hvert billednummer til solens højde og retning.",
+        "Denne prøve bruger samme kamera hele vejen. Tidsskyderen går gennem de gemte tidspunkter.",
+        "Sådan vælger Mac billedet"
       ]
     ]
   },

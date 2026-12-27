@@ -85,6 +85,10 @@
     #compare[aria-pressed=true] { color: var(--ink); background: transparent; border-color: var(--soft); }
     #compare[aria-pressed=true] .compare-icon { color: var(--accent); }
     .compare-icon { width: 1em; height: 1em; margin-right: .23em; vertical-align: -.1em; }
+    .day-controls { display: flex; align-items: center; gap: .75rem; min-height: 48px; }
+    .day-controls input { flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--accent); }
+    .day-controls button { flex: none; min-width: 7.5rem; }
+    .day-controls output { min-width: 3.15rem; text-align: right; font-size: .86rem; font-variant-numeric: tabular-nums; }
     .versions { display: flex; gap: .45rem; }
     .versions button { flex: 0 1 7rem; min-width: 0; padding: .22rem .23rem .2rem; text-align: left;
       font-size: .71rem; line-height: 1.35; border-color: transparent; color: var(--soft); }
@@ -206,6 +210,11 @@
               <span id="compare-label">Compare</span>
             </button>
           </figcaption>
+          <div id="day-controls" class="day-controls" hidden>
+            <button type="button" id="day-play"></button>
+            <input id="day-time" type="range" min="0" max="17" step="1">
+            <output id="day-clock" for="day-time"></output>
+          </div>
           <div id="versions" class="versions" role="group" aria-label="Image versions"></div>
         </figure>
         <div class="chapter-copy">
@@ -253,6 +262,7 @@
       let level = "story";
       let key = available[0];
       let drag = null;
+      let dayTimer = null;
 
       function item(tag, label, className) {
         const node = document.createElement(tag);
@@ -305,6 +315,18 @@
         byId("workflow").hidden = !workflow;
         byId("later").parentNode.hidden = workflow;
         byId("compare").hidden = !earlier;
+        const day = scene.mode === "day";
+        byId("day-controls").hidden = !day;
+        if (day) {
+          const time = later.label[lang];
+          const slider = byId("day-time");
+          slider.max = scene.versions.length - 1;
+          slider.value = selected;
+          slider.setAttribute("aria-label", t.dayTime);
+          slider.setAttribute("aria-valuetext", time);
+          byId("day-clock").value = time;
+          showPlayControl();
+        }
         if (workflow) {
           const steps = byId("workflow-steps");
           for (const [index, button] of [...steps.querySelectorAll("button")].entries()) {
@@ -328,14 +350,15 @@
         byId("compare").setAttribute("aria-pressed", comparing);
         byId("compare-label").textContent = t.compare;
         const note = byId("picture-note");
-        const label = later.caption?.[lang] || (comparing ? `${earlier.label[lang]} / ${later.label[lang]}` : later.label[lang]);
-        note.replaceChildren(document.createTextNode(label));
+        const label = later.caption?.[lang] || (day ? "" : comparing ? `${earlier.label[lang]} / ${later.label[lang]}` : later.label[lang]);
+        note.textContent = label;
         const credits = new Map((comparing ? [earlier, later] : [later])
           .flatMap(version => [version.credit].flat().filter(Boolean).map(({url, title}) => [url, title])));
         for (const [url, title] of credits) {
           const link = item("a", title);
           link.href = url;
-          note.append(document.createTextNode(" · "), link);
+          if (note.textContent) note.append(" · ");
+          note.append(link);
         }
         for (const [index, button] of [...byId("versions").children].entries()) {
           button.setAttribute("aria-pressed", index === selected);
@@ -357,8 +380,9 @@
         const lang = language === "da" ? 1 : 0;
         const scene = storyScenes[key];
         const strip = byId("versions");
-        strip.hidden = scene.mode === "workflow";
-        if (strip.hidden) {
+        strip.hidden = ["workflow", "day"].includes(scene.mode);
+        if (scene.mode === "day") return;
+        if (scene.mode === "workflow") {
           const steps = byId("workflow-steps");
           if (!steps.children.length) {
             steps.replaceChildren(...scene.versions.map((_, index) => {
@@ -483,6 +507,7 @@
       }
 
       function renderChapter() {
+        stopDay();
         const scene = storyScenes[key];
         frame.style.setProperty("--focus", scene.focus);
         frame.classList.remove("interacting", "move");
@@ -540,6 +565,41 @@
       function interact() {
         frame.classList.add("interacting");
       }
+
+      function showPlayControl() {
+        const button = byId("day-play");
+        button.textContent = dayTimer === null ? storyUI[language].dayPlay : storyUI[language].dayPause;
+        button.setAttribute("aria-pressed", dayTimer !== null);
+      }
+
+      function stopDay() {
+        clearInterval(dayTimer);
+        dayTimer = null;
+        showPlayControl();
+      }
+
+      function advanceDay() {
+        const { versions } = storyScenes[key];
+        const selected = (state.get(key).selected + 1) % versions.length;
+        selectVersion(selected);
+        const preload = new Image();
+        preload.src = imageURL(versions[(selected + 1) % versions.length]);
+        if (selected === versions.length - 1) stopDay();
+      }
+
+      byId("day-play").addEventListener("click", () => {
+        if (dayTimer !== null) {
+          stopDay();
+          return;
+        }
+        selectVersion(0);
+        dayTimer = setInterval(advanceDay, 850);
+        showPlayControl();
+      });
+      byId("day-time").addEventListener("input", event => {
+        stopDay();
+        selectVersion(Number(event.target.value));
+      });
 
       byId("next").addEventListener("click", () => advance(1, true));
       byId("previous").addEventListener("click", () => advance(-1));

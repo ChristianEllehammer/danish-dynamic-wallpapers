@@ -1158,11 +1158,6 @@ const storyScenes = {
     ],
     "counts": [
       [
-        18,
-        "Pictures across the day",
-        "Billeder gennem døgnet"
-      ],
-      [
         "5120 × 3328",
         "Original pixels per picture",
         "Pixels i hvert originalbillede"
@@ -1170,7 +1165,7 @@ const storyScenes = {
     ],
     "en": [
       [
-        "The view stays put while the light changes. Step from midnight through sunrise, midday and the return of the fireworks.",
+        "In this New Year preview, the camera stays put as Nyhavn goes from midnight fireworks through sunrise and back into evening.",
         "On a Mac, the wallpaper can change by itself as the sun moves."
       ],
       [
@@ -1186,7 +1181,7 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Udsigten bliver på plads, mens lyset skifter. Gå fra midnat over solopgang og middag, til fyrværkeriet kommer tilbage.",
+        "I denne nytårsprøve bliver kameraet stående, mens lyset over Nyhavn skifter fra midnatsfyrværkeri til solopgang og tilbage til aften.",
         "På en Mac kan baggrunden skifte af sig selv, mens solen flytter sig."
       ],
       [
@@ -1210,7 +1205,7 @@ const storyScenes = {
     "en": [
       [
         "The early canal, the repaired sky and the winter scenes are separate sets in this archive.",
-        "Open a picture to look closer. Each set follows the wallpaper from night through daylight and back."
+        "Each set follows the wallpaper from night through daylight and back."
       ],
       [
         "Agents could build and test many changes, but missed things in their own pictures. Repeated faces, invented signs and floating parts made it through early checks.",
@@ -1226,7 +1221,7 @@ const storyScenes = {
     "da": [
       [
         "Den tidlige kanal, den rettede himmel og vinterscenerne har hver sit sæt i arkivet.",
-        "Åbn et billede for at se nærmere. Hvert sæt følger døgnet fra nat gennem dag i baggrundens rækkefølge."
+        "Hvert sæt følger døgnet fra nat gennem dag og tilbage til aften."
       ],
       [
         "Agenterne kunne bygge og prøve mange ændringer, men overså ting i deres egne billeder. Ens ansigter, opdigtede skilte og svævende dele slap forbi de første tjek.",

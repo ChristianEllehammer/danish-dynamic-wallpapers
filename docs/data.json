@@ -100,6 +100,26 @@
        "img/nyhavn-n-17-s.webp"
       ]
      ],
+     "play": [
+      "img/nyhavn-n-00-p.webp",
+      "img/nyhavn-n-01-p.webp",
+      "img/nyhavn-n-02-p.webp",
+      "img/nyhavn-n-03-p.webp",
+      "img/nyhavn-n-04-p.webp",
+      "img/nyhavn-n-05-p.webp",
+      "img/nyhavn-n-06-p.webp",
+      "img/nyhavn-n-07-p.webp",
+      "img/nyhavn-n-08-p.webp",
+      "img/nyhavn-n-09-p.webp",
+      "img/nyhavn-n-10-p.webp",
+      "img/nyhavn-n-11-p.webp",
+      "img/nyhavn-n-12-p.webp",
+      "img/nyhavn-n-13-p.webp",
+      "img/nyhavn-n-14-p.webp",
+      "img/nyhavn-n-15-p.webp",
+      "img/nyhavn-n-16-p.webp",
+      "img/nyhavn-n-17-p.webp"
+     ],
      "start": 10,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn.heic",
      "mb": 85,
@@ -199,6 +219,26 @@
        "night",
        "img/nyhavn-jul-17-s.webp"
       ]
+     ],
+     "play": [
+      "img/nyhavn-jul-00-p.webp",
+      "img/nyhavn-jul-01-p.webp",
+      "img/nyhavn-jul-02-p.webp",
+      "img/nyhavn-jul-03-p.webp",
+      "img/nyhavn-jul-04-p.webp",
+      "img/nyhavn-jul-05-p.webp",
+      "img/nyhavn-jul-06-p.webp",
+      "img/nyhavn-jul-07-p.webp",
+      "img/nyhavn-jul-08-p.webp",
+      "img/nyhavn-jul-09-p.webp",
+      "img/nyhavn-jul-10-p.webp",
+      "img/nyhavn-jul-11-p.webp",
+      "img/nyhavn-jul-12-p.webp",
+      "img/nyhavn-jul-13-p.webp",
+      "img/nyhavn-jul-14-p.webp",
+      "img/nyhavn-jul-15-p.webp",
+      "img/nyhavn-jul-16-p.webp",
+      "img/nyhavn-jul-17-p.webp"
      ],
      "start": 16,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Jul.heic",
@@ -300,6 +340,26 @@
        "img/nyhavn-ny-17-s.webp"
       ]
      ],
+     "play": [
+      "img/nyhavn-ny-00-p.webp",
+      "img/nyhavn-ny-01-p.webp",
+      "img/nyhavn-ny-02-p.webp",
+      "img/nyhavn-ny-03-p.webp",
+      "img/nyhavn-ny-04-p.webp",
+      "img/nyhavn-ny-05-p.webp",
+      "img/nyhavn-ny-06-p.webp",
+      "img/nyhavn-ny-07-p.webp",
+      "img/nyhavn-ny-08-p.webp",
+      "img/nyhavn-ny-09-p.webp",
+      "img/nyhavn-ny-10-p.webp",
+      "img/nyhavn-ny-11-p.webp",
+      "img/nyhavn-ny-12-p.webp",
+      "img/nyhavn-ny-13-p.webp",
+      "img/nyhavn-ny-14-p.webp",
+      "img/nyhavn-ny-15-p.webp",
+      "img/nyhavn-ny-16-p.webp",
+      "img/nyhavn-ny-17-p.webp"
+     ],
      "start": 0,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar.heic",
      "mb": 91,
@@ -375,9 +435,49 @@
     "jul": {
      "frames": [
       [
+       "img/christianshavn2-jul-00.webp",
+       "night",
+       "img/christianshavn2-jul-00-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-01.webp",
+       "night",
+       "img/christianshavn2-jul-01-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-02.webp",
+       "dawn",
+       "img/christianshavn2-jul-02-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-03.webp",
+       "dawn",
+       "img/christianshavn2-jul-03-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-04.webp",
+       "sunrise",
+       "img/christianshavn2-jul-04-s.webp"
+      ],
+      [
        "img/christianshavn2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/christianshavn2-jul-05-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-06.webp",
+       "morning",
+       "img/christianshavn2-jul-06-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-07.webp",
+       "morning",
+       "img/christianshavn2-jul-07-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-08.webp",
+       "morning",
+       "img/christianshavn2-jul-08-s.webp"
       ],
       [
        "img/christianshavn2-jul-09.webp",
@@ -385,38 +485,163 @@
        "img/christianshavn2-jul-09-s.webp"
       ],
       [
+       "img/christianshavn2-jul-10.webp",
+       "afternoon",
+       "img/christianshavn2-jul-10-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-11.webp",
+       "afternoon",
+       "img/christianshavn2-jul-11-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-12.webp",
+       "afternoon",
+       "img/christianshavn2-jul-12-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-13.webp",
+       "sunset",
+       "img/christianshavn2-jul-13-s.webp"
+      ],
+      [
        "img/christianshavn2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/christianshavn2-jul-14-s.webp"
       ],
       [
-       "img/christianshavn2-jul-00.webp",
+       "img/christianshavn2-jul-15.webp",
+       "dusk",
+       "img/christianshavn2-jul-15-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-16.webp",
+       "dusk",
+       "img/christianshavn2-jul-16-s.webp"
+      ],
+      [
+       "img/christianshavn2-jul-17.webp",
        "night",
-       "img/christianshavn2-jul-00-s.webp"
+       "img/christianshavn2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
-       "img/christianshavn2-test-ny-1227-0.webp",
+       "img/christianshavn2-test-ny-1227b-0.webp",
        "night",
-       "img/christianshavn2-test-ny-1227-0-s.webp"
+       "img/christianshavn2-test-ny-1227b-0-s.webp"
       ],
       [
-       "img/christianshavn2-test-ny-1227-1.webp",
+       "img/christianshavn2-test-ny-1227b-1.webp",
        "night",
-       "img/christianshavn2-test-ny-1227-1-s.webp"
+       "img/christianshavn2-test-ny-1227b-1-s.webp"
       ],
       [
-       "img/christianshavn2-test-ny-1227-2.webp",
+       "img/christianshavn2-test-ny-1227b-2.webp",
+       "night",
+       "img/christianshavn2-test-ny-1227b-2-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-3.webp",
+       "dawn",
+       "img/christianshavn2-test-ny-1227b-3-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-4.webp",
+       "dawn",
+       "img/christianshavn2-test-ny-1227b-4-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-5.webp",
+       "sunrise",
+       "img/christianshavn2-test-ny-1227b-5-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-6.webp",
+       "sunrise",
+       "img/christianshavn2-test-ny-1227b-6-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-7.webp",
+       "sunrise",
+       "img/christianshavn2-test-ny-1227b-7-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-8.webp",
+       "morning",
+       "img/christianshavn2-test-ny-1227b-8-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-9.webp",
        "midday",
-       "img/christianshavn2-test-ny-1227-2-s.webp"
+       "img/christianshavn2-test-ny-1227b-9-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-10.webp",
+       "afternoon",
+       "img/christianshavn2-test-ny-1227b-10-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-11.webp",
+       "sunset",
+       "img/christianshavn2-test-ny-1227b-11-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-12.webp",
+       "sunset",
+       "img/christianshavn2-test-ny-1227b-12-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-13.webp",
+       "sunset",
+       "img/christianshavn2-test-ny-1227b-13-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-14.webp",
+       "dusk",
+       "img/christianshavn2-test-ny-1227b-14-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-15.webp",
+       "dusk",
+       "img/christianshavn2-test-ny-1227b-15-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-16.webp",
+       "night",
+       "img/christianshavn2-test-ny-1227b-16-s.webp"
+      ],
+      [
+       "img/christianshavn2-test-ny-1227b-17.webp",
+       "night",
+       "img/christianshavn2-test-ny-1227b-17-s.webp"
       ]
      ],
      "start": 0,
      "test": true,
+     "play": [
+      "img/christianshavn2-test-ny-1227b-00-p.webp",
+      "img/christianshavn2-test-ny-1227b-01-p.webp",
+      "img/christianshavn2-test-ny-1227b-02-p.webp",
+      "img/christianshavn2-test-ny-1227b-03-p.webp",
+      "img/christianshavn2-test-ny-1227b-04-p.webp",
+      "img/christianshavn2-test-ny-1227b-05-p.webp",
+      "img/christianshavn2-test-ny-1227b-06-p.webp",
+      "img/christianshavn2-test-ny-1227b-07-p.webp",
+      "img/christianshavn2-test-ny-1227b-08-p.webp",
+      "img/christianshavn2-test-ny-1227b-09-p.webp",
+      "img/christianshavn2-test-ny-1227b-10-p.webp",
+      "img/christianshavn2-test-ny-1227b-11-p.webp",
+      "img/christianshavn2-test-ny-1227b-12-p.webp",
+      "img/christianshavn2-test-ny-1227b-13-p.webp",
+      "img/christianshavn2-test-ny-1227b-14-p.webp",
+      "img/christianshavn2-test-ny-1227b-15-p.webp",
+      "img/christianshavn2-test-ny-1227b-16-p.webp",
+      "img/christianshavn2-test-ny-1227b-17-p.webp"
+     ],
      "note": {
       "en": "Test pictures. No download yet. The fireworks here are an earlier version, and some of the tails stop in mid-air.",
       "da": "Testbilleder. Kan ikke hentes endnu. Fyrværkeriet er en tidligere udgave her, og nogle af halerne stopper midt i luften."
@@ -438,9 +663,49 @@
     "n": {
      "frames": [
       [
+       "img/soerne2-n-00.webp",
+       "night",
+       "img/soerne2-n-00-s.webp"
+      ],
+      [
+       "img/soerne2-n-01.webp",
+       "night",
+       "img/soerne2-n-01-s.webp"
+      ],
+      [
+       "img/soerne2-n-02.webp",
+       "dawn",
+       "img/soerne2-n-02-s.webp"
+      ],
+      [
+       "img/soerne2-n-03.webp",
+       "dawn",
+       "img/soerne2-n-03-s.webp"
+      ],
+      [
+       "img/soerne2-n-04.webp",
+       "sunrise",
+       "img/soerne2-n-04-s.webp"
+      ],
+      [
        "img/soerne2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/soerne2-n-05-s.webp"
+      ],
+      [
+       "img/soerne2-n-06.webp",
+       "morning",
+       "img/soerne2-n-06-s.webp"
+      ],
+      [
+       "img/soerne2-n-07.webp",
+       "morning",
+       "img/soerne2-n-07-s.webp"
+      ],
+      [
+       "img/soerne2-n-08.webp",
+       "morning",
+       "img/soerne2-n-08-s.webp"
       ],
       [
        "img/soerne2-n-09.webp",
@@ -448,24 +713,94 @@
        "img/soerne2-n-09-s.webp"
       ],
       [
+       "img/soerne2-n-10.webp",
+       "afternoon",
+       "img/soerne2-n-10-s.webp"
+      ],
+      [
+       "img/soerne2-n-11.webp",
+       "afternoon",
+       "img/soerne2-n-11-s.webp"
+      ],
+      [
+       "img/soerne2-n-12.webp",
+       "afternoon",
+       "img/soerne2-n-12-s.webp"
+      ],
+      [
+       "img/soerne2-n-13.webp",
+       "sunset",
+       "img/soerne2-n-13-s.webp"
+      ],
+      [
        "img/soerne2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/soerne2-n-14-s.webp"
       ],
       [
-       "img/soerne2-n-00.webp",
+       "img/soerne2-n-15.webp",
+       "dusk",
+       "img/soerne2-n-15-s.webp"
+      ],
+      [
+       "img/soerne2-n-16.webp",
+       "dusk",
+       "img/soerne2-n-16-s.webp"
+      ],
+      [
+       "img/soerne2-n-17.webp",
        "night",
-       "img/soerne2-n-00-s.webp"
+       "img/soerne2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/soerne2-jul-00.webp",
+       "night",
+       "img/soerne2-jul-00-s.webp"
+      ],
+      [
+       "img/soerne2-jul-01.webp",
+       "night",
+       "img/soerne2-jul-01-s.webp"
+      ],
+      [
+       "img/soerne2-jul-02.webp",
+       "dawn",
+       "img/soerne2-jul-02-s.webp"
+      ],
+      [
+       "img/soerne2-jul-03.webp",
+       "dawn",
+       "img/soerne2-jul-03-s.webp"
+      ],
+      [
+       "img/soerne2-jul-04.webp",
+       "sunrise",
+       "img/soerne2-jul-04-s.webp"
+      ],
+      [
        "img/soerne2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/soerne2-jul-05-s.webp"
+      ],
+      [
+       "img/soerne2-jul-06.webp",
+       "morning",
+       "img/soerne2-jul-06-s.webp"
+      ],
+      [
+       "img/soerne2-jul-07.webp",
+       "morning",
+       "img/soerne2-jul-07-s.webp"
+      ],
+      [
+       "img/soerne2-jul-08.webp",
+       "morning",
+       "img/soerne2-jul-08-s.webp"
       ],
       [
        "img/soerne2-jul-09.webp",
@@ -473,24 +808,94 @@
        "img/soerne2-jul-09-s.webp"
       ],
       [
+       "img/soerne2-jul-10.webp",
+       "afternoon",
+       "img/soerne2-jul-10-s.webp"
+      ],
+      [
+       "img/soerne2-jul-11.webp",
+       "afternoon",
+       "img/soerne2-jul-11-s.webp"
+      ],
+      [
+       "img/soerne2-jul-12.webp",
+       "afternoon",
+       "img/soerne2-jul-12-s.webp"
+      ],
+      [
+       "img/soerne2-jul-13.webp",
+       "sunset",
+       "img/soerne2-jul-13-s.webp"
+      ],
+      [
        "img/soerne2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/soerne2-jul-14-s.webp"
       ],
       [
-       "img/soerne2-jul-00.webp",
+       "img/soerne2-jul-15.webp",
+       "dusk",
+       "img/soerne2-jul-15-s.webp"
+      ],
+      [
+       "img/soerne2-jul-16.webp",
+       "dusk",
+       "img/soerne2-jul-16-s.webp"
+      ],
+      [
+       "img/soerne2-jul-17.webp",
        "night",
-       "img/soerne2-jul-00-s.webp"
+       "img/soerne2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/soerne2-ny-00.webp",
+       "night",
+       "img/soerne2-ny-00-s.webp"
+      ],
+      [
+       "img/soerne2-ny-01.webp",
+       "night",
+       "img/soerne2-ny-01-s.webp"
+      ],
+      [
+       "img/soerne2-ny-02.webp",
+       "dawn",
+       "img/soerne2-ny-02-s.webp"
+      ],
+      [
+       "img/soerne2-ny-03.webp",
+       "dawn",
+       "img/soerne2-ny-03-s.webp"
+      ],
+      [
+       "img/soerne2-ny-04.webp",
+       "sunrise",
+       "img/soerne2-ny-04-s.webp"
+      ],
+      [
        "img/soerne2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/soerne2-ny-05-s.webp"
+      ],
+      [
+       "img/soerne2-ny-06.webp",
+       "morning",
+       "img/soerne2-ny-06-s.webp"
+      ],
+      [
+       "img/soerne2-ny-07.webp",
+       "morning",
+       "img/soerne2-ny-07-s.webp"
+      ],
+      [
+       "img/soerne2-ny-08.webp",
+       "morning",
+       "img/soerne2-ny-08-s.webp"
       ],
       [
        "img/soerne2-ny-09.webp",
@@ -498,17 +903,47 @@
        "img/soerne2-ny-09-s.webp"
       ],
       [
+       "img/soerne2-ny-10.webp",
+       "afternoon",
+       "img/soerne2-ny-10-s.webp"
+      ],
+      [
+       "img/soerne2-ny-11.webp",
+       "afternoon",
+       "img/soerne2-ny-11-s.webp"
+      ],
+      [
+       "img/soerne2-ny-12.webp",
+       "afternoon",
+       "img/soerne2-ny-12-s.webp"
+      ],
+      [
+       "img/soerne2-ny-13.webp",
+       "sunset",
+       "img/soerne2-ny-13-s.webp"
+      ],
+      [
        "img/soerne2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/soerne2-ny-14-s.webp"
       ],
       [
-       "img/soerne2-ny-00.webp",
+       "img/soerne2-ny-15.webp",
+       "dusk",
+       "img/soerne2-ny-15-s.webp"
+      ],
+      [
+       "img/soerne2-ny-16.webp",
+       "dusk",
+       "img/soerne2-ny-16-s.webp"
+      ],
+      [
+       "img/soerne2-ny-17.webp",
        "night",
-       "img/soerne2-ny-00-s.webp"
+       "img/soerne2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -522,9 +957,49 @@
     "n": {
      "frames": [
       [
+       "img/opera2-n-00.webp",
+       "night",
+       "img/opera2-n-00-s.webp"
+      ],
+      [
+       "img/opera2-n-01.webp",
+       "night",
+       "img/opera2-n-01-s.webp"
+      ],
+      [
+       "img/opera2-n-02.webp",
+       "dawn",
+       "img/opera2-n-02-s.webp"
+      ],
+      [
+       "img/opera2-n-03.webp",
+       "dawn",
+       "img/opera2-n-03-s.webp"
+      ],
+      [
+       "img/opera2-n-04.webp",
+       "sunrise",
+       "img/opera2-n-04-s.webp"
+      ],
+      [
        "img/opera2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/opera2-n-05-s.webp"
+      ],
+      [
+       "img/opera2-n-06.webp",
+       "morning",
+       "img/opera2-n-06-s.webp"
+      ],
+      [
+       "img/opera2-n-07.webp",
+       "morning",
+       "img/opera2-n-07-s.webp"
+      ],
+      [
+       "img/opera2-n-08.webp",
+       "morning",
+       "img/opera2-n-08-s.webp"
       ],
       [
        "img/opera2-n-09.webp",
@@ -532,24 +1007,94 @@
        "img/opera2-n-09-s.webp"
       ],
       [
+       "img/opera2-n-10.webp",
+       "afternoon",
+       "img/opera2-n-10-s.webp"
+      ],
+      [
+       "img/opera2-n-11.webp",
+       "afternoon",
+       "img/opera2-n-11-s.webp"
+      ],
+      [
+       "img/opera2-n-12.webp",
+       "afternoon",
+       "img/opera2-n-12-s.webp"
+      ],
+      [
+       "img/opera2-n-13.webp",
+       "sunset",
+       "img/opera2-n-13-s.webp"
+      ],
+      [
        "img/opera2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/opera2-n-14-s.webp"
       ],
       [
-       "img/opera2-n-00.webp",
+       "img/opera2-n-15.webp",
+       "dusk",
+       "img/opera2-n-15-s.webp"
+      ],
+      [
+       "img/opera2-n-16.webp",
+       "dusk",
+       "img/opera2-n-16-s.webp"
+      ],
+      [
+       "img/opera2-n-17.webp",
        "night",
-       "img/opera2-n-00-s.webp"
+       "img/opera2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/opera2-jul-00.webp",
+       "night",
+       "img/opera2-jul-00-s.webp"
+      ],
+      [
+       "img/opera2-jul-01.webp",
+       "night",
+       "img/opera2-jul-01-s.webp"
+      ],
+      [
+       "img/opera2-jul-02.webp",
+       "dawn",
+       "img/opera2-jul-02-s.webp"
+      ],
+      [
+       "img/opera2-jul-03.webp",
+       "dawn",
+       "img/opera2-jul-03-s.webp"
+      ],
+      [
+       "img/opera2-jul-04.webp",
+       "sunrise",
+       "img/opera2-jul-04-s.webp"
+      ],
+      [
        "img/opera2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/opera2-jul-05-s.webp"
+      ],
+      [
+       "img/opera2-jul-06.webp",
+       "morning",
+       "img/opera2-jul-06-s.webp"
+      ],
+      [
+       "img/opera2-jul-07.webp",
+       "morning",
+       "img/opera2-jul-07-s.webp"
+      ],
+      [
+       "img/opera2-jul-08.webp",
+       "morning",
+       "img/opera2-jul-08-s.webp"
       ],
       [
        "img/opera2-jul-09.webp",
@@ -557,24 +1102,94 @@
        "img/opera2-jul-09-s.webp"
       ],
       [
+       "img/opera2-jul-10.webp",
+       "afternoon",
+       "img/opera2-jul-10-s.webp"
+      ],
+      [
+       "img/opera2-jul-11.webp",
+       "afternoon",
+       "img/opera2-jul-11-s.webp"
+      ],
+      [
+       "img/opera2-jul-12.webp",
+       "afternoon",
+       "img/opera2-jul-12-s.webp"
+      ],
+      [
+       "img/opera2-jul-13.webp",
+       "sunset",
+       "img/opera2-jul-13-s.webp"
+      ],
+      [
        "img/opera2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/opera2-jul-14-s.webp"
       ],
       [
-       "img/opera2-jul-00.webp",
+       "img/opera2-jul-15.webp",
+       "dusk",
+       "img/opera2-jul-15-s.webp"
+      ],
+      [
+       "img/opera2-jul-16.webp",
+       "dusk",
+       "img/opera2-jul-16-s.webp"
+      ],
+      [
+       "img/opera2-jul-17.webp",
        "night",
-       "img/opera2-jul-00-s.webp"
+       "img/opera2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/opera2-ny-00.webp",
+       "night",
+       "img/opera2-ny-00-s.webp"
+      ],
+      [
+       "img/opera2-ny-01.webp",
+       "night",
+       "img/opera2-ny-01-s.webp"
+      ],
+      [
+       "img/opera2-ny-02.webp",
+       "dawn",
+       "img/opera2-ny-02-s.webp"
+      ],
+      [
+       "img/opera2-ny-03.webp",
+       "dawn",
+       "img/opera2-ny-03-s.webp"
+      ],
+      [
+       "img/opera2-ny-04.webp",
+       "sunrise",
+       "img/opera2-ny-04-s.webp"
+      ],
+      [
        "img/opera2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/opera2-ny-05-s.webp"
+      ],
+      [
+       "img/opera2-ny-06.webp",
+       "morning",
+       "img/opera2-ny-06-s.webp"
+      ],
+      [
+       "img/opera2-ny-07.webp",
+       "morning",
+       "img/opera2-ny-07-s.webp"
+      ],
+      [
+       "img/opera2-ny-08.webp",
+       "morning",
+       "img/opera2-ny-08-s.webp"
       ],
       [
        "img/opera2-ny-09.webp",
@@ -582,17 +1197,47 @@
        "img/opera2-ny-09-s.webp"
       ],
       [
+       "img/opera2-ny-10.webp",
+       "afternoon",
+       "img/opera2-ny-10-s.webp"
+      ],
+      [
+       "img/opera2-ny-11.webp",
+       "afternoon",
+       "img/opera2-ny-11-s.webp"
+      ],
+      [
+       "img/opera2-ny-12.webp",
+       "afternoon",
+       "img/opera2-ny-12-s.webp"
+      ],
+      [
+       "img/opera2-ny-13.webp",
+       "sunset",
+       "img/opera2-ny-13-s.webp"
+      ],
+      [
        "img/opera2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/opera2-ny-14-s.webp"
       ],
       [
-       "img/opera2-ny-00.webp",
+       "img/opera2-ny-15.webp",
+       "dusk",
+       "img/opera2-ny-15-s.webp"
+      ],
+      [
+       "img/opera2-ny-16.webp",
+       "dusk",
+       "img/opera2-ny-16-s.webp"
+      ],
+      [
+       "img/opera2-ny-17.webp",
        "night",
-       "img/opera2-ny-00-s.webp"
+       "img/opera2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -606,9 +1251,49 @@
     "n": {
      "frames": [
       [
+       "img/rosenborg2-n-00.webp",
+       "night",
+       "img/rosenborg2-n-00-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-01.webp",
+       "night",
+       "img/rosenborg2-n-01-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-02.webp",
+       "dawn",
+       "img/rosenborg2-n-02-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-03.webp",
+       "dawn",
+       "img/rosenborg2-n-03-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-04.webp",
+       "sunrise",
+       "img/rosenborg2-n-04-s.webp"
+      ],
+      [
        "img/rosenborg2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/rosenborg2-n-05-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-06.webp",
+       "morning",
+       "img/rosenborg2-n-06-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-07.webp",
+       "morning",
+       "img/rosenborg2-n-07-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-08.webp",
+       "morning",
+       "img/rosenborg2-n-08-s.webp"
       ],
       [
        "img/rosenborg2-n-09.webp",
@@ -616,24 +1301,94 @@
        "img/rosenborg2-n-09-s.webp"
       ],
       [
+       "img/rosenborg2-n-10.webp",
+       "afternoon",
+       "img/rosenborg2-n-10-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-11.webp",
+       "afternoon",
+       "img/rosenborg2-n-11-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-12.webp",
+       "afternoon",
+       "img/rosenborg2-n-12-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-13.webp",
+       "sunset",
+       "img/rosenborg2-n-13-s.webp"
+      ],
+      [
        "img/rosenborg2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/rosenborg2-n-14-s.webp"
       ],
       [
-       "img/rosenborg2-n-00.webp",
+       "img/rosenborg2-n-15.webp",
+       "dusk",
+       "img/rosenborg2-n-15-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-16.webp",
+       "dusk",
+       "img/rosenborg2-n-16-s.webp"
+      ],
+      [
+       "img/rosenborg2-n-17.webp",
        "night",
-       "img/rosenborg2-n-00-s.webp"
+       "img/rosenborg2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/rosenborg2-jul-00.webp",
+       "night",
+       "img/rosenborg2-jul-00-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-01.webp",
+       "night",
+       "img/rosenborg2-jul-01-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-02.webp",
+       "dawn",
+       "img/rosenborg2-jul-02-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-03.webp",
+       "dawn",
+       "img/rosenborg2-jul-03-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-04.webp",
+       "sunrise",
+       "img/rosenborg2-jul-04-s.webp"
+      ],
+      [
        "img/rosenborg2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/rosenborg2-jul-05-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-06.webp",
+       "morning",
+       "img/rosenborg2-jul-06-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-07.webp",
+       "morning",
+       "img/rosenborg2-jul-07-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-08.webp",
+       "morning",
+       "img/rosenborg2-jul-08-s.webp"
       ],
       [
        "img/rosenborg2-jul-09.webp",
@@ -641,24 +1396,94 @@
        "img/rosenborg2-jul-09-s.webp"
       ],
       [
+       "img/rosenborg2-jul-10.webp",
+       "afternoon",
+       "img/rosenborg2-jul-10-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-11.webp",
+       "afternoon",
+       "img/rosenborg2-jul-11-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-12.webp",
+       "afternoon",
+       "img/rosenborg2-jul-12-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-13.webp",
+       "sunset",
+       "img/rosenborg2-jul-13-s.webp"
+      ],
+      [
        "img/rosenborg2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/rosenborg2-jul-14-s.webp"
       ],
       [
-       "img/rosenborg2-jul-00.webp",
+       "img/rosenborg2-jul-15.webp",
+       "dusk",
+       "img/rosenborg2-jul-15-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-16.webp",
+       "dusk",
+       "img/rosenborg2-jul-16-s.webp"
+      ],
+      [
+       "img/rosenborg2-jul-17.webp",
        "night",
-       "img/rosenborg2-jul-00-s.webp"
+       "img/rosenborg2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/rosenborg2-ny-00.webp",
+       "night",
+       "img/rosenborg2-ny-00-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-01.webp",
+       "night",
+       "img/rosenborg2-ny-01-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-02.webp",
+       "dawn",
+       "img/rosenborg2-ny-02-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-03.webp",
+       "dawn",
+       "img/rosenborg2-ny-03-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-04.webp",
+       "sunrise",
+       "img/rosenborg2-ny-04-s.webp"
+      ],
+      [
        "img/rosenborg2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/rosenborg2-ny-05-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-06.webp",
+       "morning",
+       "img/rosenborg2-ny-06-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-07.webp",
+       "morning",
+       "img/rosenborg2-ny-07-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-08.webp",
+       "morning",
+       "img/rosenborg2-ny-08-s.webp"
       ],
       [
        "img/rosenborg2-ny-09.webp",
@@ -666,17 +1491,47 @@
        "img/rosenborg2-ny-09-s.webp"
       ],
       [
+       "img/rosenborg2-ny-10.webp",
+       "afternoon",
+       "img/rosenborg2-ny-10-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-11.webp",
+       "afternoon",
+       "img/rosenborg2-ny-11-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-12.webp",
+       "afternoon",
+       "img/rosenborg2-ny-12-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-13.webp",
+       "sunset",
+       "img/rosenborg2-ny-13-s.webp"
+      ],
+      [
        "img/rosenborg2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/rosenborg2-ny-14-s.webp"
       ],
       [
-       "img/rosenborg2-ny-00.webp",
+       "img/rosenborg2-ny-15.webp",
+       "dusk",
+       "img/rosenborg2-ny-15-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-16.webp",
+       "dusk",
+       "img/rosenborg2-ny-16-s.webp"
+      ],
+      [
+       "img/rosenborg2-ny-17.webp",
        "night",
-       "img/rosenborg2-ny-00-s.webp"
+       "img/rosenborg2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -690,9 +1545,49 @@
     "n": {
      "frames": [
       [
+       "img/aerial2-n-00.webp",
+       "night",
+       "img/aerial2-n-00-s.webp"
+      ],
+      [
+       "img/aerial2-n-01.webp",
+       "night",
+       "img/aerial2-n-01-s.webp"
+      ],
+      [
+       "img/aerial2-n-02.webp",
+       "dawn",
+       "img/aerial2-n-02-s.webp"
+      ],
+      [
+       "img/aerial2-n-03.webp",
+       "dawn",
+       "img/aerial2-n-03-s.webp"
+      ],
+      [
+       "img/aerial2-n-04.webp",
+       "sunrise",
+       "img/aerial2-n-04-s.webp"
+      ],
+      [
        "img/aerial2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/aerial2-n-05-s.webp"
+      ],
+      [
+       "img/aerial2-n-06.webp",
+       "morning",
+       "img/aerial2-n-06-s.webp"
+      ],
+      [
+       "img/aerial2-n-07.webp",
+       "morning",
+       "img/aerial2-n-07-s.webp"
+      ],
+      [
+       "img/aerial2-n-08.webp",
+       "morning",
+       "img/aerial2-n-08-s.webp"
       ],
       [
        "img/aerial2-n-09.webp",
@@ -700,24 +1595,94 @@
        "img/aerial2-n-09-s.webp"
       ],
       [
+       "img/aerial2-n-10.webp",
+       "afternoon",
+       "img/aerial2-n-10-s.webp"
+      ],
+      [
+       "img/aerial2-n-11.webp",
+       "afternoon",
+       "img/aerial2-n-11-s.webp"
+      ],
+      [
+       "img/aerial2-n-12.webp",
+       "afternoon",
+       "img/aerial2-n-12-s.webp"
+      ],
+      [
+       "img/aerial2-n-13.webp",
+       "sunset",
+       "img/aerial2-n-13-s.webp"
+      ],
+      [
        "img/aerial2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/aerial2-n-14-s.webp"
       ],
       [
-       "img/aerial2-n-00.webp",
+       "img/aerial2-n-15.webp",
+       "dusk",
+       "img/aerial2-n-15-s.webp"
+      ],
+      [
+       "img/aerial2-n-16.webp",
+       "dusk",
+       "img/aerial2-n-16-s.webp"
+      ],
+      [
+       "img/aerial2-n-17.webp",
        "night",
-       "img/aerial2-n-00-s.webp"
+       "img/aerial2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/aerial2-jul-00.webp",
+       "night",
+       "img/aerial2-jul-00-s.webp"
+      ],
+      [
+       "img/aerial2-jul-01.webp",
+       "night",
+       "img/aerial2-jul-01-s.webp"
+      ],
+      [
+       "img/aerial2-jul-02.webp",
+       "dawn",
+       "img/aerial2-jul-02-s.webp"
+      ],
+      [
+       "img/aerial2-jul-03.webp",
+       "dawn",
+       "img/aerial2-jul-03-s.webp"
+      ],
+      [
+       "img/aerial2-jul-04.webp",
+       "sunrise",
+       "img/aerial2-jul-04-s.webp"
+      ],
+      [
        "img/aerial2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/aerial2-jul-05-s.webp"
+      ],
+      [
+       "img/aerial2-jul-06.webp",
+       "morning",
+       "img/aerial2-jul-06-s.webp"
+      ],
+      [
+       "img/aerial2-jul-07.webp",
+       "morning",
+       "img/aerial2-jul-07-s.webp"
+      ],
+      [
+       "img/aerial2-jul-08.webp",
+       "morning",
+       "img/aerial2-jul-08-s.webp"
       ],
       [
        "img/aerial2-jul-09.webp",
@@ -725,24 +1690,94 @@
        "img/aerial2-jul-09-s.webp"
       ],
       [
+       "img/aerial2-jul-10.webp",
+       "afternoon",
+       "img/aerial2-jul-10-s.webp"
+      ],
+      [
+       "img/aerial2-jul-11.webp",
+       "afternoon",
+       "img/aerial2-jul-11-s.webp"
+      ],
+      [
+       "img/aerial2-jul-12.webp",
+       "afternoon",
+       "img/aerial2-jul-12-s.webp"
+      ],
+      [
+       "img/aerial2-jul-13.webp",
+       "sunset",
+       "img/aerial2-jul-13-s.webp"
+      ],
+      [
        "img/aerial2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/aerial2-jul-14-s.webp"
       ],
       [
-       "img/aerial2-jul-00.webp",
+       "img/aerial2-jul-15.webp",
+       "dusk",
+       "img/aerial2-jul-15-s.webp"
+      ],
+      [
+       "img/aerial2-jul-16.webp",
+       "dusk",
+       "img/aerial2-jul-16-s.webp"
+      ],
+      [
+       "img/aerial2-jul-17.webp",
        "night",
-       "img/aerial2-jul-00-s.webp"
+       "img/aerial2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/aerial2-ny-00.webp",
+       "night",
+       "img/aerial2-ny-00-s.webp"
+      ],
+      [
+       "img/aerial2-ny-01.webp",
+       "night",
+       "img/aerial2-ny-01-s.webp"
+      ],
+      [
+       "img/aerial2-ny-02.webp",
+       "dawn",
+       "img/aerial2-ny-02-s.webp"
+      ],
+      [
+       "img/aerial2-ny-03.webp",
+       "dawn",
+       "img/aerial2-ny-03-s.webp"
+      ],
+      [
+       "img/aerial2-ny-04.webp",
+       "sunrise",
+       "img/aerial2-ny-04-s.webp"
+      ],
+      [
        "img/aerial2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/aerial2-ny-05-s.webp"
+      ],
+      [
+       "img/aerial2-ny-06.webp",
+       "morning",
+       "img/aerial2-ny-06-s.webp"
+      ],
+      [
+       "img/aerial2-ny-07.webp",
+       "morning",
+       "img/aerial2-ny-07-s.webp"
+      ],
+      [
+       "img/aerial2-ny-08.webp",
+       "morning",
+       "img/aerial2-ny-08-s.webp"
       ],
       [
        "img/aerial2-ny-09.webp",
@@ -750,17 +1785,47 @@
        "img/aerial2-ny-09-s.webp"
       ],
       [
+       "img/aerial2-ny-10.webp",
+       "afternoon",
+       "img/aerial2-ny-10-s.webp"
+      ],
+      [
+       "img/aerial2-ny-11.webp",
+       "afternoon",
+       "img/aerial2-ny-11-s.webp"
+      ],
+      [
+       "img/aerial2-ny-12.webp",
+       "afternoon",
+       "img/aerial2-ny-12-s.webp"
+      ],
+      [
+       "img/aerial2-ny-13.webp",
+       "sunset",
+       "img/aerial2-ny-13-s.webp"
+      ],
+      [
        "img/aerial2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/aerial2-ny-14-s.webp"
       ],
       [
-       "img/aerial2-ny-00.webp",
+       "img/aerial2-ny-15.webp",
+       "dusk",
+       "img/aerial2-ny-15-s.webp"
+      ],
+      [
+       "img/aerial2-ny-16.webp",
+       "dusk",
+       "img/aerial2-ny-16-s.webp"
+      ],
+      [
+       "img/aerial2-ny-17.webp",
        "night",
-       "img/aerial2-ny-00-s.webp"
+       "img/aerial2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -774,9 +1839,49 @@
     "n": {
      "frames": [
       [
+       "img/amalien2-n-00.webp",
+       "night",
+       "img/amalien2-n-00-s.webp"
+      ],
+      [
+       "img/amalien2-n-01.webp",
+       "night",
+       "img/amalien2-n-01-s.webp"
+      ],
+      [
+       "img/amalien2-n-02.webp",
+       "dawn",
+       "img/amalien2-n-02-s.webp"
+      ],
+      [
+       "img/amalien2-n-03.webp",
+       "dawn",
+       "img/amalien2-n-03-s.webp"
+      ],
+      [
+       "img/amalien2-n-04.webp",
+       "sunrise",
+       "img/amalien2-n-04-s.webp"
+      ],
+      [
        "img/amalien2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/amalien2-n-05-s.webp"
+      ],
+      [
+       "img/amalien2-n-06.webp",
+       "morning",
+       "img/amalien2-n-06-s.webp"
+      ],
+      [
+       "img/amalien2-n-07.webp",
+       "morning",
+       "img/amalien2-n-07-s.webp"
+      ],
+      [
+       "img/amalien2-n-08.webp",
+       "morning",
+       "img/amalien2-n-08-s.webp"
       ],
       [
        "img/amalien2-n-09.webp",
@@ -784,24 +1889,94 @@
        "img/amalien2-n-09-s.webp"
       ],
       [
+       "img/amalien2-n-10.webp",
+       "afternoon",
+       "img/amalien2-n-10-s.webp"
+      ],
+      [
+       "img/amalien2-n-11.webp",
+       "afternoon",
+       "img/amalien2-n-11-s.webp"
+      ],
+      [
+       "img/amalien2-n-12.webp",
+       "afternoon",
+       "img/amalien2-n-12-s.webp"
+      ],
+      [
+       "img/amalien2-n-13.webp",
+       "sunset",
+       "img/amalien2-n-13-s.webp"
+      ],
+      [
        "img/amalien2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/amalien2-n-14-s.webp"
       ],
       [
-       "img/amalien2-n-00.webp",
+       "img/amalien2-n-15.webp",
+       "dusk",
+       "img/amalien2-n-15-s.webp"
+      ],
+      [
+       "img/amalien2-n-16.webp",
+       "dusk",
+       "img/amalien2-n-16-s.webp"
+      ],
+      [
+       "img/amalien2-n-17.webp",
        "night",
-       "img/amalien2-n-00-s.webp"
+       "img/amalien2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/amalien2-jul-00.webp",
+       "night",
+       "img/amalien2-jul-00-s.webp"
+      ],
+      [
+       "img/amalien2-jul-01.webp",
+       "night",
+       "img/amalien2-jul-01-s.webp"
+      ],
+      [
+       "img/amalien2-jul-02.webp",
+       "dawn",
+       "img/amalien2-jul-02-s.webp"
+      ],
+      [
+       "img/amalien2-jul-03.webp",
+       "dawn",
+       "img/amalien2-jul-03-s.webp"
+      ],
+      [
+       "img/amalien2-jul-04.webp",
+       "sunrise",
+       "img/amalien2-jul-04-s.webp"
+      ],
+      [
        "img/amalien2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/amalien2-jul-05-s.webp"
+      ],
+      [
+       "img/amalien2-jul-06.webp",
+       "morning",
+       "img/amalien2-jul-06-s.webp"
+      ],
+      [
+       "img/amalien2-jul-07.webp",
+       "morning",
+       "img/amalien2-jul-07-s.webp"
+      ],
+      [
+       "img/amalien2-jul-08.webp",
+       "morning",
+       "img/amalien2-jul-08-s.webp"
       ],
       [
        "img/amalien2-jul-09.webp",
@@ -809,24 +1984,94 @@
        "img/amalien2-jul-09-s.webp"
       ],
       [
+       "img/amalien2-jul-10.webp",
+       "afternoon",
+       "img/amalien2-jul-10-s.webp"
+      ],
+      [
+       "img/amalien2-jul-11.webp",
+       "afternoon",
+       "img/amalien2-jul-11-s.webp"
+      ],
+      [
+       "img/amalien2-jul-12.webp",
+       "afternoon",
+       "img/amalien2-jul-12-s.webp"
+      ],
+      [
+       "img/amalien2-jul-13.webp",
+       "sunset",
+       "img/amalien2-jul-13-s.webp"
+      ],
+      [
        "img/amalien2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/amalien2-jul-14-s.webp"
       ],
       [
-       "img/amalien2-jul-00.webp",
+       "img/amalien2-jul-15.webp",
+       "dusk",
+       "img/amalien2-jul-15-s.webp"
+      ],
+      [
+       "img/amalien2-jul-16.webp",
+       "dusk",
+       "img/amalien2-jul-16-s.webp"
+      ],
+      [
+       "img/amalien2-jul-17.webp",
        "night",
-       "img/amalien2-jul-00-s.webp"
+       "img/amalien2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/amalien2-ny-00.webp",
+       "night",
+       "img/amalien2-ny-00-s.webp"
+      ],
+      [
+       "img/amalien2-ny-01.webp",
+       "night",
+       "img/amalien2-ny-01-s.webp"
+      ],
+      [
+       "img/amalien2-ny-02.webp",
+       "dawn",
+       "img/amalien2-ny-02-s.webp"
+      ],
+      [
+       "img/amalien2-ny-03.webp",
+       "dawn",
+       "img/amalien2-ny-03-s.webp"
+      ],
+      [
+       "img/amalien2-ny-04.webp",
+       "sunrise",
+       "img/amalien2-ny-04-s.webp"
+      ],
+      [
        "img/amalien2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/amalien2-ny-05-s.webp"
+      ],
+      [
+       "img/amalien2-ny-06.webp",
+       "morning",
+       "img/amalien2-ny-06-s.webp"
+      ],
+      [
+       "img/amalien2-ny-07.webp",
+       "morning",
+       "img/amalien2-ny-07-s.webp"
+      ],
+      [
+       "img/amalien2-ny-08.webp",
+       "morning",
+       "img/amalien2-ny-08-s.webp"
       ],
       [
        "img/amalien2-ny-09.webp",
@@ -834,17 +2079,47 @@
        "img/amalien2-ny-09-s.webp"
       ],
       [
+       "img/amalien2-ny-10.webp",
+       "afternoon",
+       "img/amalien2-ny-10-s.webp"
+      ],
+      [
+       "img/amalien2-ny-11.webp",
+       "afternoon",
+       "img/amalien2-ny-11-s.webp"
+      ],
+      [
+       "img/amalien2-ny-12.webp",
+       "afternoon",
+       "img/amalien2-ny-12-s.webp"
+      ],
+      [
+       "img/amalien2-ny-13.webp",
+       "sunset",
+       "img/amalien2-ny-13-s.webp"
+      ],
+      [
        "img/amalien2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/amalien2-ny-14-s.webp"
       ],
       [
-       "img/amalien2-ny-00.webp",
+       "img/amalien2-ny-15.webp",
+       "dusk",
+       "img/amalien2-ny-15-s.webp"
+      ],
+      [
+       "img/amalien2-ny-16.webp",
+       "dusk",
+       "img/amalien2-ny-16-s.webp"
+      ],
+      [
+       "img/amalien2-ny-17.webp",
        "night",
-       "img/amalien2-ny-00-s.webp"
+       "img/amalien2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -858,9 +2133,49 @@
     "n": {
      "frames": [
       [
+       "img/langelinie2-n-00.webp",
+       "night",
+       "img/langelinie2-n-00-s.webp"
+      ],
+      [
+       "img/langelinie2-n-01.webp",
+       "night",
+       "img/langelinie2-n-01-s.webp"
+      ],
+      [
+       "img/langelinie2-n-02.webp",
+       "dawn",
+       "img/langelinie2-n-02-s.webp"
+      ],
+      [
+       "img/langelinie2-n-03.webp",
+       "dawn",
+       "img/langelinie2-n-03-s.webp"
+      ],
+      [
+       "img/langelinie2-n-04.webp",
+       "sunrise",
+       "img/langelinie2-n-04-s.webp"
+      ],
+      [
        "img/langelinie2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/langelinie2-n-05-s.webp"
+      ],
+      [
+       "img/langelinie2-n-06.webp",
+       "morning",
+       "img/langelinie2-n-06-s.webp"
+      ],
+      [
+       "img/langelinie2-n-07.webp",
+       "morning",
+       "img/langelinie2-n-07-s.webp"
+      ],
+      [
+       "img/langelinie2-n-08.webp",
+       "morning",
+       "img/langelinie2-n-08-s.webp"
       ],
       [
        "img/langelinie2-n-09.webp",
@@ -868,24 +2183,94 @@
        "img/langelinie2-n-09-s.webp"
       ],
       [
+       "img/langelinie2-n-10.webp",
+       "afternoon",
+       "img/langelinie2-n-10-s.webp"
+      ],
+      [
+       "img/langelinie2-n-11.webp",
+       "afternoon",
+       "img/langelinie2-n-11-s.webp"
+      ],
+      [
+       "img/langelinie2-n-12.webp",
+       "afternoon",
+       "img/langelinie2-n-12-s.webp"
+      ],
+      [
+       "img/langelinie2-n-13.webp",
+       "sunset",
+       "img/langelinie2-n-13-s.webp"
+      ],
+      [
        "img/langelinie2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/langelinie2-n-14-s.webp"
       ],
       [
-       "img/langelinie2-n-00.webp",
+       "img/langelinie2-n-15.webp",
+       "dusk",
+       "img/langelinie2-n-15-s.webp"
+      ],
+      [
+       "img/langelinie2-n-16.webp",
+       "dusk",
+       "img/langelinie2-n-16-s.webp"
+      ],
+      [
+       "img/langelinie2-n-17.webp",
        "night",
-       "img/langelinie2-n-00-s.webp"
+       "img/langelinie2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/langelinie2-jul-00.webp",
+       "night",
+       "img/langelinie2-jul-00-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-01.webp",
+       "night",
+       "img/langelinie2-jul-01-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-02.webp",
+       "dawn",
+       "img/langelinie2-jul-02-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-03.webp",
+       "dawn",
+       "img/langelinie2-jul-03-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-04.webp",
+       "sunrise",
+       "img/langelinie2-jul-04-s.webp"
+      ],
+      [
        "img/langelinie2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/langelinie2-jul-05-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-06.webp",
+       "morning",
+       "img/langelinie2-jul-06-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-07.webp",
+       "morning",
+       "img/langelinie2-jul-07-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-08.webp",
+       "morning",
+       "img/langelinie2-jul-08-s.webp"
       ],
       [
        "img/langelinie2-jul-09.webp",
@@ -893,24 +2278,94 @@
        "img/langelinie2-jul-09-s.webp"
       ],
       [
+       "img/langelinie2-jul-10.webp",
+       "afternoon",
+       "img/langelinie2-jul-10-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-11.webp",
+       "afternoon",
+       "img/langelinie2-jul-11-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-12.webp",
+       "afternoon",
+       "img/langelinie2-jul-12-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-13.webp",
+       "sunset",
+       "img/langelinie2-jul-13-s.webp"
+      ],
+      [
        "img/langelinie2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/langelinie2-jul-14-s.webp"
       ],
       [
-       "img/langelinie2-jul-00.webp",
+       "img/langelinie2-jul-15.webp",
+       "dusk",
+       "img/langelinie2-jul-15-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-16.webp",
+       "dusk",
+       "img/langelinie2-jul-16-s.webp"
+      ],
+      [
+       "img/langelinie2-jul-17.webp",
        "night",
-       "img/langelinie2-jul-00-s.webp"
+       "img/langelinie2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/langelinie2-ny-00.webp",
+       "night",
+       "img/langelinie2-ny-00-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-01.webp",
+       "night",
+       "img/langelinie2-ny-01-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-02.webp",
+       "dawn",
+       "img/langelinie2-ny-02-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-03.webp",
+       "dawn",
+       "img/langelinie2-ny-03-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-04.webp",
+       "sunrise",
+       "img/langelinie2-ny-04-s.webp"
+      ],
+      [
        "img/langelinie2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/langelinie2-ny-05-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-06.webp",
+       "morning",
+       "img/langelinie2-ny-06-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-07.webp",
+       "morning",
+       "img/langelinie2-ny-07-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-08.webp",
+       "morning",
+       "img/langelinie2-ny-08-s.webp"
       ],
       [
        "img/langelinie2-ny-09.webp",
@@ -918,17 +2373,47 @@
        "img/langelinie2-ny-09-s.webp"
       ],
       [
+       "img/langelinie2-ny-10.webp",
+       "afternoon",
+       "img/langelinie2-ny-10-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-11.webp",
+       "afternoon",
+       "img/langelinie2-ny-11-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-12.webp",
+       "afternoon",
+       "img/langelinie2-ny-12-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-13.webp",
+       "sunset",
+       "img/langelinie2-ny-13-s.webp"
+      ],
+      [
        "img/langelinie2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/langelinie2-ny-14-s.webp"
       ],
       [
-       "img/langelinie2-ny-00.webp",
+       "img/langelinie2-ny-15.webp",
+       "dusk",
+       "img/langelinie2-ny-15-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-16.webp",
+       "dusk",
+       "img/langelinie2-ny-16-s.webp"
+      ],
+      [
+       "img/langelinie2-ny-17.webp",
        "night",
-       "img/langelinie2-ny-00-s.webp"
+       "img/langelinie2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -942,9 +2427,49 @@
     "n": {
      "frames": [
       [
+       "img/copenhill2-n-00.webp",
+       "night",
+       "img/copenhill2-n-00-s.webp"
+      ],
+      [
+       "img/copenhill2-n-01.webp",
+       "night",
+       "img/copenhill2-n-01-s.webp"
+      ],
+      [
+       "img/copenhill2-n-02.webp",
+       "dawn",
+       "img/copenhill2-n-02-s.webp"
+      ],
+      [
+       "img/copenhill2-n-03.webp",
+       "dawn",
+       "img/copenhill2-n-03-s.webp"
+      ],
+      [
+       "img/copenhill2-n-04.webp",
+       "sunrise",
+       "img/copenhill2-n-04-s.webp"
+      ],
+      [
        "img/copenhill2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/copenhill2-n-05-s.webp"
+      ],
+      [
+       "img/copenhill2-n-06.webp",
+       "morning",
+       "img/copenhill2-n-06-s.webp"
+      ],
+      [
+       "img/copenhill2-n-07.webp",
+       "morning",
+       "img/copenhill2-n-07-s.webp"
+      ],
+      [
+       "img/copenhill2-n-08.webp",
+       "morning",
+       "img/copenhill2-n-08-s.webp"
       ],
       [
        "img/copenhill2-n-09.webp",
@@ -952,24 +2477,94 @@
        "img/copenhill2-n-09-s.webp"
       ],
       [
+       "img/copenhill2-n-10.webp",
+       "afternoon",
+       "img/copenhill2-n-10-s.webp"
+      ],
+      [
+       "img/copenhill2-n-11.webp",
+       "afternoon",
+       "img/copenhill2-n-11-s.webp"
+      ],
+      [
+       "img/copenhill2-n-12.webp",
+       "afternoon",
+       "img/copenhill2-n-12-s.webp"
+      ],
+      [
+       "img/copenhill2-n-13.webp",
+       "sunset",
+       "img/copenhill2-n-13-s.webp"
+      ],
+      [
        "img/copenhill2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/copenhill2-n-14-s.webp"
       ],
       [
-       "img/copenhill2-n-00.webp",
+       "img/copenhill2-n-15.webp",
+       "dusk",
+       "img/copenhill2-n-15-s.webp"
+      ],
+      [
+       "img/copenhill2-n-16.webp",
+       "dusk",
+       "img/copenhill2-n-16-s.webp"
+      ],
+      [
+       "img/copenhill2-n-17.webp",
        "night",
-       "img/copenhill2-n-00-s.webp"
+       "img/copenhill2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/copenhill2-jul-00.webp",
+       "night",
+       "img/copenhill2-jul-00-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-01.webp",
+       "night",
+       "img/copenhill2-jul-01-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-02.webp",
+       "dawn",
+       "img/copenhill2-jul-02-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-03.webp",
+       "dawn",
+       "img/copenhill2-jul-03-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-04.webp",
+       "sunrise",
+       "img/copenhill2-jul-04-s.webp"
+      ],
+      [
        "img/copenhill2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/copenhill2-jul-05-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-06.webp",
+       "morning",
+       "img/copenhill2-jul-06-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-07.webp",
+       "morning",
+       "img/copenhill2-jul-07-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-08.webp",
+       "morning",
+       "img/copenhill2-jul-08-s.webp"
       ],
       [
        "img/copenhill2-jul-09.webp",
@@ -977,24 +2572,94 @@
        "img/copenhill2-jul-09-s.webp"
       ],
       [
+       "img/copenhill2-jul-10.webp",
+       "afternoon",
+       "img/copenhill2-jul-10-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-11.webp",
+       "afternoon",
+       "img/copenhill2-jul-11-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-12.webp",
+       "afternoon",
+       "img/copenhill2-jul-12-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-13.webp",
+       "sunset",
+       "img/copenhill2-jul-13-s.webp"
+      ],
+      [
        "img/copenhill2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/copenhill2-jul-14-s.webp"
       ],
       [
-       "img/copenhill2-jul-00.webp",
+       "img/copenhill2-jul-15.webp",
+       "dusk",
+       "img/copenhill2-jul-15-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-16.webp",
+       "dusk",
+       "img/copenhill2-jul-16-s.webp"
+      ],
+      [
+       "img/copenhill2-jul-17.webp",
        "night",
-       "img/copenhill2-jul-00-s.webp"
+       "img/copenhill2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/copenhill2-ny-00.webp",
+       "night",
+       "img/copenhill2-ny-00-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-01.webp",
+       "night",
+       "img/copenhill2-ny-01-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-02.webp",
+       "dawn",
+       "img/copenhill2-ny-02-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-03.webp",
+       "dawn",
+       "img/copenhill2-ny-03-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-04.webp",
+       "sunrise",
+       "img/copenhill2-ny-04-s.webp"
+      ],
+      [
        "img/copenhill2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/copenhill2-ny-05-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-06.webp",
+       "morning",
+       "img/copenhill2-ny-06-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-07.webp",
+       "morning",
+       "img/copenhill2-ny-07-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-08.webp",
+       "morning",
+       "img/copenhill2-ny-08-s.webp"
       ],
       [
        "img/copenhill2-ny-09.webp",
@@ -1002,17 +2667,47 @@
        "img/copenhill2-ny-09-s.webp"
       ],
       [
+       "img/copenhill2-ny-10.webp",
+       "afternoon",
+       "img/copenhill2-ny-10-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-11.webp",
+       "afternoon",
+       "img/copenhill2-ny-11-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-12.webp",
+       "afternoon",
+       "img/copenhill2-ny-12-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-13.webp",
+       "sunset",
+       "img/copenhill2-ny-13-s.webp"
+      ],
+      [
        "img/copenhill2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/copenhill2-ny-14-s.webp"
       ],
       [
-       "img/copenhill2-ny-00.webp",
+       "img/copenhill2-ny-15.webp",
+       "dusk",
+       "img/copenhill2-ny-15-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-16.webp",
+       "dusk",
+       "img/copenhill2-ny-16-s.webp"
+      ],
+      [
+       "img/copenhill2-ny-17.webp",
        "night",
-       "img/copenhill2-ny-00-s.webp"
+       "img/copenhill2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -1026,9 +2721,49 @@
     "n": {
      "frames": [
       [
+       "img/aaen2-n-00.webp",
+       "night",
+       "img/aaen2-n-00-s.webp"
+      ],
+      [
+       "img/aaen2-n-01.webp",
+       "night",
+       "img/aaen2-n-01-s.webp"
+      ],
+      [
+       "img/aaen2-n-02.webp",
+       "dawn",
+       "img/aaen2-n-02-s.webp"
+      ],
+      [
+       "img/aaen2-n-03.webp",
+       "dawn",
+       "img/aaen2-n-03-s.webp"
+      ],
+      [
+       "img/aaen2-n-04.webp",
+       "sunrise",
+       "img/aaen2-n-04-s.webp"
+      ],
+      [
        "img/aaen2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/aaen2-n-05-s.webp"
+      ],
+      [
+       "img/aaen2-n-06.webp",
+       "morning",
+       "img/aaen2-n-06-s.webp"
+      ],
+      [
+       "img/aaen2-n-07.webp",
+       "morning",
+       "img/aaen2-n-07-s.webp"
+      ],
+      [
+       "img/aaen2-n-08.webp",
+       "morning",
+       "img/aaen2-n-08-s.webp"
       ],
       [
        "img/aaen2-n-09.webp",
@@ -1036,24 +2771,94 @@
        "img/aaen2-n-09-s.webp"
       ],
       [
+       "img/aaen2-n-10.webp",
+       "afternoon",
+       "img/aaen2-n-10-s.webp"
+      ],
+      [
+       "img/aaen2-n-11.webp",
+       "afternoon",
+       "img/aaen2-n-11-s.webp"
+      ],
+      [
+       "img/aaen2-n-12.webp",
+       "afternoon",
+       "img/aaen2-n-12-s.webp"
+      ],
+      [
+       "img/aaen2-n-13.webp",
+       "sunset",
+       "img/aaen2-n-13-s.webp"
+      ],
+      [
        "img/aaen2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/aaen2-n-14-s.webp"
       ],
       [
-       "img/aaen2-n-00.webp",
+       "img/aaen2-n-15.webp",
+       "dusk",
+       "img/aaen2-n-15-s.webp"
+      ],
+      [
+       "img/aaen2-n-16.webp",
+       "dusk",
+       "img/aaen2-n-16-s.webp"
+      ],
+      [
+       "img/aaen2-n-17.webp",
        "night",
-       "img/aaen2-n-00-s.webp"
+       "img/aaen2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/aaen2-jul-00.webp",
+       "night",
+       "img/aaen2-jul-00-s.webp"
+      ],
+      [
+       "img/aaen2-jul-01.webp",
+       "night",
+       "img/aaen2-jul-01-s.webp"
+      ],
+      [
+       "img/aaen2-jul-02.webp",
+       "dawn",
+       "img/aaen2-jul-02-s.webp"
+      ],
+      [
+       "img/aaen2-jul-03.webp",
+       "dawn",
+       "img/aaen2-jul-03-s.webp"
+      ],
+      [
+       "img/aaen2-jul-04.webp",
+       "sunrise",
+       "img/aaen2-jul-04-s.webp"
+      ],
+      [
        "img/aaen2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/aaen2-jul-05-s.webp"
+      ],
+      [
+       "img/aaen2-jul-06.webp",
+       "morning",
+       "img/aaen2-jul-06-s.webp"
+      ],
+      [
+       "img/aaen2-jul-07.webp",
+       "morning",
+       "img/aaen2-jul-07-s.webp"
+      ],
+      [
+       "img/aaen2-jul-08.webp",
+       "morning",
+       "img/aaen2-jul-08-s.webp"
       ],
       [
        "img/aaen2-jul-09.webp",
@@ -1061,24 +2866,94 @@
        "img/aaen2-jul-09-s.webp"
       ],
       [
+       "img/aaen2-jul-10.webp",
+       "afternoon",
+       "img/aaen2-jul-10-s.webp"
+      ],
+      [
+       "img/aaen2-jul-11.webp",
+       "afternoon",
+       "img/aaen2-jul-11-s.webp"
+      ],
+      [
+       "img/aaen2-jul-12.webp",
+       "afternoon",
+       "img/aaen2-jul-12-s.webp"
+      ],
+      [
+       "img/aaen2-jul-13.webp",
+       "sunset",
+       "img/aaen2-jul-13-s.webp"
+      ],
+      [
        "img/aaen2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/aaen2-jul-14-s.webp"
       ],
       [
-       "img/aaen2-jul-00.webp",
+       "img/aaen2-jul-15.webp",
+       "dusk",
+       "img/aaen2-jul-15-s.webp"
+      ],
+      [
+       "img/aaen2-jul-16.webp",
+       "dusk",
+       "img/aaen2-jul-16-s.webp"
+      ],
+      [
+       "img/aaen2-jul-17.webp",
        "night",
-       "img/aaen2-jul-00-s.webp"
+       "img/aaen2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/aaen2-ny-00.webp",
+       "night",
+       "img/aaen2-ny-00-s.webp"
+      ],
+      [
+       "img/aaen2-ny-01.webp",
+       "night",
+       "img/aaen2-ny-01-s.webp"
+      ],
+      [
+       "img/aaen2-ny-02.webp",
+       "dawn",
+       "img/aaen2-ny-02-s.webp"
+      ],
+      [
+       "img/aaen2-ny-03.webp",
+       "dawn",
+       "img/aaen2-ny-03-s.webp"
+      ],
+      [
+       "img/aaen2-ny-04.webp",
+       "sunrise",
+       "img/aaen2-ny-04-s.webp"
+      ],
+      [
        "img/aaen2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/aaen2-ny-05-s.webp"
+      ],
+      [
+       "img/aaen2-ny-06.webp",
+       "morning",
+       "img/aaen2-ny-06-s.webp"
+      ],
+      [
+       "img/aaen2-ny-07.webp",
+       "morning",
+       "img/aaen2-ny-07-s.webp"
+      ],
+      [
+       "img/aaen2-ny-08.webp",
+       "morning",
+       "img/aaen2-ny-08-s.webp"
       ],
       [
        "img/aaen2-ny-09.webp",
@@ -1086,17 +2961,47 @@
        "img/aaen2-ny-09-s.webp"
       ],
       [
+       "img/aaen2-ny-10.webp",
+       "afternoon",
+       "img/aaen2-ny-10-s.webp"
+      ],
+      [
+       "img/aaen2-ny-11.webp",
+       "afternoon",
+       "img/aaen2-ny-11-s.webp"
+      ],
+      [
+       "img/aaen2-ny-12.webp",
+       "afternoon",
+       "img/aaen2-ny-12-s.webp"
+      ],
+      [
+       "img/aaen2-ny-13.webp",
+       "sunset",
+       "img/aaen2-ny-13-s.webp"
+      ],
+      [
        "img/aaen2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/aaen2-ny-14-s.webp"
       ],
       [
-       "img/aaen2-ny-00.webp",
+       "img/aaen2-ny-15.webp",
+       "dusk",
+       "img/aaen2-ny-15-s.webp"
+      ],
+      [
+       "img/aaen2-ny-16.webp",
+       "dusk",
+       "img/aaen2-ny-16-s.webp"
+      ],
+      [
+       "img/aaen2-ny-17.webp",
        "night",
-       "img/aaen2-ny-00-s.webp"
+       "img/aaen2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -1110,9 +3015,49 @@
     "n": {
      "frames": [
       [
+       "img/aarhus_o2-n-00.webp",
+       "night",
+       "img/aarhus_o2-n-00-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-01.webp",
+       "night",
+       "img/aarhus_o2-n-01-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-02.webp",
+       "dawn",
+       "img/aarhus_o2-n-02-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-03.webp",
+       "dawn",
+       "img/aarhus_o2-n-03-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-04.webp",
+       "sunrise",
+       "img/aarhus_o2-n-04-s.webp"
+      ],
+      [
        "img/aarhus_o2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/aarhus_o2-n-05-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-06.webp",
+       "morning",
+       "img/aarhus_o2-n-06-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-07.webp",
+       "morning",
+       "img/aarhus_o2-n-07-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-08.webp",
+       "morning",
+       "img/aarhus_o2-n-08-s.webp"
       ],
       [
        "img/aarhus_o2-n-09.webp",
@@ -1120,24 +3065,94 @@
        "img/aarhus_o2-n-09-s.webp"
       ],
       [
+       "img/aarhus_o2-n-10.webp",
+       "afternoon",
+       "img/aarhus_o2-n-10-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-11.webp",
+       "afternoon",
+       "img/aarhus_o2-n-11-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-12.webp",
+       "afternoon",
+       "img/aarhus_o2-n-12-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-13.webp",
+       "sunset",
+       "img/aarhus_o2-n-13-s.webp"
+      ],
+      [
        "img/aarhus_o2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/aarhus_o2-n-14-s.webp"
       ],
       [
-       "img/aarhus_o2-n-00.webp",
+       "img/aarhus_o2-n-15.webp",
+       "dusk",
+       "img/aarhus_o2-n-15-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-16.webp",
+       "dusk",
+       "img/aarhus_o2-n-16-s.webp"
+      ],
+      [
+       "img/aarhus_o2-n-17.webp",
        "night",
-       "img/aarhus_o2-n-00-s.webp"
+       "img/aarhus_o2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/aarhus_o2-jul-00.webp",
+       "night",
+       "img/aarhus_o2-jul-00-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-01.webp",
+       "night",
+       "img/aarhus_o2-jul-01-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-02.webp",
+       "dawn",
+       "img/aarhus_o2-jul-02-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-03.webp",
+       "dawn",
+       "img/aarhus_o2-jul-03-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-04.webp",
+       "sunrise",
+       "img/aarhus_o2-jul-04-s.webp"
+      ],
+      [
        "img/aarhus_o2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/aarhus_o2-jul-05-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-06.webp",
+       "morning",
+       "img/aarhus_o2-jul-06-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-07.webp",
+       "morning",
+       "img/aarhus_o2-jul-07-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-08.webp",
+       "morning",
+       "img/aarhus_o2-jul-08-s.webp"
       ],
       [
        "img/aarhus_o2-jul-09.webp",
@@ -1145,24 +3160,94 @@
        "img/aarhus_o2-jul-09-s.webp"
       ],
       [
+       "img/aarhus_o2-jul-10.webp",
+       "afternoon",
+       "img/aarhus_o2-jul-10-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-11.webp",
+       "afternoon",
+       "img/aarhus_o2-jul-11-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-12.webp",
+       "afternoon",
+       "img/aarhus_o2-jul-12-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-13.webp",
+       "sunset",
+       "img/aarhus_o2-jul-13-s.webp"
+      ],
+      [
        "img/aarhus_o2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/aarhus_o2-jul-14-s.webp"
       ],
       [
-       "img/aarhus_o2-jul-00.webp",
+       "img/aarhus_o2-jul-15.webp",
+       "dusk",
+       "img/aarhus_o2-jul-15-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-16.webp",
+       "dusk",
+       "img/aarhus_o2-jul-16-s.webp"
+      ],
+      [
+       "img/aarhus_o2-jul-17.webp",
        "night",
-       "img/aarhus_o2-jul-00-s.webp"
+       "img/aarhus_o2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/aarhus_o2-ny-00.webp",
+       "night",
+       "img/aarhus_o2-ny-00-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-01.webp",
+       "night",
+       "img/aarhus_o2-ny-01-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-02.webp",
+       "dawn",
+       "img/aarhus_o2-ny-02-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-03.webp",
+       "dawn",
+       "img/aarhus_o2-ny-03-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-04.webp",
+       "sunrise",
+       "img/aarhus_o2-ny-04-s.webp"
+      ],
+      [
        "img/aarhus_o2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/aarhus_o2-ny-05-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-06.webp",
+       "morning",
+       "img/aarhus_o2-ny-06-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-07.webp",
+       "morning",
+       "img/aarhus_o2-ny-07-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-08.webp",
+       "morning",
+       "img/aarhus_o2-ny-08-s.webp"
       ],
       [
        "img/aarhus_o2-ny-09.webp",
@@ -1170,17 +3255,47 @@
        "img/aarhus_o2-ny-09-s.webp"
       ],
       [
+       "img/aarhus_o2-ny-10.webp",
+       "afternoon",
+       "img/aarhus_o2-ny-10-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-11.webp",
+       "afternoon",
+       "img/aarhus_o2-ny-11-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-12.webp",
+       "afternoon",
+       "img/aarhus_o2-ny-12-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-13.webp",
+       "sunset",
+       "img/aarhus_o2-ny-13-s.webp"
+      ],
+      [
        "img/aarhus_o2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/aarhus_o2-ny-14-s.webp"
       ],
       [
-       "img/aarhus_o2-ny-00.webp",
+       "img/aarhus_o2-ny-15.webp",
+       "dusk",
+       "img/aarhus_o2-ny-15-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-16.webp",
+       "dusk",
+       "img/aarhus_o2-ny-16-s.webp"
+      ],
+      [
+       "img/aarhus_o2-ny-17.webp",
        "night",
-       "img/aarhus_o2-ny-00-s.webp"
+       "img/aarhus_o2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -1194,9 +3309,49 @@
     "n": {
      "frames": [
       [
+       "img/gamleby2-n-00.webp",
+       "night",
+       "img/gamleby2-n-00-s.webp"
+      ],
+      [
+       "img/gamleby2-n-01.webp",
+       "night",
+       "img/gamleby2-n-01-s.webp"
+      ],
+      [
+       "img/gamleby2-n-02.webp",
+       "dawn",
+       "img/gamleby2-n-02-s.webp"
+      ],
+      [
+       "img/gamleby2-n-03.webp",
+       "dawn",
+       "img/gamleby2-n-03-s.webp"
+      ],
+      [
+       "img/gamleby2-n-04.webp",
+       "sunrise",
+       "img/gamleby2-n-04-s.webp"
+      ],
+      [
        "img/gamleby2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/gamleby2-n-05-s.webp"
+      ],
+      [
+       "img/gamleby2-n-06.webp",
+       "morning",
+       "img/gamleby2-n-06-s.webp"
+      ],
+      [
+       "img/gamleby2-n-07.webp",
+       "morning",
+       "img/gamleby2-n-07-s.webp"
+      ],
+      [
+       "img/gamleby2-n-08.webp",
+       "morning",
+       "img/gamleby2-n-08-s.webp"
       ],
       [
        "img/gamleby2-n-09.webp",
@@ -1204,24 +3359,94 @@
        "img/gamleby2-n-09-s.webp"
       ],
       [
+       "img/gamleby2-n-10.webp",
+       "afternoon",
+       "img/gamleby2-n-10-s.webp"
+      ],
+      [
+       "img/gamleby2-n-11.webp",
+       "afternoon",
+       "img/gamleby2-n-11-s.webp"
+      ],
+      [
+       "img/gamleby2-n-12.webp",
+       "afternoon",
+       "img/gamleby2-n-12-s.webp"
+      ],
+      [
+       "img/gamleby2-n-13.webp",
+       "sunset",
+       "img/gamleby2-n-13-s.webp"
+      ],
+      [
        "img/gamleby2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/gamleby2-n-14-s.webp"
       ],
       [
-       "img/gamleby2-n-00.webp",
+       "img/gamleby2-n-15.webp",
+       "dusk",
+       "img/gamleby2-n-15-s.webp"
+      ],
+      [
+       "img/gamleby2-n-16.webp",
+       "dusk",
+       "img/gamleby2-n-16-s.webp"
+      ],
+      [
+       "img/gamleby2-n-17.webp",
        "night",
-       "img/gamleby2-n-00-s.webp"
+       "img/gamleby2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/gamleby2-jul-00.webp",
+       "night",
+       "img/gamleby2-jul-00-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-01.webp",
+       "night",
+       "img/gamleby2-jul-01-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-02.webp",
+       "dawn",
+       "img/gamleby2-jul-02-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-03.webp",
+       "dawn",
+       "img/gamleby2-jul-03-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-04.webp",
+       "sunrise",
+       "img/gamleby2-jul-04-s.webp"
+      ],
+      [
        "img/gamleby2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/gamleby2-jul-05-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-06.webp",
+       "morning",
+       "img/gamleby2-jul-06-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-07.webp",
+       "morning",
+       "img/gamleby2-jul-07-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-08.webp",
+       "morning",
+       "img/gamleby2-jul-08-s.webp"
       ],
       [
        "img/gamleby2-jul-09.webp",
@@ -1229,24 +3454,94 @@
        "img/gamleby2-jul-09-s.webp"
       ],
       [
+       "img/gamleby2-jul-10.webp",
+       "afternoon",
+       "img/gamleby2-jul-10-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-11.webp",
+       "afternoon",
+       "img/gamleby2-jul-11-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-12.webp",
+       "afternoon",
+       "img/gamleby2-jul-12-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-13.webp",
+       "sunset",
+       "img/gamleby2-jul-13-s.webp"
+      ],
+      [
        "img/gamleby2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/gamleby2-jul-14-s.webp"
       ],
       [
-       "img/gamleby2-jul-00.webp",
+       "img/gamleby2-jul-15.webp",
+       "dusk",
+       "img/gamleby2-jul-15-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-16.webp",
+       "dusk",
+       "img/gamleby2-jul-16-s.webp"
+      ],
+      [
+       "img/gamleby2-jul-17.webp",
        "night",
-       "img/gamleby2-jul-00-s.webp"
+       "img/gamleby2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/gamleby2-ny-00.webp",
+       "night",
+       "img/gamleby2-ny-00-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-01.webp",
+       "night",
+       "img/gamleby2-ny-01-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-02.webp",
+       "dawn",
+       "img/gamleby2-ny-02-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-03.webp",
+       "dawn",
+       "img/gamleby2-ny-03-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-04.webp",
+       "sunrise",
+       "img/gamleby2-ny-04-s.webp"
+      ],
+      [
        "img/gamleby2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/gamleby2-ny-05-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-06.webp",
+       "morning",
+       "img/gamleby2-ny-06-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-07.webp",
+       "morning",
+       "img/gamleby2-ny-07-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-08.webp",
+       "morning",
+       "img/gamleby2-ny-08-s.webp"
       ],
       [
        "img/gamleby2-ny-09.webp",
@@ -1254,17 +3549,47 @@
        "img/gamleby2-ny-09-s.webp"
       ],
       [
+       "img/gamleby2-ny-10.webp",
+       "afternoon",
+       "img/gamleby2-ny-10-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-11.webp",
+       "afternoon",
+       "img/gamleby2-ny-11-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-12.webp",
+       "afternoon",
+       "img/gamleby2-ny-12-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-13.webp",
+       "sunset",
+       "img/gamleby2-ny-13-s.webp"
+      ],
+      [
        "img/gamleby2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/gamleby2-ny-14-s.webp"
       ],
       [
-       "img/gamleby2-ny-00.webp",
+       "img/gamleby2-ny-15.webp",
+       "dusk",
+       "img/gamleby2-ny-15-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-16.webp",
+       "dusk",
+       "img/gamleby2-ny-16-s.webp"
+      ],
+      [
+       "img/gamleby2-ny-17.webp",
        "night",
-       "img/gamleby2-ny-00-s.webp"
+       "img/gamleby2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -1278,9 +3603,49 @@
     "n": {
      "frames": [
       [
+       "img/domkirken2-n-00.webp",
+       "night",
+       "img/domkirken2-n-00-s.webp"
+      ],
+      [
+       "img/domkirken2-n-01.webp",
+       "night",
+       "img/domkirken2-n-01-s.webp"
+      ],
+      [
+       "img/domkirken2-n-02.webp",
+       "dawn",
+       "img/domkirken2-n-02-s.webp"
+      ],
+      [
+       "img/domkirken2-n-03.webp",
+       "dawn",
+       "img/domkirken2-n-03-s.webp"
+      ],
+      [
+       "img/domkirken2-n-04.webp",
+       "sunrise",
+       "img/domkirken2-n-04-s.webp"
+      ],
+      [
        "img/domkirken2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/domkirken2-n-05-s.webp"
+      ],
+      [
+       "img/domkirken2-n-06.webp",
+       "morning",
+       "img/domkirken2-n-06-s.webp"
+      ],
+      [
+       "img/domkirken2-n-07.webp",
+       "morning",
+       "img/domkirken2-n-07-s.webp"
+      ],
+      [
+       "img/domkirken2-n-08.webp",
+       "morning",
+       "img/domkirken2-n-08-s.webp"
       ],
       [
        "img/domkirken2-n-09.webp",
@@ -1288,24 +3653,94 @@
        "img/domkirken2-n-09-s.webp"
       ],
       [
+       "img/domkirken2-n-10.webp",
+       "afternoon",
+       "img/domkirken2-n-10-s.webp"
+      ],
+      [
+       "img/domkirken2-n-11.webp",
+       "afternoon",
+       "img/domkirken2-n-11-s.webp"
+      ],
+      [
+       "img/domkirken2-n-12.webp",
+       "afternoon",
+       "img/domkirken2-n-12-s.webp"
+      ],
+      [
+       "img/domkirken2-n-13.webp",
+       "sunset",
+       "img/domkirken2-n-13-s.webp"
+      ],
+      [
        "img/domkirken2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/domkirken2-n-14-s.webp"
       ],
       [
-       "img/domkirken2-n-00.webp",
+       "img/domkirken2-n-15.webp",
+       "dusk",
+       "img/domkirken2-n-15-s.webp"
+      ],
+      [
+       "img/domkirken2-n-16.webp",
+       "dusk",
+       "img/domkirken2-n-16-s.webp"
+      ],
+      [
+       "img/domkirken2-n-17.webp",
        "night",
-       "img/domkirken2-n-00-s.webp"
+       "img/domkirken2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/domkirken2-jul-00.webp",
+       "night",
+       "img/domkirken2-jul-00-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-01.webp",
+       "night",
+       "img/domkirken2-jul-01-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-02.webp",
+       "dawn",
+       "img/domkirken2-jul-02-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-03.webp",
+       "dawn",
+       "img/domkirken2-jul-03-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-04.webp",
+       "sunrise",
+       "img/domkirken2-jul-04-s.webp"
+      ],
+      [
        "img/domkirken2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/domkirken2-jul-05-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-06.webp",
+       "morning",
+       "img/domkirken2-jul-06-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-07.webp",
+       "morning",
+       "img/domkirken2-jul-07-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-08.webp",
+       "morning",
+       "img/domkirken2-jul-08-s.webp"
       ],
       [
        "img/domkirken2-jul-09.webp",
@@ -1313,24 +3748,94 @@
        "img/domkirken2-jul-09-s.webp"
       ],
       [
+       "img/domkirken2-jul-10.webp",
+       "afternoon",
+       "img/domkirken2-jul-10-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-11.webp",
+       "afternoon",
+       "img/domkirken2-jul-11-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-12.webp",
+       "afternoon",
+       "img/domkirken2-jul-12-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-13.webp",
+       "sunset",
+       "img/domkirken2-jul-13-s.webp"
+      ],
+      [
        "img/domkirken2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/domkirken2-jul-14-s.webp"
       ],
       [
-       "img/domkirken2-jul-00.webp",
+       "img/domkirken2-jul-15.webp",
+       "dusk",
+       "img/domkirken2-jul-15-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-16.webp",
+       "dusk",
+       "img/domkirken2-jul-16-s.webp"
+      ],
+      [
+       "img/domkirken2-jul-17.webp",
        "night",
-       "img/domkirken2-jul-00-s.webp"
+       "img/domkirken2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/domkirken2-ny-00.webp",
+       "night",
+       "img/domkirken2-ny-00-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-01.webp",
+       "night",
+       "img/domkirken2-ny-01-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-02.webp",
+       "dawn",
+       "img/domkirken2-ny-02-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-03.webp",
+       "dawn",
+       "img/domkirken2-ny-03-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-04.webp",
+       "sunrise",
+       "img/domkirken2-ny-04-s.webp"
+      ],
+      [
        "img/domkirken2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/domkirken2-ny-05-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-06.webp",
+       "morning",
+       "img/domkirken2-ny-06-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-07.webp",
+       "morning",
+       "img/domkirken2-ny-07-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-08.webp",
+       "morning",
+       "img/domkirken2-ny-08-s.webp"
       ],
       [
        "img/domkirken2-ny-09.webp",
@@ -1338,17 +3843,47 @@
        "img/domkirken2-ny-09-s.webp"
       ],
       [
+       "img/domkirken2-ny-10.webp",
+       "afternoon",
+       "img/domkirken2-ny-10-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-11.webp",
+       "afternoon",
+       "img/domkirken2-ny-11-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-12.webp",
+       "afternoon",
+       "img/domkirken2-ny-12-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-13.webp",
+       "sunset",
+       "img/domkirken2-ny-13-s.webp"
+      ],
+      [
        "img/domkirken2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/domkirken2-ny-14-s.webp"
       ],
       [
-       "img/domkirken2-ny-00.webp",
+       "img/domkirken2-ny-15.webp",
+       "dusk",
+       "img/domkirken2-ny-15-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-16.webp",
+       "dusk",
+       "img/domkirken2-ny-16-s.webp"
+      ],
+      [
+       "img/domkirken2-ny-17.webp",
        "night",
-       "img/domkirken2-ny-00-s.webp"
+       "img/domkirken2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -1362,9 +3897,49 @@
     "n": {
      "frames": [
       [
+       "img/moesgaard2-n-00.webp",
+       "night",
+       "img/moesgaard2-n-00-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-01.webp",
+       "night",
+       "img/moesgaard2-n-01-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-02.webp",
+       "dawn",
+       "img/moesgaard2-n-02-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-03.webp",
+       "dawn",
+       "img/moesgaard2-n-03-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-04.webp",
+       "sunrise",
+       "img/moesgaard2-n-04-s.webp"
+      ],
+      [
        "img/moesgaard2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/moesgaard2-n-05-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-06.webp",
+       "morning",
+       "img/moesgaard2-n-06-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-07.webp",
+       "morning",
+       "img/moesgaard2-n-07-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-08.webp",
+       "morning",
+       "img/moesgaard2-n-08-s.webp"
       ],
       [
        "img/moesgaard2-n-09.webp",
@@ -1372,24 +3947,94 @@
        "img/moesgaard2-n-09-s.webp"
       ],
       [
+       "img/moesgaard2-n-10.webp",
+       "afternoon",
+       "img/moesgaard2-n-10-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-11.webp",
+       "afternoon",
+       "img/moesgaard2-n-11-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-12.webp",
+       "afternoon",
+       "img/moesgaard2-n-12-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-13.webp",
+       "sunset",
+       "img/moesgaard2-n-13-s.webp"
+      ],
+      [
        "img/moesgaard2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/moesgaard2-n-14-s.webp"
       ],
       [
-       "img/moesgaard2-n-00.webp",
+       "img/moesgaard2-n-15.webp",
+       "dusk",
+       "img/moesgaard2-n-15-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-16.webp",
+       "dusk",
+       "img/moesgaard2-n-16-s.webp"
+      ],
+      [
+       "img/moesgaard2-n-17.webp",
        "night",
-       "img/moesgaard2-n-00-s.webp"
+       "img/moesgaard2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/moesgaard2-jul-00.webp",
+       "night",
+       "img/moesgaard2-jul-00-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-01.webp",
+       "night",
+       "img/moesgaard2-jul-01-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-02.webp",
+       "dawn",
+       "img/moesgaard2-jul-02-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-03.webp",
+       "dawn",
+       "img/moesgaard2-jul-03-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-04.webp",
+       "sunrise",
+       "img/moesgaard2-jul-04-s.webp"
+      ],
+      [
        "img/moesgaard2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/moesgaard2-jul-05-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-06.webp",
+       "morning",
+       "img/moesgaard2-jul-06-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-07.webp",
+       "morning",
+       "img/moesgaard2-jul-07-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-08.webp",
+       "morning",
+       "img/moesgaard2-jul-08-s.webp"
       ],
       [
        "img/moesgaard2-jul-09.webp",
@@ -1397,24 +4042,94 @@
        "img/moesgaard2-jul-09-s.webp"
       ],
       [
+       "img/moesgaard2-jul-10.webp",
+       "afternoon",
+       "img/moesgaard2-jul-10-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-11.webp",
+       "afternoon",
+       "img/moesgaard2-jul-11-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-12.webp",
+       "afternoon",
+       "img/moesgaard2-jul-12-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-13.webp",
+       "sunset",
+       "img/moesgaard2-jul-13-s.webp"
+      ],
+      [
        "img/moesgaard2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/moesgaard2-jul-14-s.webp"
       ],
       [
-       "img/moesgaard2-jul-00.webp",
+       "img/moesgaard2-jul-15.webp",
+       "dusk",
+       "img/moesgaard2-jul-15-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-16.webp",
+       "dusk",
+       "img/moesgaard2-jul-16-s.webp"
+      ],
+      [
+       "img/moesgaard2-jul-17.webp",
        "night",
-       "img/moesgaard2-jul-00-s.webp"
+       "img/moesgaard2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/moesgaard2-ny-00.webp",
+       "night",
+       "img/moesgaard2-ny-00-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-01.webp",
+       "night",
+       "img/moesgaard2-ny-01-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-02.webp",
+       "dawn",
+       "img/moesgaard2-ny-02-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-03.webp",
+       "dawn",
+       "img/moesgaard2-ny-03-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-04.webp",
+       "sunrise",
+       "img/moesgaard2-ny-04-s.webp"
+      ],
+      [
        "img/moesgaard2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/moesgaard2-ny-05-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-06.webp",
+       "morning",
+       "img/moesgaard2-ny-06-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-07.webp",
+       "morning",
+       "img/moesgaard2-ny-07-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-08.webp",
+       "morning",
+       "img/moesgaard2-ny-08-s.webp"
       ],
       [
        "img/moesgaard2-ny-09.webp",
@@ -1422,17 +4137,47 @@
        "img/moesgaard2-ny-09-s.webp"
       ],
       [
+       "img/moesgaard2-ny-10.webp",
+       "afternoon",
+       "img/moesgaard2-ny-10-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-11.webp",
+       "afternoon",
+       "img/moesgaard2-ny-11-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-12.webp",
+       "afternoon",
+       "img/moesgaard2-ny-12-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-13.webp",
+       "sunset",
+       "img/moesgaard2-ny-13-s.webp"
+      ],
+      [
        "img/moesgaard2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/moesgaard2-ny-14-s.webp"
       ],
       [
-       "img/moesgaard2-ny-00.webp",
+       "img/moesgaard2-ny-15.webp",
+       "dusk",
+       "img/moesgaard2-ny-15-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-16.webp",
+       "dusk",
+       "img/moesgaard2-ny-16-s.webp"
+      ],
+      [
+       "img/moesgaard2-ny-17.webp",
        "night",
-       "img/moesgaard2-ny-00-s.webp"
+       "img/moesgaard2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   },
@@ -1446,9 +4191,49 @@
     "n": {
      "frames": [
       [
+       "img/aros2-n-00.webp",
+       "night",
+       "img/aros2-n-00-s.webp"
+      ],
+      [
+       "img/aros2-n-01.webp",
+       "night",
+       "img/aros2-n-01-s.webp"
+      ],
+      [
+       "img/aros2-n-02.webp",
+       "dawn",
+       "img/aros2-n-02-s.webp"
+      ],
+      [
+       "img/aros2-n-03.webp",
+       "dawn",
+       "img/aros2-n-03-s.webp"
+      ],
+      [
+       "img/aros2-n-04.webp",
+       "sunrise",
+       "img/aros2-n-04-s.webp"
+      ],
+      [
        "img/aros2-n-05.webp",
-       "morning",
+       "sunrise",
        "img/aros2-n-05-s.webp"
+      ],
+      [
+       "img/aros2-n-06.webp",
+       "morning",
+       "img/aros2-n-06-s.webp"
+      ],
+      [
+       "img/aros2-n-07.webp",
+       "morning",
+       "img/aros2-n-07-s.webp"
+      ],
+      [
+       "img/aros2-n-08.webp",
+       "morning",
+       "img/aros2-n-08-s.webp"
       ],
       [
        "img/aros2-n-09.webp",
@@ -1456,24 +4241,94 @@
        "img/aros2-n-09-s.webp"
       ],
       [
+       "img/aros2-n-10.webp",
+       "afternoon",
+       "img/aros2-n-10-s.webp"
+      ],
+      [
+       "img/aros2-n-11.webp",
+       "afternoon",
+       "img/aros2-n-11-s.webp"
+      ],
+      [
+       "img/aros2-n-12.webp",
+       "afternoon",
+       "img/aros2-n-12-s.webp"
+      ],
+      [
+       "img/aros2-n-13.webp",
+       "sunset",
+       "img/aros2-n-13-s.webp"
+      ],
+      [
        "img/aros2-n-14.webp",
-       "dusk",
+       "sunset",
        "img/aros2-n-14-s.webp"
       ],
       [
-       "img/aros2-n-00.webp",
+       "img/aros2-n-15.webp",
+       "dusk",
+       "img/aros2-n-15-s.webp"
+      ],
+      [
+       "img/aros2-n-16.webp",
+       "dusk",
+       "img/aros2-n-16-s.webp"
+      ],
+      [
+       "img/aros2-n-17.webp",
        "night",
-       "img/aros2-n-00-s.webp"
+       "img/aros2-n-17-s.webp"
       ]
      ],
-     "start": 1
+     "start": 9
     },
     "jul": {
      "frames": [
       [
+       "img/aros2-jul-00.webp",
+       "night",
+       "img/aros2-jul-00-s.webp"
+      ],
+      [
+       "img/aros2-jul-01.webp",
+       "night",
+       "img/aros2-jul-01-s.webp"
+      ],
+      [
+       "img/aros2-jul-02.webp",
+       "dawn",
+       "img/aros2-jul-02-s.webp"
+      ],
+      [
+       "img/aros2-jul-03.webp",
+       "dawn",
+       "img/aros2-jul-03-s.webp"
+      ],
+      [
+       "img/aros2-jul-04.webp",
+       "sunrise",
+       "img/aros2-jul-04-s.webp"
+      ],
+      [
        "img/aros2-jul-05.webp",
-       "morning",
+       "sunrise",
        "img/aros2-jul-05-s.webp"
+      ],
+      [
+       "img/aros2-jul-06.webp",
+       "morning",
+       "img/aros2-jul-06-s.webp"
+      ],
+      [
+       "img/aros2-jul-07.webp",
+       "morning",
+       "img/aros2-jul-07-s.webp"
+      ],
+      [
+       "img/aros2-jul-08.webp",
+       "morning",
+       "img/aros2-jul-08-s.webp"
       ],
       [
        "img/aros2-jul-09.webp",
@@ -1481,24 +4336,94 @@
        "img/aros2-jul-09-s.webp"
       ],
       [
+       "img/aros2-jul-10.webp",
+       "afternoon",
+       "img/aros2-jul-10-s.webp"
+      ],
+      [
+       "img/aros2-jul-11.webp",
+       "afternoon",
+       "img/aros2-jul-11-s.webp"
+      ],
+      [
+       "img/aros2-jul-12.webp",
+       "afternoon",
+       "img/aros2-jul-12-s.webp"
+      ],
+      [
+       "img/aros2-jul-13.webp",
+       "sunset",
+       "img/aros2-jul-13-s.webp"
+      ],
+      [
        "img/aros2-jul-14.webp",
-       "dusk",
+       "sunset",
        "img/aros2-jul-14-s.webp"
       ],
       [
-       "img/aros2-jul-00.webp",
+       "img/aros2-jul-15.webp",
+       "dusk",
+       "img/aros2-jul-15-s.webp"
+      ],
+      [
+       "img/aros2-jul-16.webp",
+       "dusk",
+       "img/aros2-jul-16-s.webp"
+      ],
+      [
+       "img/aros2-jul-17.webp",
        "night",
-       "img/aros2-jul-00-s.webp"
+       "img/aros2-jul-17-s.webp"
       ]
      ],
-     "start": 2
+     "start": 14
     },
     "ny": {
      "frames": [
       [
+       "img/aros2-ny-00.webp",
+       "night",
+       "img/aros2-ny-00-s.webp"
+      ],
+      [
+       "img/aros2-ny-01.webp",
+       "night",
+       "img/aros2-ny-01-s.webp"
+      ],
+      [
+       "img/aros2-ny-02.webp",
+       "dawn",
+       "img/aros2-ny-02-s.webp"
+      ],
+      [
+       "img/aros2-ny-03.webp",
+       "dawn",
+       "img/aros2-ny-03-s.webp"
+      ],
+      [
+       "img/aros2-ny-04.webp",
+       "sunrise",
+       "img/aros2-ny-04-s.webp"
+      ],
+      [
        "img/aros2-ny-05.webp",
-       "morning",
+       "sunrise",
        "img/aros2-ny-05-s.webp"
+      ],
+      [
+       "img/aros2-ny-06.webp",
+       "morning",
+       "img/aros2-ny-06-s.webp"
+      ],
+      [
+       "img/aros2-ny-07.webp",
+       "morning",
+       "img/aros2-ny-07-s.webp"
+      ],
+      [
+       "img/aros2-ny-08.webp",
+       "morning",
+       "img/aros2-ny-08-s.webp"
       ],
       [
        "img/aros2-ny-09.webp",
@@ -1506,17 +4431,47 @@
        "img/aros2-ny-09-s.webp"
       ],
       [
+       "img/aros2-ny-10.webp",
+       "afternoon",
+       "img/aros2-ny-10-s.webp"
+      ],
+      [
+       "img/aros2-ny-11.webp",
+       "afternoon",
+       "img/aros2-ny-11-s.webp"
+      ],
+      [
+       "img/aros2-ny-12.webp",
+       "afternoon",
+       "img/aros2-ny-12-s.webp"
+      ],
+      [
+       "img/aros2-ny-13.webp",
+       "sunset",
+       "img/aros2-ny-13-s.webp"
+      ],
+      [
        "img/aros2-ny-14.webp",
-       "dusk",
+       "sunset",
        "img/aros2-ny-14-s.webp"
       ],
       [
-       "img/aros2-ny-00.webp",
+       "img/aros2-ny-15.webp",
+       "dusk",
+       "img/aros2-ny-15-s.webp"
+      ],
+      [
+       "img/aros2-ny-16.webp",
+       "dusk",
+       "img/aros2-ny-16-s.webp"
+      ],
+      [
+       "img/aros2-ny-17.webp",
        "night",
-       "img/aros2-ny-00-s.webp"
+       "img/aros2-ny-17-s.webp"
       ]
      ],
-     "start": 3
+     "start": 0
     }
    }
   }

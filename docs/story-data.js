@@ -1,0 +1,122 @@
+const storyChapters = [
+  ["one-sentence", "One sentence", "Én sætning"],
+  ["the-real-place", "The real place", "Det rigtige sted"],
+  ["look-closer", "Look closer", "Kig nærmere"],
+  ["people", "People", "Mennesker"],
+  ["gravity", "Things obey gravity", "Tyngdekraft"],
+  ["the-sky", "The sky", "Himlen"],
+  ["fireworks", "Fireworks", "Fyrværkeri"],
+  ["life", "Life", "Liv"],
+  ["the-team", "The team", "Holdet"],
+  ["the-fault-hunt", "The fault hunt", "På jagt efter fejl"],
+  ["one-day", "18 pictures, one day", "18 billeder, ét døgn"],
+  ["what-it-took", "What it took", "Hvad det krævede"],
+];
+
+const storyUI = {
+  en: {
+    title: "How it was made", language: "Dansk", levels: ["Story", "Agents", "3D"], level: "Reading level",
+    chapter: "Chapter", chapters: "Chapters", coming: "Coming", comingCount: count => `${count} coming`, previous: "Previous", next: "Next chapter",
+    start: "Back to the start", versions: "Image versions", compare: "Compare",
+    slider: "Reveal more of the earlier image", reveal: value => `${value}% earlier image`,
+    credits: "Image credits", earlier: "Earlier", later: "Later", skip: "Skip to chapter",
+    showVersion: name => `Show ${name}`, loadError: "The image could not load.", retry: "Try again",
+  },
+  da: {
+    title: "Sådan blev det til", language: "English", levels: ["Historien", "Agenter", "3D"], level: "Læs på tre niveauer",
+    chapter: "Kapitel", chapters: "Kapitler", coming: "På vej", comingCount: count => `${count} på vej`, previous: "Forrige", next: "Næste kapitel",
+    start: "Tilbage til start", versions: "Billedversioner", compare: "Sammenlign",
+    slider: "Vis mere af det tidligere billede", reveal: value => `${value} % af det tidligere billede`,
+    credits: "Billedkreditering", earlier: "Tidligere", later: "Senere", skip: "Gå til kapitlet",
+    showVersion: name => `Vis ${name}`, loadError: "Billedet kunne ikke hentes.", retry: "Prøv igen",
+  },
+};
+
+const storyScenes = {
+  "one-sentence": {
+    focus: "26% 47%", before: 0, after: 3, initialCompare: false,
+    versions: [
+      {
+        file: "sentence-illustration", label: ["Illustration", "Tegning"],
+        alt: ["Copenhagen towers behind a straight row of houses reflected in the harbour.", "Københavnske tårne bag en lige række huse med spejling i havnen."],
+      },
+      {
+        file: "sentence-street", label: ["First street", "Første gade"],
+        alt: ["An imagined Nyhavn at night, with houses and boats seen straight on.", "Et opdigtet Nyhavn om natten, med huse og både set lige forfra."],
+        credit: { title: "Poly Haven · CC0", url: "https://polyhaven.com/license" },
+      },
+      {
+        file: "sentence-canal", label: ["Real canal", "Den rigtige kanal"],
+        alt: ["The real canal angle, with coloured houses on the left and sky reflected in the water.", "Kanalens rigtige vinkel, med farvede huse til venstre og himlen spejlet i vandet."],
+        credit: { title: "Poly Haven · CC0", url: "https://polyhaven.com/license" },
+      },
+      {
+        file: "sentence-winter", label: ["Winter test", "Vinterprøve"],
+        alt: ["A winter afternoon test with snow on the quayside, warm light on the houses and clouds above the canal.", "En prøve fra en vintereftermiddag med sne på kajen, varmt lys på husene og skyer over kanalen."],
+        credit: { title: "Sergej Majboroda / Poly Haven · CC0", url: "https://polyhaven.com/a/sunset_in_the_chalk_quarry" },
+      },
+    ],
+    counts: [[6, "Versions in the site history", "Versioner i sidens historik"], [570, "Saved tests, all places", "Gemte prøver, alle steder"], [4, "Days in the site history", "Dage i sidens historik"]],
+    en: [
+      ["Christian asked for a Mac background of Copenhagen that would change with the sun. The first street looked like Nyhavn from across the water. Its houses were made up.", "Once the agents used maps and photos, the canal began to look like a place you could stand."],
+      ["The request gave the agent a city and a format. The agent chose the skyline, the colours and the day-to-night sequence. It wrote the drawing code and packaged the pictures into one Mac wallpaper.", "The street was rebuilt after checking maps and photos.", "What the agent chose"],
+      ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles drew the scene from a fixed camera.", "From drawing to 3D"],
+    ],
+    da: [
+      ["Christian bad om en Mac-baggrund med København, der skiftede med solen. Den første gade lignede Nyhavn set fra den anden side af vandet. Husene var fundet på.", "Da agenterne brugte kort og billeder, begyndte kanalen at ligne et sted, man kunne stå."],
+      ["Opgaven gav agenten en by og et format. Agenten valgte silhuetten, farverne og rækken af billeder fra dag til nat. Den skrev tegnekoden og samlede billederne i én Mac-baggrund.", "Gaden blev bygget om efter kort og fotos.", "Det valgte agenten"],
+      ["Den første prototype tegnede byens silhuet på et lærred på 2560 × 1664 og kunne gemme i dobbelt opløsning. Solens højde og retning styrede himlen, vinduernes lys og spejlingerne.", "Senere erstattede Blender den flade tegning med bygninger, både og vand i 3D. Cycles tegnede motivet fra et fast kamera.", "Fra tegning til 3D"],
+    ],
+  },
+  people: {
+    focus: "35% 54%", before: 0, after: 4, initialCompare: true,
+    versions: [
+      { file: "people-1", label: ["v1", "v1"], caption: ["The original figures", "De første figurer"], alt: ["The first figures on the quay repeat the same faces and clothes.", "De første figurer på kajen har de samme ansigter og det samme tøj."] },
+      { file: "people-2", label: ["v2", "v2"], caption: ["People crowd the left side", "Folk står tæt til venstre"], alt: ["People crowd together on the left side of the quay.", "Folk står tæt på hinanden til venstre på kajen."] },
+      { file: "people-3", label: ["v3", "v3"], caption: ["More room to walk", "Mere plads at gå på"], alt: ["The same quay with more space between small groups.", "Samme kaj med mere plads mellem de små grupper."] },
+      { file: "people-4", label: ["v4", "v4"], caption: ["A person floats off a chair", "En person svæver over en stol"], alt: ["A seated person floats off a chair and another figure looks towards the camera.", "En person svæver over en stol, og en anden ser mod kameraet."] },
+      { file: "people-5", label: ["v5", "v5"], caption: ["New seats and poses", "Nye pladser og stillinger"], alt: ["People sitting at tables and standing on the quay in more varied poses.", "Folk sidder ved borde og står på kajen i mere varierede stillinger."] },
+    ],
+    counts: [[5, "Saved rounds at this spot", "Gemte runder på dette sted"]],
+    en: [
+      ["The same faces kept turning up on the quay. Then people stood too close, and one person seemed to sit in mid-air.", "Christian pointed out where to look. The agents made room between people and gave them something to do."],
+      ["Christian's comments became specific checks: look for repeated faces, give walkers room, and check that each person touches their chair.", "The project recipe gives a different agent the close-up inspection. They look at small squares for mistakes the builder might miss.", "Who checks the work"],
+      ["The street plan gave walking lanes, standing groups and café guests separate positions. The crowd script swapped lookalike faces. Bodies, clothes and seated poses were revised.", "The seat check measured the chair mesh and the person's position in the chair's own coordinates. That exposed people hovering or sitting off-centre.", "How the seats were checked"],
+    ],
+    da: [
+      ["De samme ansigter dukkede op igen og igen på kajen. Så stod folk for tæt, og en sad tilsyneladende i luften.", "Christian pegede på, hvor man skulle kigge. Agenterne gav folk mere plads og noget at tage sig til."],
+      ["Christians kommentarer blev til konkrete tjek: Find ens ansigter, giv folk plads til at gå, og se efter, om hver person rører sin stol.", "Opskriften giver en anden agent opgaven med at kigge tæt på. Små felter afslører fejl, som den, der byggede scenen, kan have overset.", "Hvem tjekker arbejdet"],
+      ["Gadeplanen gav egne pladser til gående, stående grupper og cafégæster. Et script byttede om på ansigter, der lignede hinanden. Kroppe, tøj og siddestillinger blev rettet.", "Stolens model og personens placering blev målt i stolens egne koordinater. Det afslørede folk, der svævede eller sad skævt.", "Sådan blev stolene tjekket"],
+    ],
+  },
+  "the-sky": {
+    focus: "51% 12%", before: 1, after: 2, initialCompare: true,
+    versions: [
+      {
+        file: "sky-first", label: ["Early photo", "Tidligt foto"],
+        alt: ["An early Nyhavn render with a pink sunset photo over the canal.", "Et tidligt Nyhavn-billede med et lyserødt solnedgangsfoto over kanalen."],
+        credit: { title: "Poly Haven · CC0", url: "https://polyhaven.com/license" },
+      },
+      {
+        file: "sky-computed", label: ["Computed", "Beregnet"], caption: ["Nyhavn at 12:09", "Nyhavn kl. 12.09"],
+        alt: ["Small, evenly rounded computer-made clouds over the snowy houses at midday.", "Små, jævnt afrundede computerskyer over de snedækkede huse ved middagstid."],
+      },
+      {
+        file: "sky-photographed", label: ["Photo clouds", "Fotoskyer"], caption: ["Nyhavn at 12:09", "Nyhavn kl. 12.09"],
+        alt: ["Long, broken trails of photographed cloud above the same snowy roofs at midday.", "Lange, brudte strøg af fotograferede skyer over de samme snedækkede tage ved middagstid."],
+        credit: { title: "Andreas Mischok / Poly Haven · CC0", url: "https://polyhaven.com/a/oberer_kuhberg" },
+      },
+    ],
+    counts: [[5, "Computed cloud rounds", "Runder med beregnede skyer"], [4, "Saved comparison renders", "Gemte billeder til sammenligning"]],
+    en: [
+      ["First came a sky photo. Then the agents made the clouds themselves. In the tests, their shapes still looked too alike.", "The team went back to real clouds and matched their light to the sun over Copenhagen. Drag the line to see the same roofs at midday."],
+      ["Two methods were tested in the same scene. One agent worked on computed clouds. Another used clouds from freely licensed sky photos.", "The team compared the renders at the same times. The chosen method kept the photographed cloud shapes and placed the sun for Nyhavn.", "How the two methods were judged"],
+      ["The computed method baked turbulent cloud volumes and measured how much sunlight went through. The photographed method used full-sphere HDR images, aligned the daylight with the calculated sun and recoloured the clouds for the scene.", "The resulting sky was used for light and reflections as well as the visible clouds.", "One sky for light and reflections"],
+    ],
+    da: [
+      ["Først kom et foto af himlen. Så lavede agenterne selv skyerne. I prøverne lignede skyernes former stadig hinanden for meget.", "Holdet vendte tilbage til rigtige skyer og tilpassede lyset efter solen over København. Træk i linjen for at se de samme tage ved middagstid."],
+      ["To metoder blev prøvet i samme scene. Én agent arbejdede med beregnede skyer. En anden brugte skyer fra himmelfotos med fri licens.", "Holdet sammenlignede billederne på de samme tidspunkter. Den valgte metode beholdt skyernes former fra fotografierne og placerede solen efter Nyhavn.", "Sådan blev metoderne bedømt"],
+      ["Den beregnede metode gemte lufturo i skyernes rumfang og målte, hvor meget sollys der kom igennem. Fotometoden brugte HDR-billeder af hele himmelkuglen, rettede dagslyset ind efter den beregnede sol og tilpassede skyernes farver.", "Himlen blev også brugt som lyskilde og kunne ses i vandets spejling.", "Én himmel til lys og spejling"],
+    ],
+  },
+};

@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="The pictures, experiments and people behind a dynamic wallpaper of Nyhavn.">
+  <title>How it was made · Danish Dynamic Wallpapers</title>
+  <link rel="stylesheet" href="site.css">
+  <style>
+    :root { --paper-edge: max(1.25rem, calc((100vw - 83rem) / 2)); }
+    .story-page { min-height: 100svh; display: flex; flex-direction: column; }
+    .story-page button { font-size: .86rem; }
+    .story-top { position: sticky; top: 0; z-index: 3; background: var(--bg); border-bottom: 1px solid var(--line); }
+    .story-top header { align-items: center; padding: .8rem var(--paper-edge); }
+    .brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem 1rem; }
+    .brand a { font: 500 1.16rem/1.2 var(--serif); text-decoration: none; }
+    .brand span { color: var(--soft); font-size: .8rem; }
+    .settings { display: flex; align-items: center; gap: .8rem; }
+    .levels { display: flex; gap: .15rem; }
+    .levels button, #language { padding-inline: .8rem; }
+    #language { white-space: nowrap; }
+    .skip { position: fixed; top: .4rem; left: .4rem; transform: translateY(-200%); z-index: 4; background: var(--bg); padding: .5rem; }
+    .skip:focus { transform: none; }
+
+    .story-main { touch-action: pan-y pinch-zoom; flex: 1; display: flex; align-items: center; padding: clamp(1.3rem, 3.2vh, 3rem) var(--paper-edge); }
+    .chapter { width: 100%; min-width: 0; display: grid; grid-template-columns: minmax(0, 2.45fr) minmax(16.5rem, 1fr);
+      grid-template-areas: "image heading" "image copy"; grid-template-rows: auto 1fr; column-gap: clamp(1.5rem, 3.5vw, 3.7rem); }
+    .chapter-heading { grid-area: heading; padding-top: clamp(.5rem, 3.5vh, 2.4rem); }
+    .eyebrow { display: flex; align-items: center; gap: .55rem; margin-bottom: .85rem;
+      font-size: .75rem; color: var(--accent); font-weight: 650; letter-spacing: .09em; text-transform: uppercase; }
+    .eyebrow span + span::before { content: "/"; padding-right: .55rem; color: var(--soft); }
+    .chapter-heading h1 { font-size: clamp(2.55rem, 4.35vw, 4.55rem); line-height: .99; letter-spacing: -.042em; text-wrap: initial; }
+    .chapter-copy { grid-area: copy; min-width: 0; padding-top: 1.35rem; }
+    .chapter-copy .lead { font-size: clamp(1rem, 1.4vw, 1.18rem); line-height: 1.55; }
+    .chapter-copy p { margin: 0 0 .85rem; }
+    .detail { border-left: 2px solid var(--line); padding-left: .95rem; margin-top: 1.15rem; }
+    .detail h2 { margin: 0 0 .3rem; font: 650 .85rem/1.4 system-ui, sans-serif; }
+    .detail p, .story-tail { color: var(--soft); font-size: .94rem; line-height: 1.55; }
+    .counts { display: flex; flex-wrap: wrap; gap: .7rem 1.15rem; border-top: 1px solid var(--line);
+      padding-top: .9rem; margin: 1.35rem 0 0; font-variant-numeric: tabular-nums; }
+    .counts div { max-width: 8rem; display: flex; flex-direction: column; }
+    .counts dt { order: 2; font-size: .73rem; line-height: 1.35; color: var(--soft); }
+    .counts dd { margin: 0 0 .13rem; font: 500 1.75rem/1.05 var(--serif); }
+
+    .gallery { grid-area: image; min-width: 0; margin: 0; align-self: center; }
+    @property --camera-scale { syntax: "<number>"; inherits: true; initial-value: 1; }
+    .story-frame { position: relative; width: 100%; aspect-ratio: 8 / 5; max-height: min(64svh, max(19rem, calc(100svh - 25rem)));
+      overflow: hidden; border-radius: 6px; background: var(--line); isolation: isolate; }
+    .camera, .picture { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .camera { transform-origin: var(--focus); transform: scale(var(--camera-scale)); }
+    .story-frame.move { animation: approach 4.8s ease-out both; }
+    .story-frame.interacting { animation-play-state: paused; }
+    .picture { max-width: none; object-fit: cover; object-position: var(--focus); pointer-events: none; }
+    .before-layer { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--split, 48%)) 0 0); }
+    .story-frame.comparing { cursor: ew-resize; touch-action: pan-y pinch-zoom; user-select: none; }
+    .entry { animation: reveal-paper 1.65s .22s ease-out both; }
+    @keyframes approach { from { --camera-scale: 1; } to { --camera-scale: 1.15; } }
+    @keyframes reveal-paper { 0%, 22% { opacity: 1; } 100% { opacity: 0; } }
+    .image-label { position: absolute; top: .65rem; color: white; background: #171512df; border-radius: 3px;
+      padding: .18rem .48rem; font-size: .72rem; line-height: 1.4; pointer-events: none; }
+    .image-label.left { left: .65rem; }
+    .image-label.right { right: .65rem; }
+    .split-line { position: absolute; left: clamp(1px, var(--split, 48%), calc(100% - 1px)); inset-block: 0; width: 2px;
+      background: #fff; box-shadow: 0 0 4px #000b; pointer-events: none; transform: translateX(-50%); }
+    .grip { position: absolute; display: grid; place-items: center; top: 50%; left: 50%; width: 2.55rem; height: 2.55rem;
+      transform: translate(-50%, -50%); color: #24211e; background: #faf8f4; border-radius: 50%; box-shadow: 0 1px 5px #0008; }
+    .split-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+    .split-range:focus-visible ~ .split-line .grip { outline: 3px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 8px #2c2019; }
+    .image-error { position: absolute; inset: 0; display: grid; place-content: center; gap: .5rem;
+      z-index: 2; text-align: center; background: var(--bg); padding: 1rem; }
+    .gallery-tools { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin: .35rem 0 .28rem; min-height: 44px; }
+    #picture-note { margin: 0; color: var(--soft); font-size: .75rem; line-height: 1.35; }
+    #picture-note a { display: inline-block; }
+    #compare { flex: none; padding-inline: .7rem; }
+    #compare[aria-pressed=true] { color: var(--ink); background: transparent; border-color: var(--soft); }
+    #compare[aria-pressed=true] .compare-icon { color: var(--accent); }
+    .compare-icon { width: 1em; height: 1em; margin-right: .23em; vertical-align: -.1em; }
+    .versions { display: flex; gap: .45rem; }
+    .versions button { flex: 0 1 7rem; min-width: 0; padding: .22rem .23rem .2rem; text-align: left;
+      font-size: .71rem; line-height: 1.35; border-color: transparent; color: var(--soft); }
+    .versions button:hover { border-color: var(--soft); color: var(--ink); }
+    .versions button[aria-pressed=true] { color: var(--ink); background: transparent; border-color: var(--accent); }
+    .versions img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: var(--focus); border-radius: 3px; background: var(--line); }
+    .versions span { display: block; padding: .18rem .1rem 0; overflow-wrap: anywhere; }
+
+    .story-footer { border-top: 1px solid var(--line); padding: .6rem var(--paper-edge) .8rem; }
+    .story-footer-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .3rem; }
+    .story-footer-top h2 { margin: 0; font-size: 1.11rem; }
+    .step-buttons { display: flex; gap: .36rem; }
+    #previous { padding: 0 .75rem; }
+    #next { min-width: 8.5rem; background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 650; }
+    #next:hover { filter: brightness(1.09); }
+    #previous:disabled { opacity: .43; cursor: default; }
+    .chapter-legend { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .7rem; }
+    #coming-count { font-size: .73rem; color: var(--soft); }
+    .chapter-bar { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: .34rem;
+      list-style: none; margin: 0; padding: .25rem .25rem .2rem; overflow-x: auto; scrollbar-color: var(--line) var(--bg); }
+    .chapter-bar li { min-width: 0; }
+    .chapter-bar a, .chapter-bar .pending { display: block; height: 100%; min-height: 3.55rem; padding: .36rem .36rem .28rem;
+      text-decoration: none; border-top: 2px solid var(--line); font-size: .73rem; line-height: 1.18; }
+    .chapter-bar a { border-top-color: var(--soft); }
+    .chapter-bar [aria-current=step] { background: color-mix(in srgb, var(--accent) 8%, var(--bg));
+      border-top-color: var(--accent); color: var(--ink); font-weight: 650; }
+    .chapter-bar .pending { color: var(--soft); border-top-style: dashed; }
+    .chapter-number { display: block; margin-bottom: .2rem; color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums; }
+    .pending .chapter-number { color: var(--soft); font-weight: 400; }
+
+    [hidden] { display: none !important; }
+    @media (max-width: 1020px) {
+      .chapter-bar { grid-template-columns: repeat(12, minmax(5.85rem, 1fr)); }
+    }
+    @media (max-width: 850px) {
+      .story-main { align-items: start; }
+      .chapter { grid-template-columns: minmax(0, 1fr); grid-template-areas: "heading" "image" "copy"; grid-template-rows: auto; }
+      .chapter-heading { padding-top: 0; margin-bottom: .9rem; }
+      .chapter-heading h1 { font-size: clamp(2.7rem, 7.5vw, 4rem); }
+      .eyebrow { margin-bottom: .36rem; }
+      .story-frame { max-height: 55svh; }
+      .chapter-copy { max-width: 44rem; }
+      .chapter-copy .lead { font-size: 1.05rem; }
+      .counts { margin-top: .85rem; }
+    }
+    @media (min-width: 561px) and (max-width: 850px) {
+      .story-frame { max-height: 36svh; }
+      .chapter-copy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(7rem, 11rem);
+        column-gap: 1.5rem; max-width: none; }
+      .chapter-copy > :not(.counts) { grid-column: 1; }
+      .chapter-copy .counts { grid-area: 1 / 2 / span 2 / 3; align-content: start; margin: 0;
+        border-top: 0; border-left: 1px solid var(--line); padding: .18rem 0 0 .85rem; }
+    }
+    @media (max-width: 560px) {
+      :root { --paper-edge: 1rem; }
+      .story-top header { display: grid; gap: .5rem; padding-block: .58rem; }
+      .brand { gap: .16rem .6rem; }
+      .brand a { font-size: 1.05rem; }
+      .settings { justify-content: space-between; }
+      .story-main { padding-top: 1.05rem; }
+      .story-frame { aspect-ratio: 1.38; }
+      .versions button { flex: 1; }
+      .story-footer { position: sticky; bottom: 0; z-index: 2; background: var(--bg); padding-inline: var(--paper-edge); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .story-frame.move, .entry { animation: none; }
+      .entry { opacity: 0; }
+    }
+  </style>
+  <script defer src="story-data.js"></script>
+</head>
+<body>
+  <a class="skip" href="#chapter-title" data-label="skip">Skip to chapter</a>
+  <div class="story-page">
+    <div class="story-top">
+      <header>
+        <div class="brand"><a href="index.html">Danish Dynamic Wallpapers</a><span data-label="title">How it was made</span></div>
+        <div class="settings">
+          <div class="levels" role="group" aria-label="Reading level">
+            <button type="button" data-level="story" aria-pressed="true">Story</button>
+            <button type="button" data-level="agents" aria-pressed="false">Agents</button>
+            <button type="button" data-level="3d" aria-pressed="false">3D</button>
+          </div>
+          <button type="button" id="language" lang="da">Dansk</button>
+        </div>
+      </header>
+    </div>
+
+    <main class="story-main">
+      <article class="chapter" aria-labelledby="chapter-title">
+        <div class="chapter-heading">
+          <div class="eyebrow"><span>Nyhavn</span><span id="chapter-position"></span></div>
+          <h1 id="chapter-title" tabindex="-1">One sentence</h1>
+        </div>
+        <figure class="gallery">
+          <div id="frame" class="story-frame">
+            <div class="camera"><img id="later" class="picture" alt="" draggable="false"></div>
+            <div id="before-layer" class="before-layer" hidden><div class="camera"><img id="earlier" class="picture" alt="" draggable="false"></div></div>
+            <div class="camera" aria-hidden="true"><img id="intro" class="picture entry" alt="" draggable="false" hidden></div>
+            <input id="split" class="split-range" type="range" min="0" max="100" step="1" value="48" hidden>
+            <span id="left-label" class="image-label left" aria-hidden="true" hidden></span>
+            <span id="right-label" class="image-label right" aria-hidden="true" hidden></span>
+            <span id="line" class="split-line" aria-hidden="true" hidden><span class="grip">
+              <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2 2 7l5 5m6-10 5 5-5 5"/></svg>
+            </span></span>
+            <div id="image-error" class="image-error" role="status" hidden>
+              <span data-label="loadError">The image could not load.</span>
+              <button type="button" id="retry" data-label="retry">Try again</button>
+            </div>
+          </div>
+          <figcaption class="gallery-tools">
+            <p id="picture-note"></p>
+            <button type="button" id="compare" aria-pressed="false">
+              <svg class="compare-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1v18M7.5 4H2v12h5.5m5-12H18v12h-5.5"/></svg>
+              <span id="compare-label">Compare</span>
+            </button>
+          </figcaption>
+          <div id="versions" class="versions" role="group" aria-label="Image versions"></div>
+        </figure>
+        <div class="chapter-copy">
+          <p id="lead" class="lead"></p>
+          <p id="story-tail" class="story-tail"></p>
+          <aside id="detail" class="detail" aria-labelledby="detail-title" hidden>
+            <h2 id="detail-title"></h2>
+            <p id="detail-copy"></p>
+          </aside>
+          <dl id="counts" class="counts"></dl>
+        </div>
+      </article>
+    </main>
+
+    <div class="story-footer">
+      <div class="story-footer-top">
+        <div class="chapter-legend"><h2 id="chapters-title" data-label="chapters">Chapters</h2><span id="coming-count"></span></div>
+        <div class="step-buttons">
+          <button type="button" id="previous" aria-label="Previous" title="Previous">←</button>
+          <button type="button" id="next">Next chapter →</button>
+        </div>
+      </div>
+      <nav aria-labelledby="chapters-title"><ol id="chapter-bar" class="chapter-bar"></ol></nav>
+    </div>
+    <p id="announcement" class="sr" role="status"></p>
+  </div>
+  <noscript><p>JavaScript is needed to read the story. Du skal bruge JavaScript for at læse historien.</p></noscript>
+  <script>
+    addEventListener("DOMContentLoaded", () => {
+      const byId = id => document.getElementById(id);
+      const frame = byId("frame");
+      const split = byId("split");
+      const intro = byId("intro");
+      const motion = matchMedia("(prefers-reduced-motion: reduce)");
+      const levelNames = ["story", "agents", "3d"];
+      const levelButtons = [...document.querySelectorAll("[data-level]")];
+      const available = storyChapters.filter(([key]) => Object.hasOwn(storyScenes, key)).map(([key]) => key);
+      const state = new Map(available.map(key => {
+        const { after, initialCompare } = storyScenes[key];
+        return [key, { selected: after, comparing: initialCompare, boundary: 48 }];
+      }));
+      let language = "en";
+      try { language = localStorage.getItem("lang") || navigator.language.slice(0, 2); } catch {}
+      language = language === "da" ? "da" : "en";
+      let level = "story";
+      let key = available[0];
+      let drag = null;
+
+      function item(tag, label, className) {
+        const node = document.createElement(tag);
+        if (label) node.textContent = label;
+        if (className) node.className = className;
+        return node;
+      }
+
+      function chapterURL(chapter) {
+        const url = new URL(location.href);
+        url.hash = chapter;
+        url.searchParams.set("lang", language);
+        url.searchParams.set("level", level);
+        return url;
+      }
+
+      function imageURL(version, thumb = false) {
+        return `img/story/${version.file}${thumb ? "-thumb" : ""}.webp`;
+      }
+
+      function picture(node, version) {
+        node.alt = version.alt[language === "da" ? 1 : 0];
+        const src = imageURL(version);
+        if (node.getAttribute("src") !== src) node.src = src;
+      }
+
+      function setBoundary(value) {
+        const boundary = Math.min(100, Math.max(0, Math.round(value)));
+        state.get(key).boundary = boundary;
+        split.value = boundary;
+        split.setAttribute("aria-valuetext", storyUI[language].reveal(boundary));
+        frame.style.setProperty("--split", boundary + "%");
+        byId("left-label").hidden = !state.get(key).comparing || boundary < 21;
+        byId("right-label").hidden = !state.get(key).comparing || boundary > 79;
+      }
+
+      function drawPicture() {
+        const scene = storyScenes[key];
+        const { selected, comparing, boundary } = state.get(key);
+        const t = storyUI[language];
+        const lang = language === "da" ? 1 : 0;
+        const earlier = scene.versions[scene.before];
+        const later = scene.versions[selected];
+        frame.classList.toggle("comparing", comparing);
+        byId("before-layer").hidden = !comparing;
+        byId("line").hidden = !comparing;
+        split.hidden = !comparing;
+        picture(byId("later"), later);
+        if (comparing) picture(byId("earlier"), earlier);
+        split.setAttribute("aria-label", t.slider);
+        byId("left-label").textContent = earlier.label[lang];
+        byId("right-label").textContent = later.label[lang];
+        setBoundary(boundary);
+        byId("compare").setAttribute("aria-pressed", comparing);
+        byId("compare-label").textContent = t.compare;
+        const note = byId("picture-note");
+        const label = later.caption?.[lang] || (comparing ? `${earlier.label[lang]} / ${later.label[lang]}` : later.label[lang]);
+        note.replaceChildren(document.createTextNode(label));
+        const credits = new Map((comparing ? [earlier, later] : [later])
+          .flatMap(version => version.credit ? [[version.credit.url, version.credit.title]] : []));
+        for (const [url, title] of credits) {
+          const link = item("a", title);
+          link.href = url;
+          note.append(document.createTextNode(" · "), link);
+        }
+        for (const [index, button] of [...byId("versions").children].entries()) {
+          button.setAttribute("aria-pressed", index === selected);
+        }
+      }
+
+      function drawVersions() {
+        const t = storyUI[language];
+        const lang = language === "da" ? 1 : 0;
+        const strip = byId("versions");
+        strip.setAttribute("aria-label", t.versions);
+        storyScenes[key].versions.forEach((version, index) => {
+          let button = strip.children[index];
+          if (!button) {
+            button = item("button");
+            button.type = "button";
+            const thumb = item("img");
+            thumb.alt = "";
+            button.append(thumb, item("span"));
+            button.addEventListener("click", () => {
+              interact();
+              const scene = storyScenes[key];
+              const current = state.get(key);
+              current.comparing = current.comparing && index !== scene.before && (key !== "the-sky" || index === scene.after);
+              current.selected = index;
+              byId("image-error").hidden = true;
+              drawPicture();
+            });
+            strip.append(button);
+          }
+          button.firstChild.src = imageURL(version, true);
+          button.lastChild.textContent = version.label[lang];
+          button.setAttribute("aria-label", t.showVersion(version.label[lang]));
+        });
+        while (strip.children.length > storyScenes[key].versions.length) strip.lastChild.remove();
+      }
+
+      function drawBar() {
+        const t = storyUI[language];
+        const bar = byId("chapter-bar");
+        storyChapters.forEach(([id, en, da], index) => {
+          let row = bar.children[index];
+          const open = available.includes(id);
+          if (!row) {
+            row = item("li");
+            const link = item(open ? "a" : "span", null, open ? "" : "pending");
+            link.append(item("span", String(index + 1).padStart(2, "0"), "chapter-number"), item("span"));
+            if (open) link.addEventListener("click", event => {
+              if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+              event.preventDefault();
+              go(id);
+            });
+            row.append(link);
+            bar.append(row);
+          }
+          const node = row.firstChild;
+          const name = language === "da" ? da : en;
+          node.lastChild.textContent = name;
+          if (open) {
+            node.href = chapterURL(id).href;
+            if (id === key) node.setAttribute("aria-current", "step");
+            else node.removeAttribute("aria-current");
+          } else {
+            node.title = t.coming;
+            node.lastChild.append(item("span", ` · ${t.coming}`, "sr"));
+          }
+        });
+        byId("coming-count").textContent = t.comingCount(storyChapters.length - available.length);
+        const nextIndex = available.indexOf(key) + 1;
+        byId("previous").disabled = nextIndex === 1;
+        byId("previous").title = t.previous;
+        byId("previous").setAttribute("aria-label", t.previous);
+        byId("next").textContent = nextIndex < available.length ? t.next + " →" : t.start + " ↺";
+      }
+
+      function drawText() {
+        const scene = storyScenes[key];
+        const t = storyUI[language];
+        const index = storyChapters.findIndex(([id]) => id === key);
+        const [, en, da] = storyChapters[index];
+        const name = language === "da" ? da : en;
+        const levelIndex = levelNames.indexOf(level);
+        const [lead, detail, detailTitle] = scene[language][levelIndex];
+        document.documentElement.lang = language;
+        document.title = `${name} · ${t.title} · Danish Dynamic Wallpapers`;
+        for (const node of document.querySelectorAll("[data-label]")) node.textContent = t[node.dataset.label];
+        byId("language").textContent = t.language;
+        byId("language").lang = language === "da" ? "en" : "da";
+        document.querySelector(".levels").setAttribute("aria-label", t.level);
+        for (const [n, button] of levelButtons.entries()) {
+          button.textContent = t.levels[n];
+          button.setAttribute("aria-pressed", n === levelIndex);
+        }
+        byId("chapter-position").textContent = `${t.chapter} ${String(index + 1).padStart(2, "0")} / ${storyChapters.length}`;
+        byId("chapter-title").textContent = name;
+        byId("lead").textContent = lead;
+        byId("story-tail").hidden = levelIndex !== 0;
+        byId("story-tail").textContent = levelIndex === 0 ? detail : "";
+        byId("detail").hidden = levelIndex === 0;
+        byId("detail-title").textContent = detailTitle || "";
+        byId("detail-copy").textContent = levelIndex === 0 ? "" : detail;
+        byId("counts").replaceChildren(...scene.counts.map(([value, enLabel, daLabel]) => {
+          const count = item("div");
+          count.append(item("dt", language === "da" ? daLabel : enLabel), item("dd", String(value)));
+          return count;
+        }));
+        drawBar();
+      }
+
+      function prepareNext() {
+        const next = storyScenes[available[available.indexOf(key) + 1]];
+        if (!next) return;
+        for (const index of new Set([next.after, next.before])) {
+          const image = new Image();
+          image.fetchPriority = "low";
+          image.src = imageURL(next.versions[index]);
+        }
+      }
+
+      function renderChapter(first = false) {
+        const scene = storyScenes[key];
+        frame.style.setProperty("--focus", scene.focus);
+        frame.classList.remove("interacting", "move");
+        intro.hidden = true;
+        byId("image-error").hidden = true;
+        drawText();
+        drawVersions();
+        drawPicture();
+        if (!motion.matches) {
+          void frame.offsetWidth;
+          frame.classList.add("move");
+          if (first && key === available[0] && !state.get(key).comparing) {
+            const entered = key;
+            picture(intro, scene.versions[scene.before]);
+            intro.decode().then(() => {
+              if (entered === key && !frame.classList.contains("interacting") && !motion.matches) intro.hidden = false;
+            }).catch(() => {});
+          }
+        }
+        const current = byId("chapter-bar").querySelector('[aria-current="step"]');
+        const bar = byId("chapter-bar");
+        const start = current.offsetLeft;
+        if (start < bar.scrollLeft || start + current.offsetWidth > bar.scrollLeft + bar.clientWidth) {
+          bar.scrollLeft = Math.max(0, start - bar.clientWidth / 3);
+        }
+        prepareNext();
+      }
+
+      function go(next) {
+        if (!next || next === key) return;
+        key = next;
+        history.pushState(null, "", chapterURL(key));
+        renderChapter();
+        window.scrollTo(0, 0);
+        byId("chapter-title").focus({ preventScroll: true });
+      }
+
+      function restore(first = false) {
+        const params = new URLSearchParams(location.search);
+        const askedLanguage = params.get("lang");
+        if (["en", "da"].includes(askedLanguage)) language = askedLanguage;
+        const askedLevel = params.get("level");
+        if (levelNames.includes(askedLevel)) level = askedLevel;
+        const requested = location.hash.slice(1);
+        const previous = key;
+        key = available.includes(requested) ? requested : available[0];
+        history.replaceState(null, "", chapterURL(key));
+        if (first || previous !== key) {
+          renderChapter(first);
+          if (!first) window.scrollTo(0, 0);
+        } else {
+          drawText();
+          drawVersions();
+          drawPicture();
+        }
+      }
+
+      function advance(delta, cycle = false) {
+        const target = available[available.indexOf(key) + delta];
+        go(target || (cycle ? available[0] : null));
+      }
+
+      function interact() {
+        intro.hidden = true;
+        frame.classList.add("interacting");
+      }
+
+      byId("next").addEventListener("click", () => advance(1, true));
+      byId("previous").addEventListener("click", () => advance(-1));
+      byId("language").addEventListener("click", () => {
+        language = language === "en" ? "da" : "en";
+        try { localStorage.setItem("lang", language); } catch {}
+        history.replaceState(null, "", chapterURL(key));
+        drawText();
+        drawVersions();
+        drawPicture();
+      });
+      for (const button of levelButtons) {
+        button.addEventListener("click", () => {
+          level = button.dataset.level;
+          history.replaceState(null, "", chapterURL(key));
+          drawText();
+          byId("announcement").textContent = storyUI[language].levels[levelNames.indexOf(level)];
+        });
+      }
+      byId("compare").addEventListener("click", () => {
+        const current = state.get(key);
+        const scene = storyScenes[key];
+        interact();
+        current.comparing = !current.comparing;
+        if (current.comparing && (current.selected === scene.before || (key === "the-sky" && current.selected === 0))) {
+          current.selected = scene.after;
+        }
+        byId("image-error").hidden = true;
+        drawPicture();
+      });
+
+      function placeLine(event) {
+        const rect = frame.getBoundingClientRect();
+        setBoundary(100 * (event.clientX - rect.left) / rect.width);
+      }
+      function nearHandle(x) {
+        const { left, width } = frame.getBoundingClientRect();
+        return Math.abs(x - left - width * state.get(key).boundary / 100) <= 28;
+      }
+      frame.addEventListener("pointerdown", event => {
+        if (!state.get(key).comparing || !event.isPrimary || event.button !== 0 || event.target.closest("button")) return;
+        if (event.pointerType === "touch" && !nearHandle(event.clientX)) return;
+        interact();
+        drag = { id: event.pointerId, x: event.clientX, y: event.clientY, active: event.pointerType !== "touch" };
+        frame.setPointerCapture(event.pointerId);
+        if (drag.active) {
+          event.preventDefault();
+          placeLine(event);
+          split.focus({ preventScroll: true });
+        }
+      });
+      frame.addEventListener("pointermove", event => {
+        if (drag?.id !== event.pointerId) return;
+        const dx = Math.abs(event.clientX - drag.x);
+        const dy = Math.abs(event.clientY - drag.y);
+        if (dx > 7 && dx > dy) drag.active = true;
+        if (drag.active) placeLine(event);
+      });
+      frame.addEventListener("pointerup", event => {
+        if (drag?.id !== event.pointerId) return;
+        if (!drag.active && Math.abs(event.clientY - drag.y) < 7) placeLine(event);
+        drag = null;
+      });
+      frame.addEventListener("pointercancel", () => { drag = null; });
+      split.addEventListener("focus", interact);
+      split.addEventListener("input", () => setBoundary(Number(split.value)));
+      intro.addEventListener("animationend", () => { intro.hidden = true; });
+      motion.addEventListener("change", () => { intro.hidden = true; });
+
+      let touchStart = null;
+      const main = document.querySelector("main");
+      main.addEventListener("touchstart", event => {
+        const touch = event.touches[0];
+        const control = event.target.closest("button, a, input");
+        const handle = event.target.closest(".comparing") && nearHandle(touch.clientX);
+        touchStart = event.touches.length === 1 && !control && !handle ? touch : null;
+      }, { passive: true });
+      main.addEventListener("touchcancel", () => { touchStart = null; });
+      main.addEventListener("touchend", event => {
+        if (!touchStart) return;
+        const point = event.changedTouches[0];
+        const x = point.clientX - touchStart.clientX;
+        const y = point.clientY - touchStart.clientY;
+        touchStart = null;
+        if (Math.abs(x) > 46 && Math.abs(x) > Math.abs(y) * 1.4) advance(x < 0 ? 1 : -1);
+      }, { passive: true });
+      document.addEventListener("keydown", event => {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
+            event.target.closest("input, textarea, select, [contenteditable], .levels, .versions")) return;
+        if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+          event.preventDefault();
+          advance(event.key === "ArrowRight" ? 1 : -1);
+        }
+      });
+
+      for (const id of ["earlier", "later"]) {
+        byId(id).addEventListener("error", event => {
+          if (id === "later" || !event.target.closest("[hidden]")) byId("image-error").hidden = false;
+        });
+      }
+      byId("retry").addEventListener("click", () => {
+        byId("image-error").hidden = true;
+        for (const id of ["earlier", "later"]) byId(id).removeAttribute("src");
+        drawPicture();
+        byId("compare").focus();
+      });
+      document.querySelector(".skip").addEventListener("click", event => {
+        event.preventDefault();
+        byId("chapter-title").focus();
+      });
+      addEventListener("popstate", () => restore());
+      addEventListener("hashchange", () => {
+        if (location.hash.slice(1) !== key) restore();
+      });
+      restore(true);
+    });
+  </script>
+</body>
+</html>

@@ -34,14 +34,18 @@ const storyUI = {
 
 const storyScenes = {
   "one-sentence": {
-    focus: "26% 47%", before: 0, after: 3, initialCompare: false,
+    focus: "26% 47%", initial: 0, before: 2, after: 3, initialCompare: false,
+    quotes: {
+      en: ["I want dynamic Mac wallpaper for Copenhagen cityscape"],
+      da: ["Jeg vil have en dynamisk Mac-baggrund med et bybillede af København."],
+    },
     versions: [
       {
-        file: "sentence-illustration", label: ["Illustration", "Tegning"],
+        file: "sentence-illustration", single: true, label: ["Illustration", "Tegning"],
         alt: ["Copenhagen towers behind a straight row of houses reflected in the harbour.", "Københavnske tårne bag en lige række huse med spejling i havnen."],
       },
       {
-        file: "sentence-street", label: ["First street", "Første gade"],
+        file: "sentence-street", single: true, label: ["First street", "Første gade"],
         alt: ["An imagined Nyhavn at night, with houses and boats seen straight on.", "Et opdigtet Nyhavn om natten, med huse og både set lige forfra."],
         credit: { title: "Poly Haven · CC0", url: "https://polyhaven.com/license" },
       },
@@ -51,7 +55,11 @@ const storyScenes = {
         credit: { title: "Poly Haven · CC0", url: "https://polyhaven.com/license" },
       },
       {
-        file: "sentence-winter", label: ["Winter test", "Vinterprøve"],
+        file: "sentence-release", label: ["First release", "Første udgivelse"],
+        alt: ["From the same canal viewpoint, more detail in the buildings, boats and clouds.", "Fra samme sted ved kanalen ses flere detaljer i huse, både og skyer."],
+      },
+      {
+        file: "sentence-winter", single: true, label: ["Winter test", "Vinterprøve"],
         alt: ["A winter afternoon test with snow on the quayside, warm light on the houses and clouds above the canal.", "En prøve fra en vintereftermiddag med sne på kajen, varmt lys på husene og skyer over kanalen."],
         credit: { title: "Sergej Majboroda / Poly Haven · CC0", url: "https://polyhaven.com/a/sunset_in_the_chalk_quarry" },
       },
@@ -70,6 +78,16 @@ const storyScenes = {
   },
   people: {
     focus: "35% 54%", before: 0, after: 4, initialCompare: true,
+    quotes: {
+      en: [
+        "Twins or doppelgängers? Check the people also... yeah?",
+        "Person on the left is not even sitting on a chair. Two people are just staring, one right at me. Guy in brown pants has unnaturally long legs.",
+      ],
+      da: [
+        "Tvillinger eller dobbeltgængere? Tjek også menneskene … ikke?",
+        "Personen til venstre sidder ikke engang på en stol. To står bare og stirrer, den ene lige på mig. Fyren i brune bukser har unaturligt lange ben.",
+      ],
+    },
     versions: [
       { file: "people-1", label: ["v1", "v1"], caption: ["The original figures", "De første figurer"], alt: ["The first figures on the quay repeat the same faces and clothes.", "De første figurer på kajen har de samme ansigter og det samme tøj."] },
       { file: "people-2", label: ["v2", "v2"], caption: ["People crowd the left side", "Folk står tæt til venstre"], alt: ["People crowd together on the left side of the quay.", "Folk står tæt på hinanden til venstre på kajen."] },
@@ -93,7 +111,7 @@ const storyScenes = {
     focus: "51% 12%", before: 1, after: 2, initialCompare: true,
     versions: [
       {
-        file: "sky-first", label: ["Early photo", "Tidligt foto"],
+        file: "sky-first", single: true, label: ["Early photo", "Tidligt foto"],
         alt: ["An early Nyhavn render with a pink sunset photo over the canal.", "Et tidligt Nyhavn-billede med et lyserødt solnedgangsfoto over kanalen."],
         credit: { title: "Poly Haven · CC0", url: "https://polyhaven.com/license" },
       },

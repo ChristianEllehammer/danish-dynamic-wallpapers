@@ -23,7 +23,7 @@
     .skip { position: fixed; top: .4rem; left: .4rem; transform: translateY(-200%); z-index: 4; background: var(--bg); padding: .5rem; }
     .skip:focus { transform: none; }
 
-    .story-main { touch-action: pan-y pinch-zoom; flex: 1; display: flex; align-items: start; padding: clamp(1.3rem, 3.2vh, 3rem) var(--paper-edge); }
+    .story-main { touch-action: pan-y pinch-zoom; flex: 1; display: flex; flex-direction: column; align-items: start; padding: clamp(1.3rem, 3.2vh, 3rem) var(--paper-edge); }
     .chapter { width: 100%; min-width: 0; display: grid; grid-template-columns: minmax(0, 2.45fr) minmax(16.5rem, 1fr);
       grid-template-areas: "image heading" "image copy"; grid-template-rows: auto 1fr; column-gap: clamp(1.5rem, 3.5vw, 3.7rem); }
     .chapter-heading { grid-area: heading; padding-top: clamp(.5rem, 3.5vh, 2.4rem); }
@@ -47,6 +47,12 @@
     .counts dd { margin: 0 0 .13rem; font: 500 1.75rem/1.05 var(--serif); }
     .counts dd.dimension { font-size: 1.4rem; white-space: nowrap; }
 
+    .deep { width: 100%; scroll-margin-top: 6rem; margin-top: 1.4rem; border-block: 1px solid var(--line); }
+    .deep summary { min-height: 44px; padding: .6rem 0; cursor: pointer; font: 500 1.15rem/1.4 var(--serif); }
+    .depth-entries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 2rem;
+      list-style: none; margin: .25rem 0 1.05rem; padding: 0; }
+    .depth-entries h3 { margin-bottom: .28rem; font-size: 1.1rem; text-wrap: initial; }
+    .depth-entries p { margin: 0; color: var(--soft); font-size: .94rem; line-height: 1.55; }
     .gallery { grid-area: image; min-width: 0; margin: 0; align-self: start; }
     @property --camera-scale { syntax: "<number>"; inherits: true; initial-value: 1; }
     .story-frame { position: relative; width: 100%; aspect-ratio: 8 / 5; max-height: min(64svh, max(19rem, calc(100svh - 25rem)));
@@ -55,14 +61,14 @@
     .camera { transform-origin: var(--focus); transform: scale(var(--camera-scale)); }
     .story-frame.move { animation: approach 4.8s ease-out both; }
     .story-frame.interacting { animation-play-state: paused; }
-    .story-frame.has-workflow { aspect-ratio: 2 / 1; max-height: 23rem; min-height: 14rem; }
-    .workflow { position: absolute; inset: 0; display: grid; align-content: center; gap: clamp(.85rem, 3vw, 2rem);
-      padding: clamp(1rem, 4vw, 4rem); background: color-mix(in srgb, var(--accent) 6%, var(--bg)); }
-    .workflow ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem;
+    .gallery.has-workflow .story-frame { max-height: min(50svh, max(16rem, calc(100svh - 29rem))); }
+    .workflow { display: grid; gap: .6rem; padding: .85rem;
+      margin-bottom: .65rem; border-radius: 6px; background: color-mix(in srgb, var(--accent) 6%, var(--bg)); }
+    .workflow ol { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .55rem;
       list-style: none; margin: 0; padding: 0; }
-    .workflow button { position: relative; width: 100%; padding: .5rem .3rem; min-height: 3.1rem; text-wrap: balance; }
+    .workflow button { position: relative; width: 100%; padding: .35rem .25rem; text-wrap: balance; }
     .workflow li + li button::before { content: ""; position: absolute; top: 50%; left: -.57rem; width: .56rem; height: 1px; background: var(--soft); }
-    .workflow p { margin: 0; min-height: 4.65em; color: var(--soft); font-size: clamp(.83rem, 1.25vw, 1.05rem); line-height: 1.55; }
+    .workflow p { margin: 0; min-height: 3.05em; max-width: none; color: var(--soft); font-size: .9rem; line-height: 1.5; }
     .picture.fit { object-fit: contain; }
     .picture { max-width: none; object-fit: cover; object-position: var(--focus); pointer-events: none; }
     .before-layer { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--split, 48%)) 0 0); }
@@ -98,6 +104,26 @@
     .versions button[aria-pressed=true] { color: var(--ink); background: transparent; border-color: var(--accent); }
     .versions img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: var(--focus); border-radius: 3px; background: var(--line); }
     .versions span { display: block; padding: .18rem .1rem 0; overflow-wrap: anywhere; }
+
+    .archive { width: 100%; scroll-margin-top: 6rem; margin-top: 1.45rem; }
+    .archive-group { padding: .8rem 0 1.1rem; border-top: 1px solid var(--line); }
+    .archive-group h2 { margin: 0 0 .25rem; font-size: 1.36rem; }
+    .archive-group p { color: var(--soft); margin-bottom: .65rem; font-size: .9rem; }
+    .archive-grid { list-style: none; margin: 0; padding: 0; display: grid;
+      grid-template-columns: repeat(9, minmax(0, 1fr)); gap: .45rem; }
+    .archive-grid button { display: block; width: 100%; padding: 0; overflow: hidden;
+      aspect-ratio: 8 / 5; min-height: 44px; border-radius: 4px; background: var(--line); }
+    .archive-grid button[aria-current] { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .archive-grid img { width: 100%; height: 100%; object-fit: cover; }
+    .archive-viewer { width: min(94vw, 65rem); max-height: 92svh; border: 1px solid var(--line);
+      border-radius: 8px; padding: 1rem; background: var(--bg); color: var(--ink); }
+    .archive-viewer::backdrop { background: #171411bd; }
+    .archive-viewer-header { display: flex; justify-content: space-between; align-items: start; gap: .5rem; }
+    .archive-viewer h2 { margin: .25rem 0 .8rem; font-size: clamp(1.25rem, 3vw, 1.8rem); }
+    .archive-viewer figure { margin: 0; }
+    .archive-viewer img { width: 100%; max-height: 64svh; aspect-ratio: 8 / 5; object-fit: contain; background: var(--line); border-radius: 4px; }
+    .archive-viewer figcaption { margin-top: .55rem; color: var(--soft); font-size: .8rem; min-height: 2.6em; }
+    .archive-viewer-nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: .65rem; }
 
     .story-footer { border-top: 1px solid var(--line); padding: .6rem var(--paper-edge) .8rem; }
     .story-footer-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .3rem; }
@@ -138,6 +164,7 @@
     }
     @media (min-width: 561px) and (max-width: 850px) {
       .story-frame { max-height: 36svh; }
+      .archive-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
       .chapter-copy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(7rem, 11rem);
         column-gap: 1.5rem; max-width: none; }
       .chapter-copy > :not(.counts) { grid-column: 1; }
@@ -152,12 +179,14 @@
       .settings { justify-content: space-between; }
       .story-main { padding-top: 1.05rem; }
       .story-frame { aspect-ratio: 1.38; }
-      .story-frame.has-workflow { aspect-ratio: 1.63; }
-      .workflow ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gallery.has-workflow .story-frame { max-height: none; }
+      .workflow ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .workflow p { min-height: 6em; }
+      .depth-entries { grid-template-columns: 1fr; }
+      .archive-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .counts:has(> :nth-child(3)) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
-      .workflow li:nth-child(3) button::before { display: none; }
+      .workflow li:nth-child(4) button::before { display: none; }
       .versions button { flex: 1; }
-      .versions.wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .story-footer { position: sticky; bottom: 0; z-index: 2; background: var(--bg); padding-inline: var(--paper-edge); }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -165,6 +194,8 @@
     }
   </style>
   <script defer src="story-data.js"></script>
+  <script defer src="story-depth.js"></script>
+  <script defer src="story-archive.js"></script>
 </head>
 <body>
   <a class="skip" href="#chapter-title" data-label="skip">Skip to chapter</a>
@@ -190,13 +221,13 @@
           <h1 id="chapter-title" tabindex="-1">One sentence</h1>
         </div>
         <figure class="gallery">
+          <div class="workflow" id="workflow" hidden>
+            <ol id="workflow-steps"></ol>
+            <p id="workflow-note" aria-live="polite"></p>
+          </div>
           <div id="frame" class="story-frame">
             <div class="camera"><img id="later" class="picture" alt="" draggable="false"></div>
             <div id="before-layer" class="before-layer" hidden><div class="camera"><img id="earlier" class="picture" alt="" draggable="false"></div></div>
-            <div class="workflow" id="workflow" hidden>
-              <ol id="workflow-steps"></ol>
-              <p id="workflow-note" aria-live="polite"></p>
-            </div>
             <input id="split" class="split-range" type="range" min="0" max="100" step="1" value="48" hidden>
             <span id="left-label" class="image-label left" aria-hidden="true" hidden></span>
             <span id="right-label" class="image-label right" aria-hidden="true" hidden></span>
@@ -233,6 +264,11 @@
           <dl id="counts" class="counts"></dl>
         </div>
       </article>
+      <details class="deep" id="deep" hidden>
+        <summary id="deep-title"></summary>
+        <ul class="depth-entries" id="depth-entries"></ul>
+      </details>
+      <section id="archive" class="archive" aria-label="Render archive" hidden></section>
     </main>
 
     <div class="story-footer">
@@ -245,6 +281,20 @@
       </div>
       <nav aria-labelledby="chapters-title"><ol id="chapter-bar" class="chapter-bar"></ol></nav>
     </div>
+    <dialog id="archive-viewer" class="archive-viewer" aria-labelledby="archive-title">
+      <div class="archive-viewer-header">
+        <h2 id="archive-title"></h2>
+        <button type="button" id="archive-close"></button>
+      </div>
+      <figure>
+        <img id="archive-image" alt="">
+        <figcaption id="archive-caption"></figcaption>
+      </figure>
+      <div class="archive-viewer-nav">
+        <button type="button" id="archive-previous"></button>
+        <button type="button" id="archive-next"></button>
+      </div>
+    </dialog>
     <p id="announcement" class="sr" role="status"></p>
   </div>
   <noscript><p>JavaScript is needed to read the story. Du skal bruge JavaScript for at læse historien.</p></noscript>
@@ -253,6 +303,16 @@
       const byId = id => document.getElementById(id);
       const frame = byId("frame");
       const split = byId("split");
+      const archive = byId("archive");
+      const viewer = byId("archive-viewer");
+      let archiveLanguage;
+      const archiveLoader = new IntersectionObserver((entries, observer) => {
+        for (const {target, isIntersecting} of entries) {
+          if (!isIntersecting) continue;
+          target.src = target.dataset.src;
+          observer.unobserve(target);
+        }
+      }, {rootMargin: "240px 0px"});
       const motion = matchMedia("(prefers-reduced-motion: reduce)");
       const levelNames = ["story", "agents", "3d"];
       const levelButtons = [...document.querySelectorAll("[data-level]")];
@@ -297,7 +357,7 @@
       }
 
       function imageURL(version, thumb = false) {
-        return `img/story/${version.file}${thumb ? "-thumb" : ""}.webp`;
+        return `img/story/${thumb ? version.thumb || version.file : version.file}${thumb ? "-thumb" : ""}.webp`;
       }
 
       function picture(node, version) {
@@ -332,9 +392,7 @@
         const later = scene.versions[selected];
         const workflow = scene.mode === "workflow";
         byId("workflow").hidden = !workflow;
-        frame.classList.toggle("has-workflow", workflow);
-        byId("picture-note").parentNode.hidden = workflow;
-        byId("later").parentNode.hidden = workflow;
+        frame.closest(".gallery").classList.toggle("has-workflow", workflow);
         byId("compare").hidden = !earlier;
         const day = scene.mode === "day";
         byId("day-controls").hidden = !day;
@@ -354,9 +412,7 @@
             button.textContent = scene.versions[index].label[lang];
             button.setAttribute("aria-pressed", index === selected);
           }
-          byId("workflow-note").textContent = later.alt[lang];
-          byId("picture-note").textContent = "";
-          return;
+          byId("workflow-note").textContent = later.process[lang];
         }
         frame.classList.toggle("comparing", comparing);
         byId("before-layer").hidden = !comparing;
@@ -365,32 +421,108 @@
         picture(byId("later"), later);
         if (comparing) picture(byId("earlier"), earlier);
         split.setAttribute("aria-label", t.slider);
-        byId("left-label").textContent = earlier?.label[lang] || "";
-        byId("right-label").textContent = later.label[lang];
+        byId("left-label").textContent = workflow ? t.beforePhoto : earlier?.label[lang] || "";
+        byId("right-label").textContent = workflow ? t.afterPhoto : later.label[lang];
         setBoundary(boundary);
         byId("compare").setAttribute("aria-pressed", comparing);
         byId("compare-label").textContent = t.compare;
         const note = byId("picture-note");
-        const label = later.caption?.[lang] || (day ? "" : comparing ? `${earlier.label[lang]} / ${later.label[lang]}` : later.label[lang]);
+        const label = (workflow && comparing ? t.workflowPair : later.caption?.[lang]) || (day ? "" : comparing ? `${earlier.label[lang]} / ${later.label[lang]}` : later.label[lang]);
         note.textContent = label;
-        const credits = new Map((comparing ? [earlier, later] : [later])
-          .flatMap(version => [version.credit].flat().filter(Boolean).map(({url, title}) => [url, title])));
+        addCredits(note, comparing ? [earlier, later] : [later], lang);
+        if (scene.mode === "wall") markArchiveSelection(selected);
+        for (const [index, button] of [...byId("versions").children].entries()) {
+          button.setAttribute("aria-pressed", index === selected);
+        }
+      }
+
+      function addCredits(note, versions, lang) {
+        const credits = new Map(versions.flatMap(version =>
+          [version.credit].flat().filter(Boolean).map(({url, title}) => [url, title])));
         for (const [url, title] of credits) {
           const link = item("a", Array.isArray(title) ? title[lang] : title);
           link.href = url;
           if (note.textContent) note.append(" · ");
           note.append(link);
         }
-        for (const [index, button] of [...byId("versions").children].entries()) {
-          button.setAttribute("aria-pressed", index === selected);
-        }
+      }
+
+      function markArchiveSelection(selected) {
+        archive.querySelector("[aria-current]")?.removeAttribute("aria-current");
+        archive.querySelector(`[data-archive-index="${selected}"]`)?.setAttribute("aria-current", "true");
+      }
+
+      function drawArchive() {
+        const active = storyScenes[key].mode === "wall";
+        archive.hidden = !active;
+        if (!active || archiveLanguage === language) return;
+        archiveLanguage = language;
+        archiveLoader.disconnect();
+        const t = storyUI[language];
+        const lang = language === "da" ? 1 : 0;
+        archive.setAttribute("aria-label", t.archive);
+        let index = 0;
+        archive.replaceChildren(...storyArchive.map(group => {
+          const section = item("section", null, "archive-group");
+          const list = item("ul", null, "archive-grid");
+          for (const _ of group.slots) {
+            const current = index++;
+            const version = archiveScene.versions[current];
+            const cell = item("li");
+            const button = item("button");
+            const thumb = item("img");
+            button.type = "button";
+            button.dataset.archiveIndex = current;
+            button.setAttribute("aria-label", t.showVersion(`${group.title[lang]}, ${version.label[lang]}`));
+            button.title = version.label[lang];
+            thumb.width = 208;
+            thumb.height = 130;
+            thumb.alt = "";
+            thumb.loading = "lazy";
+            thumb.decoding = "async";
+            thumb.fetchPriority = "low";
+            thumb.dataset.src = imageURL(version, true);
+            archiveLoader.observe(thumb);
+            button.append(thumb);
+            button.addEventListener("click", () => openArchive(current));
+            cell.append(button);
+            list.append(cell);
+          }
+          section.append(item("h2", group.title[lang]), item("p", group.description[lang]), list);
+          return section;
+        }));
+      }
+
+      function openArchive(index) {
+        const t = storyUI[language];
+        const lang = language === "da" ? 1 : 0;
+        const version = archiveScene.versions[index];
+        selectVersion(index);
+        byId("archive-title").textContent = version.caption[lang];
+        picture(byId("archive-image"), version);
+        const caption = byId("archive-caption");
+        caption.textContent = version.label[lang];
+        addCredits(caption, [version], lang);
+        byId("archive-close").textContent = t.close;
+        byId("archive-previous").textContent = "← " + t.previousImage;
+        byId("archive-next").textContent = t.nextImage + " →";
+        byId("archive-previous").disabled = index === 0;
+        byId("archive-next").disabled = index === archiveScene.versions.length - 1;
+        if (!viewer.open) viewer.showModal();
+      }
+
+      function stepArchive(delta) {
+        const next = state.get("what-it-took").selected + delta;
+        if (archiveScene.versions[next]) openArchive(next);
       }
 
       function selectVersion(index) {
         interact();
         const scene = storyScenes[key];
         const current = state.get(key);
-        current.comparing = current.comparing && comparable(scene, index);
+        current.comparing = scene.mode === "workflow"
+          ? index === scene.after
+          : current.comparing && comparable(scene, index);
         current.selected = index;
         byId("image-error").hidden = true;
         drawPicture();
@@ -402,9 +534,9 @@
         const lang = language === "da" ? 1 : 0;
         const scene = storyScenes[key];
         const strip = byId("versions");
-        strip.hidden = ["workflow", "day"].includes(scene.mode);
-        strip.classList.toggle("wall", scene.mode === "wall");
-        if (scene.mode === "day") return;
+        strip.hidden = ["workflow", "day", "wall"].includes(scene.mode);
+        drawArchive();
+        if (["day", "wall"].includes(scene.mode)) return;
         if (scene.mode === "workflow") {
           const steps = byId("workflow-steps");
           if (!steps.children.length) {
@@ -512,6 +644,16 @@
           return quote;
         }));
         if (quotes.length) byId("quotes").append(item("cite", "Christian"));
+        const deep = byId("deep");
+        deep.hidden = levelIndex === 0;
+        byId("deep-title").textContent = t.deep;
+        const entries = levelIndex === 0 ? [] : storyDepth[key][levelIndex === 1 ? "agents" : "modeling"];
+        const lang = language === "da" ? 1 : 0;
+        byId("depth-entries").replaceChildren(...entries.map(entry => {
+          const row = item("li");
+          row.append(item("h3", entry[lang]), item("p", entry[lang + 2]));
+          return row;
+        }));
         byId("counts").hidden = scene.counts.length === 0;
         byId("counts").replaceChildren(...scene.counts.map(([value, enLabel, daLabel]) => {
           const count = item("div");
@@ -524,7 +666,7 @@
 
       function prepareNext() {
         const next = storyScenes[available[available.indexOf(key) + 1]];
-        if (!next || next.mode === "workflow") return;
+        if (!next) return;
         for (const index of new Set([next.initial ?? next.after, next.before].filter(Number.isInteger))) {
           const image = new Image();
           image.fetchPriority = "low";
@@ -535,6 +677,8 @@
       function renderChapter() {
         stopDay();
         dayStarted = false;
+        byId("deep").open = false;
+        if (viewer.open) viewer.close();
         const scene = storyScenes[key];
         frame.style.setProperty("--focus", scene.focus);
         frame.classList.remove("interacting", "move");
@@ -640,6 +784,16 @@
         stopDay();
         dayStarted = true;
         selectVersion(Number(event.target.value));
+      });
+
+      byId("archive-close").addEventListener("click", () => viewer.close());
+      byId("archive-previous").addEventListener("click", () => stepArchive(-1));
+      byId("archive-next").addEventListener("click", () => stepArchive(1));
+      viewer.addEventListener("keydown", event => {
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        event.stopPropagation();
+        stepArchive(event.key === "ArrowRight" ? 1 : -1);
       });
 
       byId("next").addEventListener("click", () => advance(1, true));

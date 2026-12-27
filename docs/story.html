@@ -18,8 +18,12 @@
     .brand span { color: var(--soft); font-size: .8rem; }
     .settings { display: flex; align-items: center; gap: .8rem; }
     .levels { display: flex; gap: .15rem; }
-    .levels button, #language { padding-inline: .8rem; }
-    #language { white-space: nowrap; }
+    .levels button { padding-inline: .7rem; border-color: transparent; }
+    .levels button[aria-pressed=true] { background: transparent; color: var(--ink);
+      text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .4em; }
+    .story-page .icon-button { width: 44px; min-width: 44px; padding: 0; font-size: 1.25rem; line-height: 1; }
+    .icon-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .story-page #language { font-size: .75rem; font-weight: 650; }
     .skip { position: fixed; top: .4rem; left: .4rem; transform: translateY(-200%); z-index: 4; background: var(--bg); padding: .5rem; }
     .skip:focus { transform: none; }
 
@@ -88,13 +92,17 @@
     .gallery-tools { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin: .35rem 0 .28rem; min-height: 44px; }
     #picture-note { margin: 0; color: var(--soft); font-size: .75rem; line-height: 1.35; }
     #picture-note a { display: inline-block; }
-    #compare { flex: none; padding-inline: .7rem; }
+    #compare { flex: none; }
     #compare[aria-pressed=true] { color: var(--ink); background: transparent; border-color: var(--soft); }
     #compare[aria-pressed=true] .compare-icon { color: var(--accent); }
-    .compare-icon { width: 1em; height: 1em; margin-right: .23em; vertical-align: -.1em; }
+    .compare-icon { width: 1em; height: 1em; vertical-align: middle; }
     .day-controls { display: flex; align-items: center; gap: .75rem; min-height: 48px; }
     .day-controls input { flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--accent); }
-    .day-controls button { flex: none; min-width: 7.5rem; }
+    .day-controls button { flex: none; }
+    .play-icon { display: inline-block; vertical-align: middle; width: 0; height: 0;
+      border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-left: 11px solid currentColor; }
+    #day-play[aria-pressed=true] .play-icon { width: 12px; height: 14px; border: 0;
+      border-inline: 4px solid currentColor; }
     .day-controls output { min-width: 3.15rem; text-align: right; font-size: .86rem; font-variant-numeric: tabular-nums; }
     .versions { display: flex; gap: .45rem; }
     .versions button { flex: 0 1 7rem; min-width: 0; padding: .22rem .23rem .2rem; text-align: left;
@@ -128,8 +136,7 @@
     .story-footer-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .3rem; }
     .story-footer-top h2 { margin: 0; font-size: 1.11rem; }
     .step-buttons { display: flex; gap: .36rem; }
-    #previous { padding: 0 .75rem; }
-    #next { min-width: 8.5rem; background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 650; }
+    #next { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 650; }
     #next:hover { filter: brightness(1.09); }
     #previous:disabled { opacity: .43; cursor: default; }
     .chapter-legend { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .7rem; }
@@ -208,7 +215,7 @@
             <button type="button" data-level="agents" aria-pressed="false">Agents</button>
             <button type="button" data-level="3d" aria-pressed="false">3D</button>
           </div>
-          <button type="button" id="language" lang="da">Dansk</button>
+          <button type="button" id="language" class="icon-button" lang="da" aria-label="Dansk" title="Dansk">DA</button>
         </div>
       </header>
     </div>
@@ -240,13 +247,12 @@
           </div>
           <figcaption class="gallery-tools">
             <p id="picture-note"></p>
-            <button type="button" id="compare" aria-pressed="false">
+            <button type="button" id="compare" class="icon-button" aria-label="Compare" title="Compare" aria-pressed="false">
               <svg class="compare-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1v18M7.5 4H2v12h5.5m5-12H18v12h-5.5"/></svg>
-              <span id="compare-label">Compare</span>
             </button>
           </figcaption>
           <div id="day-controls" class="day-controls" hidden>
-            <button type="button" id="day-play"></button>
+            <button type="button" id="day-play" class="icon-button"><span class="play-icon" aria-hidden="true"></span></button>
             <input id="day-time" type="range" min="0" max="17" step="1">
             <output id="day-clock" for="day-time"></output>
           </div>
@@ -274,8 +280,8 @@
       <div class="story-footer-top">
         <div class="chapter-legend"><h2 id="chapters-title" data-label="chapters">Chapters</h2><span id="coming-count"></span></div>
         <div class="step-buttons">
-          <button type="button" id="previous" aria-label="Previous" title="Previous">←</button>
-          <button type="button" id="next">Next chapter →</button>
+          <button type="button" id="previous" class="icon-button" aria-label="Previous" title="Previous">←</button>
+          <button type="button" id="next" class="icon-button" aria-label="Next chapter" title="Next chapter">→</button>
         </div>
       </div>
       <nav aria-labelledby="chapters-title"><ol id="chapter-bar" class="chapter-bar"></ol></nav>
@@ -283,15 +289,15 @@
     <dialog id="archive-viewer" class="archive-viewer" aria-labelledby="archive-title">
       <div class="archive-viewer-header">
         <h2 id="archive-title"></h2>
-        <button type="button" id="archive-close"></button>
+        <button type="button" id="archive-close" class="icon-button">×</button>
       </div>
       <figure>
         <img id="archive-image" alt="">
         <figcaption id="archive-caption"></figcaption>
       </figure>
       <div class="archive-viewer-nav">
-        <button type="button" id="archive-previous"></button>
-        <button type="button" id="archive-next"></button>
+        <button type="button" id="archive-previous" class="icon-button">←</button>
+        <button type="button" id="archive-next" class="icon-button">→</button>
       </div>
     </dialog>
     <p id="announcement" class="sr" role="status"></p>
@@ -334,6 +340,11 @@
         if (label) node.textContent = label;
         if (className) node.className = className;
         return node;
+      }
+
+      function nameControl(button, label) {
+        button.setAttribute("aria-label", label);
+        button.title = label;
       }
 
       function chapterURL(chapter) {
@@ -424,7 +435,7 @@
         byId("right-label").textContent = workflow ? t.afterPhoto : later.label[lang];
         setBoundary(boundary);
         byId("compare").setAttribute("aria-pressed", comparing);
-        byId("compare-label").textContent = t.compare;
+        nameControl(byId("compare"), t.compare);
         const note = byId("picture-note");
         const label = (workflow && comparing ? t.workflowPair : later.caption?.[lang]) || (day ? "" : comparing ? `${earlier.label[lang]} / ${later.label[lang]}` : later.label[lang]);
         note.textContent = label;
@@ -502,9 +513,9 @@
         const caption = byId("archive-caption");
         caption.textContent = version.label[lang];
         addCredits(caption, [version], lang);
-        byId("archive-close").textContent = t.close;
-        byId("archive-previous").textContent = "← " + t.previousImage;
-        byId("archive-next").textContent = t.nextImage + " →";
+        nameControl(byId("archive-close"), t.close);
+        nameControl(byId("archive-previous"), t.previousImage);
+        nameControl(byId("archive-next"), t.nextImage);
         byId("archive-previous").disabled = index === 0;
         byId("archive-next").disabled = index === archiveScene.versions.length - 1;
         if (!viewer.open) viewer.showModal();
@@ -604,9 +615,11 @@
         byId("coming-count").textContent = pending ? t.comingCount(pending) : "";
         const nextIndex = available.indexOf(key) + 1;
         byId("previous").disabled = nextIndex === 1;
-        byId("previous").title = t.previous;
-        byId("previous").setAttribute("aria-label", t.previous);
-        byId("next").textContent = nextIndex < available.length ? t.next + " →" : t.start + " ↺";
+        nameControl(byId("previous"), t.previous);
+        const next = byId("next");
+        const hasNext = nextIndex < available.length;
+        next.textContent = hasNext ? "→" : "↺";
+        nameControl(next, hasNext ? t.next : t.start);
       }
 
       function drawText() {
@@ -620,8 +633,10 @@
         document.documentElement.lang = language;
         document.title = `${name} · ${t.title} · Danish Dynamic Wallpapers`;
         for (const node of document.querySelectorAll("[data-label]")) node.textContent = t[node.dataset.label];
-        byId("language").textContent = t.language;
-        byId("language").lang = language === "da" ? "en" : "da";
+        const languageButton = byId("language");
+        languageButton.lang = language === "da" ? "en" : "da";
+        languageButton.textContent = languageButton.lang.toUpperCase();
+        nameControl(languageButton, t.language);
         document.querySelector(".levels").setAttribute("aria-label", t.level);
         for (const [n, button] of levelButtons.entries()) {
           button.textContent = t.levels[n];
@@ -748,8 +763,10 @@
 
       function showPlayControl() {
         const button = byId("day-play");
-        button.textContent = dayTimer === null ? storyUI[language].dayPlay : storyUI[language].dayPause;
-        button.setAttribute("aria-pressed", dayTimer !== null);
+        const playing = dayTimer !== null;
+        const t = storyUI[language];
+        nameControl(button, playing ? t.dayPause : t.dayPlay);
+        button.setAttribute("aria-pressed", playing);
       }
 
       function stopDay() {

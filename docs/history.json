@@ -50,10 +50,52 @@
   }
  ],
  "next": {
-  "en": "Next, 1.1: proper bottles and jars on the shelves of the Christmas stall, and letters that stay inside the round signs.",
-  "da": "Næste, 1.1: rigtige flasker og glas på hylderne i juleboden og bogstaver, der holder sig inde på de runde skilte."
+  "en": "Version 1.1 for New Year is being made now. You can see the test pictures on the front page.",
+  "da": "Version 1.1 til nytår er i gang nu. Du kan se testbillederne på forsiden."
  },
  "challenges": [
+  {
+   "id": "ild2",
+   "a": "img/ch-ild2-a.webp",
+   "b": "img/ch-ild2-b.webp",
+   "en": [
+    "Fireworks that still looked drawn",
+    "Each spark moved the way it should, and the whole thing still looked like a big professional show under a blue sky. Photographs of a real New Year’s night show small, uneven bursts with tails from the street and a lot of smoke. The new fireworks are cut out of those photographs. It is a test picture, and the red tail still ends in front of a roof."
+   ],
+   "da": [
+    "Fyrværkeri, der stadig lignede en tegning",
+    "Hver gnist bevægede sig rigtigt, og alligevel lignede det et stort, professionelt show under en blå himmel. Fotografier fra en rigtig nytårsnat viser små, skæve brag med haler fra gaden og masser af røg. Det nye fyrværkeri er klippet ud af de fotografier. Det er et testbillede, og den røde hale ender stadig foran et tag."
+   ],
+   "r": 1.538
+  },
+  {
+   "id": "folk2",
+   "a": "img/ch-folk2-a.webp",
+   "b": "img/ch-folk2-b.webp",
+   "en": [
+    "Where is everybody?",
+    "There were 32 people on Christianshavn, and most of them stood where you couldn’t see them. A map of every spot in view showed where there was room. Now there are 73 by day and 127 at midnight."
+   ],
+   "da": [
+    "Hvor er menneskerne?",
+    "Der var 32 mennesker på Christianshavn, og de fleste stod, hvor man ikke kunne se dem. Et kort over alle de steder, der er med i billedet, viste, hvor der var plads. Nu er der 73 om dagen og 127 ved midnat."
+   ],
+   "r": 1.538
+  },
+  {
+   "id": "cykler",
+   "a": "img/ch-cykler-a.webp",
+   "b": "img/ch-cykler-b.webp",
+   "en": [
+    "The same bicycle again and again",
+    "One model in eight colours filled every rack. Now there are 33 kinds, built from measured parts, with different frames, saddles and baskets. The new picture is a small test in brighter light."
+   ],
+   "da": [
+    "Den samme cykel igen og igen",
+    "Én model i otte farver fyldte alle stativer. Nu er der 33 slags, bygget af opmålte dele, med forskellige stel, sadler og kurve. Det nye billede er en lille test i lysere vejr."
+   ],
+   "r": 1.538
+  },
   {
    "id": "himmel",
    "a": "img/ch-himmel-a.webp",

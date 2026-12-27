@@ -339,6 +339,13 @@ const storyScenes = {
           "Cykelmodeller med forskellige stel og støtte mod jorden."
         ],
         "single": true
+      },
+      {
+        "file": "gravity-study",
+        "animated": "gravity-study-motion",
+        "label": ["Cloth study", "Stofprøve"],
+        "alt": ["An illustration made from the saved simulation shapes, showing how the flag moves in the wind.", "En tegning fra den gemte stofberegning viser, hvordan flaget bevæger sig i vinden."],
+        "single": true
       }
     ],
     "counts": [

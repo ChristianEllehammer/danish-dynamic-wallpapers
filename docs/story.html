@@ -264,6 +264,7 @@
       let key = available[0];
       let drag = null;
       let dayTimer = null;
+      let dayStarted = false;
 
       function item(tag, label, className) {
         const node = document.createElement(tag);
@@ -287,7 +288,9 @@
       function picture(node, version) {
         node.classList.toggle("fit", Boolean(version.fit));
         node.alt = version.alt[language === "da" ? 1 : 0];
-        const src = imageURL(version);
+        const src = version.animated && !motion.matches
+          ? imageURL({ file: version.animated })
+          : imageURL(version);
         if (node.getAttribute("src") !== src) node.src = src;
       }
 
@@ -512,6 +515,7 @@
 
       function renderChapter() {
         stopDay();
+        dayStarted = false;
         const scene = storyScenes[key];
         frame.style.setProperty("--focus", scene.focus);
         frame.classList.remove("interacting", "move");
@@ -596,12 +600,15 @@
           stopDay();
           return;
         }
-        selectVersion(0);
+        const atEnd = state.get(key).selected === storyScenes[key].versions.length - 1;
+        if (!dayStarted || atEnd) selectVersion(0);
+        dayStarted = true;
         dayTimer = setInterval(advanceDay, 850);
         showPlayControl();
       });
       byId("day-time").addEventListener("input", event => {
         stopDay();
+        dayStarted = true;
         selectVersion(Number(event.target.value));
       });
 
@@ -712,6 +719,7 @@
         event.preventDefault();
         byId("chapter-title").focus();
       });
+      motion.addEventListener("change", drawPicture);
       addEventListener("popstate", () => restore());
       addEventListener("hashchange", () => {
         if (location.hash.slice(1) !== key) restore();

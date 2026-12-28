@@ -15,7 +15,7 @@ const storyChapters = [
 
 const storyUI = {
   en: {
-    title: "Nyhavn on my Mac", siteName: "Denmark on your Mac", language: "Dansk", levels: ["Story", "Agents", "3D"], level: "Reading level", deep: "Go deeper", archive: "Render archive", beforePhoto: "Before", afterPhoto: "After", workflowPair: "Before and after the seating correction", close: "Close", previousImage: "Previous image", nextImage: "Next image",
+    title: "How Nyhavn ended up on my Mac", siteName: "Denmark on your Mac", language: "Dansk", levels: ["Story", "Agents", "3D"], level: "Reading level", deep: "Go deeper", archive: "Render archive", beforePhoto: "Before", afterPhoto: "After", workflowPair: "Before and after the seating correction", close: "Close", previousImage: "Previous image", nextImage: "Next image",
     chapter: "Chapter", chapters: "Chapters", coming: "Coming", comingCount: count => `${count} coming`, previous: "Previous", next: "Next chapter",
     start: "Back to the start", versions: "Image versions", compare: "Compare",
     slider: "Reveal more of the earlier image", reveal: value => `${value}% earlier image`,
@@ -23,7 +23,7 @@ const storyUI = {
     showVersion: name => `Show ${name}`, loadError: "The image could not load.", retry: "Try again",
   },
   da: {
-    title: "Nyhavn som baggrund", siteName: "Danmark på din Mac", language: "English", levels: ["Historien", "Agenter", "3D"], level: "Læs på tre niveauer", deep: "Gå i dybden", archive: "Billedarkiv", beforePhoto: "Før", afterPhoto: "Efter", workflowPair: "Før og efter rettelsen af siddepladserne", close: "Luk", previousImage: "Forrige billede", nextImage: "Næste billede",
+    title: "Hvordan Nyhavn endte på min Mac", siteName: "Danmark på din Mac", language: "English", levels: ["Historien", "Agenter", "3D"], level: "Læs på tre niveauer", deep: "Gå i dybden", archive: "Billedarkiv", beforePhoto: "Før", afterPhoto: "Efter", workflowPair: "Før og efter rettelsen af siddepladserne", close: "Luk", previousImage: "Forrige billede", nextImage: "Næste billede",
     chapter: "Kapitel", chapters: "Kapitler", coming: "På vej", comingCount: count => `${count} på vej`, previous: "Forrige", next: "Næste kapitel",
     start: "Tilbage til start", versions: "Billedversioner", compare: "Sammenlign",
     slider: "Vis mere af det tidligere billede", reveal: value => `${value} % af det tidligere billede`,
@@ -66,12 +66,12 @@ const storyScenes = {
     ],
     counts: [],
     en: [
-      ["The first picture looked like Copenhagen from a distance. It had a harbour and towers, and a row of houses that didn’t exist.", "I picked Nyhavn. With a map and some photos, we could put the right houses along the canal."],
+      ["I recognised some of Copenhagen’s towers. The row of houses along the water was imaginary.", "I picked Nyhavn. With a map and some photos, we could put the right houses along the canal."],
       ["The request gave the agent a city and a format. The agent chose the skyline, the colours and the day-to-night sequence. It wrote the drawing code and packaged the pictures into one Mac wallpaper.", "The street was rebuilt after checking maps and photos.", "What the agent chose"],
       ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles, the part of Blender that traces light, drew the scene from a fixed camera.", "From drawing to 3D"],
     ],
     da: [
-      ["På afstand lignede det første billede København. Der var havn og tårne, men husene var fundet på.", "Jeg valgte Nyhavn. Med kort og fotos kunne vi få de rigtige huse på plads langs kanalen."],
+      ["Jeg kunne genkende nogle af Københavns tårne. Husrækken langs vandet fandtes kun på billedet.", "Jeg valgte Nyhavn. Med kort og fotos kunne vi få de rigtige huse på plads langs kanalen."],
       ["Opgaven gav agenten en by og et format. Agenten valgte silhuetten, farverne og rækken af billeder fra dag til nat. Den skrev tegnekoden og samlede billederne i én Mac-baggrund.", "Gaden blev bygget om efter kort og fotos.", "Det valgte agenten"],
       ["Den første prototype tegnede byens silhuet på et lærred på 2560 × 1664 og kunne gemme i dobbelt opløsning. Solens højde og retning styrede himlen, vinduernes lys og spejlingerne.", "Senere erstattede Blender den flade tegning med bygninger, både og vand i 3D. Cycles, den del af Blender der beregner lysets veje, tegnede motivet fra et fast kamera.", "Fra tegning til 3D"],
     ],

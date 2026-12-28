@@ -1,5 +1,5 @@
 const storyChapters = [
-  ["one-sentence", "The first picture", "Det første billede"],
+  ["one-sentence", "An imaginary harbour", "En opdigtet havn"],
   ["the-real-place", "The view down the canal", "Udsigten langs kanalen"],
   ["look-closer", "The sign", "Skiltet"],
   ["people", "People on the quay", "Folk på kajen"],

@@ -3,14 +3,14 @@ const storyChapters = [
   ["the-real-place", "The real place", "Det rigtige sted"],
   ["look-closer", "Look closer", "Kig nærmere"],
   ["people", "People", "Mennesker"],
-  ["gravity", "Things obey gravity", "Tyngdekraft"],
+  ["gravity", "Gravity", "Tyngdekraft"],
   ["the-sky", "The sky", "Himlen"],
   ["fireworks", "Fireworks", "Fyrværkeri"],
   ["life", "Life", "Liv"],
   ["the-team", "The team", "Holdet"],
   ["the-fault-hunt", "The fault hunt", "På jagt efter fejl"],
   ["one-day", "18 pictures, one day", "18 billeder, ét døgn"],
-  ["what-it-took", "What it took", "Hvad det krævede"],
+  ["what-it-took", "What it took", "Arbejdet bag"],
 ];
 
 const storyUI = {
@@ -37,7 +37,7 @@ const storyScenes = {
     focus: "26% 47%", initial: 0, before: 2, after: 3, initialCompare: false,
     quotes: {
       en: ["I want dynamic Mac wallpaper for Copenhagen cityscape"],
-      da: ["Jeg vil have en dynamisk Mac-baggrund med et bybillede af København."],
+      da: ["Jeg vil have en dynamisk Mac-baggrund med et bybillede af\u00a0København."],
     },
     versions: [
       {

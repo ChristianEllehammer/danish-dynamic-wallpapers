@@ -370,7 +370,7 @@
    },
    "thumb": "img/nyhavn-t.webp",
    "note": {
-    "en": "Summer, Christmas and New Year can be downloaded.",
+    "en": "Downloads for summer, Christmas and New Year.",
     "da": "Sommer, jul og nytår kan hentes."
    }
   },
@@ -624,8 +624,8 @@
     }
    },
    "note": {
-    "en": "Continues after Nyhavn",
-    "da": "Fortsætter efter Nyhavn"
+    "en": "After Nyhavn",
+    "da": "Efter Nyhavn"
    }
   },
   {
@@ -4587,7 +4587,7 @@
  ],
  "order_now": 1,
  "order_note": {
-  "en": "Then come the other places. Christianshavn and Søerne are furthest along, and Søerne becomes three wallpapers: Søpavillonen, Dronning Louises Bro and the Planetarium.",
+  "en": "Christianshavn and Søerne are furthest along. Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
   "da": "Så kommer de andre steder. Christianshavn og Søerne er længst fremme, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
  },
  "later": {

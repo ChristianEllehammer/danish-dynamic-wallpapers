@@ -1,6 +1,6 @@
 # Danish Dynamic Wallpapers
 
-Free Mac wallpapers of Denmark that change with the sun. Nyhavn is available in summer, Christmas and New Year editions.
+Free Mac wallpapers of Denmark. The view changes throughout the day. Nyhavn is available in summer, Christmas and New Year editions.
 
 **[Choose a wallpaper](https://christianellehammer.github.io/danish-dynamic-wallpapers/)** · [See how I made Nyhavn](https://christianellehammer.github.io/danish-dynamic-wallpapers/story.html) · [På dansk](https://christianellehammer.github.io/danish-dynamic-wallpapers/?lang=da)
 

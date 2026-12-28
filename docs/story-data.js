@@ -66,12 +66,12 @@ const storyScenes = {
     ],
     counts: [],
     en: [
-      ["I wanted a view of Copenhagen on my Mac that would change with the sun. The first picture had a harbour and towers, but the houses were made up.", "It started to look like Nyhavn once we pulled up a map and some photos of the buildings."],
+      ["I wanted a view of Copenhagen on my Mac that changed throughout the day. The first picture had a harbour and towers, but the houses were made up.", "It started to look like Nyhavn once we pulled up a map and some photos of the buildings."],
       ["The request gave the agent a city and a format. The agent chose the skyline, the colours and the day-to-night sequence. It wrote the drawing code and packaged the pictures into one Mac wallpaper.", "The street was rebuilt after checking maps and photos.", "What the agent chose"],
       ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles, the part of Blender that traces light, drew the scene from a fixed camera.", "From drawing to 3D"],
     ],
     da: [
-      ["Jeg bad om København som baggrund på min Mac. Den skulle skifte med solen. Det første billede havde både havn og tårne, men husene var opdigtede.", "Først da vi fik kortet og billederne af facaderne frem, begyndte det at ligne Nyhavn."],
+      ["Jeg bad om København som baggrund på min Mac. Billedet skulle ændre sig i løbet af døgnet. Det første billede havde både havn og tårne, men husene var opdigtede.", "Først da vi fik kortet og billederne af facaderne frem, begyndte det at ligne Nyhavn."],
       ["Opgaven gav agenten en by og et format. Agenten valgte silhuetten, farverne og rækken af billeder fra dag til nat. Den skrev tegnekoden og samlede billederne i én Mac-baggrund.", "Gaden blev bygget om efter kort og fotos.", "Det valgte agenten"],
       ["Den første prototype tegnede byens silhuet på et lærred på 2560 × 1664 og kunne gemme i dobbelt opløsning. Solens højde og retning styrede himlen, vinduernes lys og spejlingerne.", "Senere erstattede Blender den flade tegning med bygninger, både og vand i 3D. Cycles, den del af Blender der beregner lysets veje, tegnede motivet fra et fast kamera.", "Fra tegning til 3D"],
     ],
@@ -127,12 +127,12 @@ const storyScenes = {
     ],
     counts: [[5, "Computed cloud rounds", "Runder med beregnede skyer"], [4, "Saved comparison renders", "Gemte billeder til sammenligning"]],
     en: [
-      ["We tried making the clouds ourselves. I kept seeing the same shapes, so we went back to photos.", "The light follows the sun over Copenhagen. Drag across the picture to see what it does to the roofs at noon."],
+      ["We tried making the clouds ourselves. I kept seeing the same shapes, so we went back to photos.", "Drag across the picture to see where the light falls on the roofs at noon."],
       ["Two methods were tested in the same scene. One agent worked on computed clouds. Another used clouds from freely licensed sky photos.", "The team compared the renders at the same times. The chosen method kept the photographed cloud shapes and placed the sun for Nyhavn.", "How the two methods were judged"],
       ["The computed method baked turbulent cloud volumes and measured how much sunlight went through. The photographed method used full-sphere HDR images, which keep a wider range of light values. The code aligned the daylight with the calculated sun and recoloured the clouds for the scene.", "The resulting sky was used for light and reflections as well as the visible clouds.", "One sky for light and reflections"],
     ],
     da: [
-      ["Vi prøvede at lave skyerne selv. Jeg kunne se de samme former gå igen, så vi gik tilbage til fotos.", "Lyset passer til solen over København. Træk i billedet, hvis du vil se, hvordan det falder på tagene midt på dagen."],
+      ["Vi prøvede at lave skyerne selv. Jeg kunne se de samme former gå igen, så vi gik tilbage til fotos.", "Træk i billedet og se, hvor lyset rammer tagene midt på dagen."],
       ["To metoder blev prøvet i samme scene. Én agent arbejdede med beregnede skyer. En anden brugte skyer fra himmelfotos med fri licens.", "Holdet sammenlignede billederne på de samme tidspunkter. Den valgte metode beholdt skyernes former fra fotografierne og placerede solen efter Nyhavn.", "Sådan blev metoderne bedømt"],
       ["Den beregnede metode gemte lufturo i skyernes rumfang og målte, hvor meget sollys der kom igennem. Fotometoden brugte HDR-billeder af hele himmelkuglen, som gemmer et bredere spænd af lysværdier. Programmet rettede dagslyset ind efter den beregnede sol og tilpassede skyernes farver.", "Himlen blev også brugt som lyskilde og kunne ses i vandets spejling.", "Én himmel til lys og spejling"],
     ],

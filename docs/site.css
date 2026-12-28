@@ -5,7 +5,7 @@
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}img{display:block;max-width:100%}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.2;text-wrap:balance;margin:0}h1{font-size:clamp(2rem,5vw,3.1rem)}h2{font-size:1.6rem;margin:4rem 0 .4rem}h3{font-size:1.15rem}
 p{margin:0 0 1rem;max-width:42rem}p,blockquote,.how li,.two li{text-wrap:pretty}.soft{color:var(--soft)}
-header{display:flex;justify-content:space-between;align-items:start;gap:1rem;padding-block:1.75rem 1.25rem}header p{margin:.6rem 0 0;font-size:1.15rem;text-wrap:balance}
+header{display:flex;justify-content:space-between;align-items:start;gap:1rem;padding-block:1.75rem 1.25rem}header p{margin:.6rem 0 0;font-size:1.15rem}
 button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 1rem;cursor:pointer}button:hover{border-color:var(--soft)}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .stage{position:relative;aspect-ratio:20/13;max-height:78vh;width:100%;border-radius:6px;overflow:hidden;background:var(--line)}

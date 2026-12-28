@@ -66,7 +66,7 @@ const storyScenes = {
     ],
     counts: [[6, "Versions in the site history", "Versioner i sidens historik"], [570, "Saved tests, all places", "Gemte prøver, alle steder"], [6, "Days covered by project notes", "Dage dækket af projektnotater"]],
     en: [
-      ["I asked for a Mac wallpaper of Copenhagen that would change with the sun. The first picture had a view across the water and a row of made-up houses.", "The agents used maps to place the buildings and photos to see what the façades looked like."],
+      ["I asked for a Mac wallpaper of Copenhagen that would change with the sun. The first picture showed a row of made-up houses across the water.", "The agents used maps to place the buildings and photos to see what the façades looked like."],
       ["The request gave the agent a city and a format. The agent chose the skyline, the colours and the day-to-night sequence. It wrote the drawing code and packaged the pictures into one Mac wallpaper.", "The street was rebuilt after checking maps and photos.", "What the agent chose"],
       ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles, the part of Blender that traces light, drew the scene from a fixed camera.", "From drawing to 3D"],
     ],
@@ -1220,7 +1220,7 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Jeg har gemt tidligere udgaver af Nyhavn, fra det første kig ned ad kanalen til nytårsudgaven.",
+        "Jeg har gemt tidligere udgaver af Nyhavn, fra det første kig ned ad kanalen til udgaven med fyrværkeri.",
         "I hvert sæt kan du se den samme udsigt på forskellige tidspunkter."
       ],
       [

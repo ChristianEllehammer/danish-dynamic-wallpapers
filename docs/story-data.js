@@ -1,5 +1,5 @@
 const storyChapters = [
-  ["one-sentence", "An imaginary harbour", "En opdigtet havn"],
+  ["one-sentence", "How it started", "Sådan startede det"],
   ["the-real-place", "The view down the canal", "Udsigten langs kanalen"],
   ["look-closer", "The sign", "Skiltet"],
   ["people", "People on the quay", "Folk på kajen"],
@@ -23,11 +23,11 @@ const storyUI = {
     showVersion: name => `Show ${name}`, loadError: "The image could not load.", retry: "Try again",
   },
   da: {
-    title: "Hvordan Nyhavn endte på min Mac", siteName: "Danmark på din Mac", language: "English", levels: ["Historien", "Agenter", "3D"], level: "Læs på tre niveauer", deep: "Gå i dybden", archive: "Billedarkiv", beforePhoto: "Før", afterPhoto: "Efter", workflowPair: "Før og efter rettelsen af siddepladserne", close: "Luk", previousImage: "Forrige billede", nextImage: "Næste billede",
+    title: "Hvordan Nyhavn endte på min Mac", siteName: "Danmark på din Mac", language: "English", levels: ["Historien", "Agenter", "3D"], level: "Vælg visning", deep: "Flere detaljer", archive: "Billedarkiv", beforePhoto: "Før", afterPhoto: "Efter", workflowPair: "Før og efter rettelsen af siddepladserne", close: "Luk", previousImage: "Forrige billede", nextImage: "Næste billede",
     chapter: "Kapitel", chapters: "Kapitler", coming: "På vej", comingCount: count => `${count} på vej`, previous: "Forrige", next: "Næste kapitel",
     start: "Tilbage til start", versions: "Billedversioner", compare: "Sammenlign",
     slider: "Vis mere af det tidligere billede", reveal: value => `${value} % af det tidligere billede`,
-    dayPlay: "Afspil døgnet", dayPause: "Sæt på pause", dayTime: "Tidspunkt", credits: "Billedkreditering", earlier: "Tidligere", later: "Senere", skip: "Gå til kapitlet",
+    dayPlay: "Afspil døgnet", dayPause: "Sæt på pause", dayTime: "Tidspunkt", credits: "Billedkilder", earlier: "Tidligere", later: "Senere", skip: "Gå til kapitlet",
     showVersion: name => `Vis ${name}`, loadError: "Billedet kunne ikke hentes.", retry: "Prøv igen",
   },
 };
@@ -71,9 +71,9 @@ const storyScenes = {
       ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles, the part of Blender that traces light, drew the scene from a fixed camera.", "From drawing to 3D"],
     ],
     da: [
-      ["Jeg kunne genkende nogle af Københavns tårne. Husrækken langs vandet fandtes kun på billedet.", "Jeg valgte Nyhavn. Med kort og fotos kunne vi få de rigtige huse på plads langs kanalen."],
-      ["Opgaven gav agenten en by og et format. Agenten valgte silhuetten, farverne og rækken af billeder fra dag til nat. Den skrev tegnekoden og samlede billederne i én Mac-baggrund.", "Gaden blev bygget om efter kort og fotos.", "Det valgte agenten"],
-      ["Den første prototype tegnede byens silhuet på et lærred på 2560 × 1664 og kunne gemme i dobbelt opløsning. Solens højde og retning styrede himlen, vinduernes lys og spejlingerne.", "Senere erstattede Blender den flade tegning med bygninger, både og vand i 3D. Cycles, den del af Blender der beregner lysets veje, tegnede motivet fra et fast kamera.", "Fra tegning til 3D"],
+      ["Jeg bad om en Mac-baggrund med København. I det første forslag kunne jeg genkende nogle af tårnene. Husrækken langs vandet fandtes kun på billedet.", "Så valgte jeg Nyhavn. Vi fandt et kort og billeder af husene langs kanalen."],
+      ["Agenten valgte selv tårnene og farverne og lavede en serie billeder fra dag til nat.", "I næste forsøg brugte vi kort og fotos af Nyhavn.", "Agentens første forslag"],
+      ["Den første tegning blev lavet i browseren på 2560 × 1664 pixels. Den kunne gemmes i dobbelt opløsning. Solens beregnede placering styrede farven på himlen, lyset i vinduerne og spejlingen i vandet.", "I Blender fik husene, bådene og vandet form i 3D. Cycles beregnede lyset, mens kameraet blev stående samme sted.", "Fra browser til Blender"],
     ],
   },
   people: {
@@ -102,9 +102,9 @@ const storyScenes = {
       ["The street plan gave walking lanes, standing groups and café guests separate positions. The crowd script swapped lookalike faces. Bodies, clothes and seated poses were revised.", "The seat check measured the points that make up the chair and the person's position in the chair's own coordinates. That exposed people hovering or sitting off-centre.", "How the seats were checked"],
     ],
     da: [
-      ["De samme ansigter dukkede op flere steder på kajen. En kiggede lige på mig. En anden sad i luften.", "Vi gav folk mere plads og gik siddepladserne igennem én for én. Se især på personen til venstre."],
-      ["Mine kommentarer blev til konkrete tjek. Find ens ansigter, giv folk plads til at gå, og se efter, om hver person rører sin stol.", "Opskriften giver en anden agent opgaven med at kigge tæt på. Små felter afslører fejl, som den, der byggede scenen, kan have overset.", "Hvem tjekker arbejdet"],
-      ["Gadeplanen gav egne pladser til gående, stående grupper og cafégæster. Et script byttede om på ansigter, der lignede hinanden. Kroppe, tøj og siddestillinger blev rettet.", "Punkterne i stolens model og personens placering blev målt i stolens egne koordinater. Det afslørede folk, der svævede eller sad skævt.", "Sådan blev stolene tjekket"],
+      ["De samme ansigter dukkede op flere steder på kajen. En kiggede lige på mig. En anden så ud til at sidde i luften.", "Vi gav folk mere plads og gik stolene efter. Prøv især at se på personen til venstre."],
+      ["Vi så efter ens ansigter, om der var plads til at gå forbi, og om folk sad på stolene.", "En anden agent fik de samme udsnit at se. Den kunne finde fejl, der var blevet overset i det store billede.", "Et ekstra kig på kajen"],
+      ["Gående, grupper og cafégæster fik hver deres pladser. Vi byttede om på nogle af ansigterne og rettede tøj og stillinger.", "Vi målte personens placering i forhold til stolens sæde. Så kunne vi finde dem, der svævede eller sad skævt.", "Fra gadeplan til stole"],
     ],
   },
   "the-sky": {
@@ -132,9 +132,9 @@ const storyScenes = {
       ["The computed method baked turbulent cloud volumes and measured how much sunlight went through. The photographed method used full-sphere HDR images, which keep a wider range of light values. The code aligned the daylight with the calculated sun and recoloured the clouds for the scene.", "The resulting sky was used for light and reflections as well as the visible clouds.", "One sky for light and reflections"],
     ],
     da: [
-      ["Vi prøvede at lave skyerne i Blender. Jeg kunne se de samme former gå igen fra billede til billede.", "Vi gik tilbage til fotos af himlen. Her kan du se, hvor lyset falder på tagene midt på dagen."],
-      ["To metoder blev prøvet i samme scene. Én agent arbejdede med beregnede skyer. En anden brugte skyer fra himmelfotos med fri licens.", "Holdet sammenlignede billederne på de samme tidspunkter. Den valgte metode beholdt skyernes former fra fotografierne og placerede solen efter Nyhavn.", "Sådan blev metoderne bedømt"],
-      ["Den beregnede metode gemte lufturo i skyernes rumfang og målte, hvor meget sollys der kom igennem. Fotometoden brugte HDR-billeder af hele himmelkuglen, som gemmer et bredere spænd af lysværdier. Programmet rettede dagslyset ind efter den beregnede sol og tilpassede skyernes farver.", "Himlen blev også brugt som lyskilde og kunne ses i vandets spejling.", "Én himmel til lys og spejling"],
+      ["Vi prøvede at lave skyerne i Blender. Fra billede til billede blev de ved med at have de samme former.", "Til sidst gik vi tilbage til fotos. På billedet fra middag kan du se, hvor lyset falder på tagene."],
+      ["Én agent lavede skyerne i Blender. En anden brugte fotos af skyer, som vi måtte bruge.", "Vi så på de to billeder fra samme tidspunkt. Fotografierne gav de mest forskellige skyformer. Solen blev placeret efter tidspunktet i Nyhavn.", "To måder at lave himlen på"],
+      ["I Blender prøvede vi at give skyerne dybde og variere deres tæthed. Med HDR-fotos af hele himlen fik vi både skyernes former og lysværdierne fra fotografierne.", "Vi drejede fotoet efter solens placering og brugte det også som lyskilde og til spejlingen i kanalen.", "Himlen lyser på vandet"],
     ],
   },
   "the-real-place": {
@@ -222,14 +222,14 @@ const storyScenes = {
         "Vi satte kameraet for enden af kanalen. Derfra kan man se begge kajer."
       ],
       [
-        "Agenterne slog husenes omrids op og sammenlignede gaden med fotos.",
-        "Fra kameraet kunne de se, om et hus manglede, et skilt var opdigtet, eller en bro lå forkert.",
-        "Tjek mod det rigtige sted"
+        "Agenterne fandt husene på OpenStreetMap og sammenlignede med fotografier fra kajen.",
+        "Med kameraet på plads kunne vi se, om husene og broerne lå i den rigtige rækkefølge.",
+        "Husene langs kajen"
       ],
       [
-        "OpenStreetMaps omrids blev omsat til meter langs og på tværs af kajen. Mål fra fotos bestemte facadehøjder, vinduer og gavle.",
-        "Kameraet blev placeret i scenens koordinater, og udsynet langs kanalen blev tjekket.",
-        "Fra omrids til facader"
+        "Husenes omrids fra OpenStreetMap blev regnet om til meter. Fotografier gav mål for facader, vinduer og tage.",
+        "Vi satte kameraet for enden af kanalen og prøvede os frem med udsnittet.",
+        "Kortet ind i Blender"
       ]
     ]
   },
@@ -281,18 +281,18 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Navnet på skiltet stod rigtigt fra begyndelsen. Dragerne, trommen og lygten kom til senere.",
-        "På hele billedet fylder de næsten ingenting. Her kan du se dem tæt på."
+        "Der stod Hong Kong på skiltet fra begyndelsen. På billeder af facaden kunne man også se dragerne, trommen og lygten.",
+        "De kom med i næste udgave."
       ],
       [
-        "Jeg sammenlignede billedet med et foto og pegede på, at små detaljer gjorde gaden genkendelig.",
-        "Agenten skrev delene ned, målte dem, byggede dem om og lavede et nyt billede fra samme vinkel.",
-        "Fra kommentar til nyt billede"
+        "Jeg sammenlignede skiltet med et foto fra gaden. Agenten brugte billedet til at måle de dele, der manglede.",
+        "Bagefter lavede vi et nyt billede fra samme vinkel, så de to skilte var nemme at sammenligne.",
+        "Et nyt skilt efter foto"
       ],
       [
-        "Punkter målt på fotos blev lagt ind på vægplanet. Omrids med tykkelse blev til drager og bogstaver. Trommen og lygten fik hver sin model.",
-        "Bogstavernes materiale lader rørene lyse sammen med caféens lys efter mørkets frembrud.",
-        "Form og lys"
+        "Målene fra fotografiet blev overført til væggen i modellen. Dragerne og bogstaverne fik tykkelse, og trommen og lygten blev bygget hver for sig.",
+        "Om aftenen tændes rørene i bogstaverne sammen med lamperne ved caféen.",
+        "Skilt, tromme og lygte"
       ]
     ]
   },
@@ -373,14 +373,14 @@ const storyScenes = {
         "Nu hænger flaget i folder, og cyklen står på sit støtteben."
       ],
       [
-        "En kommentar om et stift flag blev til en prøve af, hvordan stoffet hænger. Samtidig blev støtten under fødder, hjul og ting tjekket.",
-        "Et script kan pege på mulige mellemrum, så en agent ved, hvor i billedet der skal kigges.",
-        "Tjek støtten"
+        "Flaget fik folder i Blender. Vi brugte også et script til at finde mellemrum under ting og personer.",
+        "Et hjul kan se ud til at stå på jorden i det store billede. På et udsnit kan vi se, hvor tæt det faktisk er på underlaget.",
+        "Ting der svæver"
       ],
       [
-        "Stofprøven fæstner kanten ved stangen. Tyngde og vind bevæger modellen. De beregnede punkter gemmes og former flaget i scenen.",
-        "Tjek af overlap og støtte i scenens koordinater finder mulige mellemrum. Billedet viser, hvilke man faktisk kan se.",
-        "Stof og kontakt"
+        "Flagets kant sidder fast på stangen. I beregningen kan resten af stoffet bevæge sig med vinden og falde ned med sin egen vægt.",
+        "For cykler og andre ting kan programmet måle afstanden til underlaget. Bagefter tjekker vi afstanden i billedet.",
+        "Stof og underlag"
       ]
     ]
   },
@@ -458,18 +458,18 @@ const storyScenes = {
     ],
     "da": [
       [
-        "I den første udgave var fyrværkeriet pæne, runde kugler med luft imellem. På billederne fra nytårsaften i København var der røg over tagene, og lysglimtene lå oven i hinanden.",
-        "Vi brugte fotos til næste udgave. Nogle af raketsporene forsvinder bag husene."
+        "Fyrværkeriet kom først som store, runde brag med pæn afstand. På fotos fra nytår i København kunne man se røgen over tagene og raketterne krydse hinanden.",
+        "Vi brugte fotos til næste udgave. Nogle af sporene forsvinder bag husene."
       ],
       [
-        "Agenten fandt nytårsfotos fra København og sammenlignede prøvebilleder fra samme synsvinkel.",
-        "Fotos viste små opsendelser, røg og brag tæt på hinanden. Det blev tjeklisten til næste billede.",
-        "Se efter det her"
+        "Agenten fandt billeder fra nytår i København og sammenlignede dem med vores forsøg fra samme kameravinkel.",
+        "På billederne lå bragene tæt, og røgen hang over gaden. Det var det, vi ville se i næste udgave.",
+        "Det vi så på nytårsbillederne"
       ],
       [
-        "I gnistberegningen virkede luftmodstand, tyngde og vind. Senere blev bearbejdede fotoudklip sat på flader i forskellig afstand i scenen.",
-        "Placeringen skjuler spor bag tagene. Lys i scenen og eksponeringen afgør, hvordan røg og fyrværkeri ses.",
-        "Gnister, røg og eksponering"
+        "Først beregnede vi gnisterne med luftmodstand, tyngde og vind. Senere satte vi udklip fra fotografier ind på flader i forskellig afstand fra kameraet.",
+        "Husene dækker det fyrværkeri, der ligger bag tagene. Vi justerer lyset og eksponeringen for at få røgen med.",
+        "Fra beregning til fotoudklip"
       ]
     ]
   },
@@ -572,14 +572,14 @@ const storyScenes = {
         "På siden af bådene kan du se reb og fendere."
       ],
       [
-        "Agenterne arbejdede med hver sin del. Arbejdet med både og bro omfattede en bus. Fugle og spor i sneen blev bygget særskilt.",
-        "Delene kom ind i samme scene, så tidspunkt og kamera passede sammen.",
-        "Saml delene"
+        "Både, bus, fugle og spor blev lavet af forskellige agenter.",
+        "Delene kom ind i den samme model. Så kunne vi se dem sammen fra kameraet på de tidspunkter, hvor de skulle være der.",
+        "Bussen, fuglene og sporene"
       ],
       [
-        "Byggerækken placerer båddetaljer og busmodel og tilføjer derefter folk, fugle og spor. Fodspor lægges efter menneskene, hvor der bliver gået.",
-        "Fuglebiblioteket leverer modeller med forskellige stillinger til flugt og hvile. Tidspunktet afgør, hvilke objekter der er synlige i hvert billede.",
-        "Én scene med mange dele"
+        "Både og bus bliver sat ind, før programmet placerer mennesker, fugle og spor. Fodsporene følger personernes placering.",
+        "Fuglene har forskellige stillinger på vandet og i luften. Scenen bestemmer, hvornår de er med i billedet.",
+        "Placeringen i modellen"
       ]
     ]
   },
@@ -710,18 +710,18 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Agenterne byggede en model af Nyhavn i Blender. Jeg kiggede dem igennem og pegede på det, jeg gerne ville have rettet.",
+        "Agenterne lavede en model af Nyhavn og sendte billeder tilbage. Jeg gik billederne igennem og skrev, hvad jeg gerne ville have rettet.",
         "Hvis en sad i luften, kunne jeg vise præcis hvem. På næste billede kunne jeg se, om det var rettet."
       ],
       [
-        "En tovholder delte arbejdet op og samlede delene i én scene. Job til billedberegning kom i en kø.",
-        "Et fingeraftryk af filen viste præcis, hvilken udgave jobbet var godkendt til at bruge. Billederne blev sendt tilbage til tjek.",
-        "Sådan gik opgaven videre"
+        "En agent fordelte arbejdet og samlede ændringerne i modellen. Opgaverne kom i kø til billedberegning.",
+        "Hver opgave pegede på en bestemt udgave af filen. Billedet kom tilbage til tjek, når computeren var færdig.",
+        "Fra rettelse til nyt billede"
       ],
       [
-        "Byggeopskriften kørte delene i rækkefølge og tjekkede filernes fingeraftryk. Det meste billedarbejde kørte fra en kø på en pc med et grafikkort.",
-        "Den anden computer kunne tage et job, når den var ledig. Samme scene og tidsindstillinger gjorde billederne sammenlignelige.",
-        "Fælles opsætning"
+        "Scripts samler delene i rækkefølge og tjekker, at filerne er de rigtige. En pc med grafikkort lavede de fleste billeder.",
+        "En anden computer kunne tage en opgave, hvis den var ledig. Vi beholdt kamera og tidspunkt, så vi kunne sammenligne billederne.",
+        "Sådan brugte vi to computere"
       ]
     ],
     "initial": 0
@@ -807,18 +807,18 @@ const storyScenes = {
     ],
     "da": [
       [
-        "På afstand så vinduet fint ud. Tæt på kunne man se, at tagstenene lå ind over glasset.",
+        "På afstand så vinduet fint ud. Tæt på kunne man se tagstenene foran glasset.",
         "Vi delte billedet op i små felter for at finde den slags fejl. Her er vinduet før og efter rettelsen."
       ],
       [
-        "En anden agent gennemgik udsnit af billedet. Små felter gjorde det muligt at pege præcist på en fejl.",
-        "Byggeren rettede scenen og sendte samme udsnit tilbage, så ændringen kunne tjekkes.",
-        "Find fejlen og tjek igen"
+        "En anden agent så billedet igennem i små, forstørrede udsnit.",
+        "Da vinduet var rettet, lavede vi samme udsnit igen for at se, om tagstenene var fri af glasset.",
+        "Det samme vindue to gange"
       ],
       [
-        "Tjekværktøjet delte det fulde billede i felter på 640 × 416 pixels. Det forstørrede felterne og sprang ark over, hvis de næsten ingen detaljer havde.",
-        "På udsnittet af taget lå glasset ind i tagstenene. Et bræt og en sålbænk skilte dem ad i næste udgave.",
-        "Det viste udsnittet"
+        "Programmet delte billedet op i felter på 640 × 416 pixels, forstørrede dem og sprang de næsten ensfarvede felter over.",
+        "I udsnittet kunne man se, at glasset lå inde mellem tagstenene. Vi satte et bræt og en sålbænk mellem dem.",
+        "Vinduet i nærbillede"
       ]
     ]
   },
@@ -1182,17 +1182,17 @@ const storyScenes = {
     "da": [
       [
         "Udsigten er den samme hele døgnet. Ved midnat er der fyrværkeri. Om dagen ligger lyset på husene, og om aftenen bliver der tændt lys i vinduerne.",
-        "På din Mac kommer billederne frem af sig selv i løbet af døgnet."
+        "På en Mac skifter baggrunden automatisk mellem billederne."
       ],
       [
-        "Før udgivelse gennemgår holdet hele døgnet, også de svære skift omkring solopgang og skumring.",
-        "Den samlede fil åbnes igen for at tjekke, at hvert billede og solens position ligger det rigtige sted.",
-        "Tjek hele døgnet"
+        "Vi kigger alle dagens billeder igennem. Omkring solopgang og skumring kan lyset skifte hurtigt fra et billede til det næste.",
+        "Til sidst åbner vi filen igen og tjekker rækkefølgen og de gemte oplysninger om solen.",
+        "Fra solopgang til skumring"
       ],
       [
-        "Baggrunden er en HEIC-fil med flere billeder. Dens soldata kobler hvert billednummer til solens højde og retning.",
-        "Kameraet står samme sted gennem hele serien. Tidsskyderen går gennem de gemte tidspunkter.",
-        "Sådan vælger Mac billedet"
+        "HEIC-filen rummer alle billederne. Til hvert billede har vi gemt, hvor højt solen står, og hvilken retning den har.",
+        "Kameraet står stille. Her på siden kan du bruge skyderen til at vælge tidspunktet.",
+        "Hvordan baggrunden skifter"
       ]
     ]
   },
@@ -1224,14 +1224,14 @@ const storyScenes = {
         "Du kan vælge en udgave og se den på forskellige tidspunkter af døgnet."
       ],
       [
-        "Agenterne kunne bygge og prøve mange ændringer, men overså ting i deres egne billeder. Ens ansigter, opdigtede skilte og svævende dele slap forbi de første tjek.",
-        "Når jeg så en fejl, kunne jeg pege på stedet i billedet og tjekke det igen efter rettelsen.",
-        "Det overså agenterne"
+        "Jeg brugte værktøjerne til at finde fejl i modellen. På billederne lagde jeg også mærke til, når et skilt havde den forkerte form, eller flere personer havde samme ansigt.",
+        "Jeg kunne pege på stedet i billedet og sammenligne det med næste forsøg.",
+        "Hvad jeg kiggede efter"
       ],
       [
-        "Blender og Cycles byggede og tegnede 3D-scenerne. Python samlede delene og klargjorde billederne. Et værktøj i Swift pakkede den dynamiske baggrund.",
-        "OpenStreetMap leverede kortets former. Krediteringen viser kilderne til billeder, overflader og modeller, blandt andet fra Poly Haven og MakeHuman.",
-        "Værktøjer og materialer"
+        "Vi byggede modellen i Blender og beregnede billederne med Cycles. Python-programmer samlede delene. Et værktøj skrevet i Swift pakkede billederne til Mac.",
+        "Kortet er fra OpenStreetMap. På siden med billedkilder kan du se, hvilke fotos, materialer og modeller fra andre vi brugte.",
+        "Programmer og billedkilder"
       ]
     ]
   },

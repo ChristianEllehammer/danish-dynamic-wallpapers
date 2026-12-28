@@ -7,7 +7,7 @@ const storyArchive = [
     ],
     "description": [
       "The early canal view after the first camera-style finish.",
-      "Den tidlige kanalvinkel efter den første fotoagtige efterbehandling."
+      "Et tidligt forsøg med udsigten langs kanalen, hvor lys og farver er justeret."
     ],
     "slots": [
       "00",
@@ -38,7 +38,7 @@ const storyArchive = [
     ],
     "description": [
       "The day kept for comparison before the clouds and stowed sails were changed.",
-      "Døgnet gemt til sammenligning før ændringerne af skyer og sammenrullede sejl."
+      "Billeder fra hele døgnet, før skyerne og de sammenrullede sejl blev lavet om."
     ],
     "slots": [
       "00",
@@ -69,7 +69,7 @@ const storyArchive = [
     ],
     "description": [
       "The next build replaces two skies and makes the stowed canvas lighter.",
-      "Den næste udgave udskifter to himle og gør den sammenrullede sejldug lysere."
+      "I denne udgave blev to af himmelbillederne skiftet ud, og sejldugen blev lysere."
     ],
     "slots": [
       "00",
@@ -100,7 +100,7 @@ const storyArchive = [
     ],
     "description": [
       "The checked Christmas set adds snow, seasonal detail and the corrected night clouds.",
-      "Det tjekkede julesæt tilføjer sne, juledetaljer og de rettede natteskyer."
+      "Juleudgaven med sne, julepynt og nye skyer om natten."
     ],
     "slots": [
       "00",
@@ -131,7 +131,7 @@ const storyArchive = [
     ],
     "description": [
       "The interim New Year set joins the new boats, clouds and evening fireworks in one scene.",
-      "Nytårsprøven samler nye både, skyer og aftenfyrværkeri i én scene."
+      "Prøvebilleder til nytår med nye både og skyer og fyrværkeri over havnen."
     ],
     "slots": [
       "00",

@@ -16,7 +16,7 @@ Each wallpaper contains 18 views of the same place. macOS picks a picture based 
 
 ## How I make the wallpapers
 
-Nyhavn started with a picture of Copenhagen where the houses were made up. I used a map and photos to show the AI agents what actually stood along the canal. They built it in Blender. As the pictures came back, I pointed out things to look at again, like the person on the quay who had nowhere to sit.
+Nyhavn started with a picture of Copenhagen where the houses were made up. I used a map and photos to show the AI agents what actually stood along the canal. They built it in Blender. When someone on the quay looked like they were sitting in mid-air, I asked the agents to check the chairs.
 
 ## Run the website locally
 

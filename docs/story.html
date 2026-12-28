@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The pictures, experiments and people behind a dynamic wallpaper of Nyhavn.">
-  <title>How it was made · Danish Dynamic Wallpapers</title>
+  <meta name="description" content="The first pictures of Nyhavn, what I asked to change, and how it became a Mac wallpaper.">
+  <title>Nyhavn on my Mac · Denmark on your Mac</title>
   <link rel="stylesheet" href="site.css">
   <style>
     @font-face { font-family: Geist; src: url("fonts/geist.woff2") format("woff2");
@@ -225,7 +225,7 @@
   <div class="story-page">
     <div class="story-top">
       <header>
-        <div class="brand"><a href="index.html">Danish Dynamic Wallpapers</a><span data-label="title">How it was made</span></div>
+        <div class="brand"><a href="index.html" data-label="siteName">Denmark on your Mac</a><span data-label="title">Nyhavn on my Mac</span></div>
         <div class="settings">
           <div class="levels" role="group" aria-label="Reading level">
             <button type="button" data-level="story" aria-pressed="true">Story</button>
@@ -665,7 +665,7 @@
         const levelIndex = levelNames.indexOf(level);
         const [lead, detail, detailTitle] = scene[language][levelIndex];
         document.documentElement.lang = language;
-        document.title = `${name} · ${t.title} · Danish Dynamic Wallpapers`;
+        document.title = `${name} · ${t.title}`;
         for (const node of document.querySelectorAll("[data-label]")) node.textContent = t[node.dataset.label];
         const languageButton = byId("language");
         languageButton.lang = language === "da" ? "en" : "da";

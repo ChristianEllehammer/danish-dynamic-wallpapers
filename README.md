@@ -2,7 +2,7 @@
 
 Free Mac wallpapers of Denmark. The view changes throughout the day. Nyhavn is available in summer, Christmas and New Year editions.
 
-**[Choose a wallpaper](https://christianellehammer.github.io/danish-dynamic-wallpapers/)** · [See how I made Nyhavn](https://christianellehammer.github.io/danish-dynamic-wallpapers/story.html) · [På dansk](https://christianellehammer.github.io/danish-dynamic-wallpapers/?lang=da)
+**[Choose a wallpaper](https://christianellehammer.github.io/danish-dynamic-wallpapers/)** · [Read the story of the Nyhavn wallpaper](https://christianellehammer.github.io/danish-dynamic-wallpapers/story.html) · [På dansk](https://christianellehammer.github.io/danish-dynamic-wallpapers/?lang=da)
 
 ![Nyhavn in Copenhagen](docs/share.jpg)
 
@@ -16,7 +16,7 @@ Each wallpaper contains 18 views of the same place. macOS picks a picture based 
 
 ## How I make the wallpapers
 
-I started with Nyhavn. I used maps and photos to show the agents where the houses stood and what they looked like. They built the scene in Blender. I went through the pictures and sent them back when something was off, like the person on the quay who seemed to be sitting on nothing.
+Nyhavn started with a picture of Copenhagen where the houses were made up. I used a map and photos to show the AI agents what actually stood along the canal. They built it in Blender. As the pictures came back, I pointed out things to look at again, like the person on the quay who had nowhere to sit.
 
 ## Run the website locally
 

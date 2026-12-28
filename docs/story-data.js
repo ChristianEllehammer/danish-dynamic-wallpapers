@@ -66,12 +66,12 @@ const storyScenes = {
     ],
     counts: [[6, "Versions in the site history", "Versioner i sidens historik"], [570, "Saved tests, all places", "Gemte prøver, alle steder"], [6, "Days covered by project notes", "Dage dækket af projektnotater"]],
     en: [
-      ["I asked for a Mac background of Copenhagen that would change with the sun. The first street looked like Nyhavn from across the water. Its houses were made up.", "Once the agents used maps and photos, the canal began to look like a place you could stand."],
+      ["I asked for a Mac wallpaper of Copenhagen that would change with the sun. The first picture had a view across the water and a row of made-up houses.", "The agents used maps to place the buildings and photos to see what the façades looked like."],
       ["The request gave the agent a city and a format. The agent chose the skyline, the colours and the day-to-night sequence. It wrote the drawing code and packaged the pictures into one Mac wallpaper.", "The street was rebuilt after checking maps and photos.", "What the agent chose"],
       ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles, the part of Blender that traces light, drew the scene from a fixed camera.", "From drawing to 3D"],
     ],
     da: [
-      ["Jeg bad om en Mac-baggrund med København, der skiftede med solen. Den første gade lignede Nyhavn set fra den anden side af vandet. Husene var fundet på.", "Da agenterne brugte kort og billeder, begyndte kanalen at ligne et sted, man kunne stå."],
+      ["Jeg bad om en Mac-baggrund med København, der skiftede med solen. Det første billede viste en opdigtet husrække på den anden side af vandet.", "Agenterne brugte kort til at placere husene og fotos til at se, hvordan facaderne så ud."],
       ["Opgaven gav agenten en by og et format. Agenten valgte silhuetten, farverne og rækken af billeder fra dag til nat. Den skrev tegnekoden og samlede billederne i én Mac-baggrund.", "Gaden blev bygget om efter kort og fotos.", "Det valgte agenten"],
       ["Den første prototype tegnede byens silhuet på et lærred på 2560 × 1664 og kunne gemme i dobbelt opløsning. Solens højde og retning styrede himlen, vinduernes lys og spejlingerne.", "Senere erstattede Blender den flade tegning med bygninger, både og vand i 3D. Cycles, den del af Blender der beregner lysets veje, tegnede motivet fra et fast kamera.", "Fra tegning til 3D"],
     ],
@@ -1204,12 +1204,12 @@ const storyScenes = {
     "mode": "wall",
     "en": [
       [
-        "The early canal, the repaired sky and the winter scenes are separate sets in this archive.",
-        "Each set follows the wallpaper from night through daylight and back."
+        "I saved earlier versions of Nyhavn, from the first canal view to the New Year edition.",
+        "Each set shows the same view at different times of day."
       ],
       [
         "Agents could build and test many changes, but missed things in their own pictures. Repeated faces, invented signs and floating parts made it through early checks.",
-        "Photos, saved comparisons and a person looking closely made each correction more specific.",
+        "When I spotted something wrong, I could point to a place in the picture and check it again after the fix.",
         "What the agents missed"
       ],
       [
@@ -1220,12 +1220,12 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Den tidlige kanal, den rettede himmel og vinterscenerne har hver sit sæt i arkivet.",
-        "Hvert sæt følger døgnet fra nat gennem dag og tilbage til aften."
+        "Jeg har gemt tidligere udgaver af Nyhavn, fra det første kig ned ad kanalen til nytårsudgaven.",
+        "I hvert sæt kan du se den samme udsigt på forskellige tidspunkter."
       ],
       [
         "Agenterne kunne bygge og prøve mange ændringer, men overså ting i deres egne billeder. Ens ansigter, opdigtede skilte og svævende dele slap forbi de første tjek.",
-        "Fotos, gemte sammenligninger og et menneske, der kiggede tæt på, gjorde hver rettelse mere konkret.",
+        "Når jeg så en fejl, kunne jeg pege på stedet i billedet og tjekke det igen efter rettelsen.",
         "Det overså agenterne"
       ],
       [

@@ -1,15 +1,35 @@
 # Danish Dynamic Wallpapers
 
-Free Mac wallpapers of Denmark that follow the sun. Each file holds 18 pictures of the same place, from deep night to noon and back, and macOS shows the one that matches the sun where you are.
+Free Mac wallpapers of Denmark that change with the sun. Nyhavn is available in summer, Christmas and New Year editions.
+
+**[Choose a wallpaper](https://christianellehammer.github.io/danish-dynamic-wallpapers/)** · [See how I made Nyhavn](https://christianellehammer.github.io/danish-dynamic-wallpapers/story.html) · [På dansk](https://christianellehammer.github.io/danish-dynamic-wallpapers/?lang=da)
 
 ![Nyhavn in Copenhagen](docs/share.jpg)
 
-**See them, download them and follow the work: [christianellehammer.github.io/danish-dynamic-wallpapers](https://christianellehammer.github.io/danish-dynamic-wallpapers/)**
+## Install on your Mac
 
-Fifteen places in Copenhagen and Aarhus are being rebuilt one at a time. Nyhavn is being finished first. The plan is six editions of each place: New Year, winter, spring, summer, autumn and Christmas. Finished files are under [Releases](https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases).
+1. Download a wallpaper and save it somewhere you can keep it, such as your Pictures folder.
+2. In System Settings, open **Wallpaper** and choose **Add Photo**.
+3. Select the file and choose **Dynamic**.
 
-## Terms
+Each wallpaper contains 18 views of the same place. macOS picks a picture based on where the sun is. You can also find the files and older editions under [Releases](https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases).
 
-The wallpapers are © 2026 Christian Ellehammer, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The code of the web page is under the [MIT licence](LICENSE). Map data © OpenStreetMap contributors, ODbL. All credits, terms and the disclaimer are on the [credits page](https://christianellehammer.github.io/danish-dynamic-wallpapers/credits.html).
+## How I make the wallpapers
 
-Something wrong, or do you want something of yours credited differently or removed? Please [open an issue](https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/issues).
+I’m rebuilding fifteen places in Copenhagen and Aarhus, one at a time. I start with maps and reference photos, and the agents build and render the scene in Blender. I look through the pictures, point out what feels off and decide when they’re ready.
+
+## Run the website locally
+
+The website and its assets live in `docs/`. The Blender project files live separately.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+Open [localhost:8000](http://localhost:8000). Run `node scripts/check-site.mjs` to check the JavaScript and site assets.
+
+## Credits and terms
+
+The wallpapers are © 2026 Christian Ellehammer, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The website code is [MIT licensed](LICENSE). Map data © OpenStreetMap contributors, ODbL. The [credits page](https://christianellehammer.github.io/danish-dynamic-wallpapers/credits.html) lists third-party sources and terms.
+
+Found a problem with a download, or need a credit corrected? [Open an issue](https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/issues).

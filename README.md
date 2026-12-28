@@ -16,7 +16,7 @@ Each wallpaper contains 18 views of the same place. macOS picks a picture based 
 
 ## How I make the wallpapers
 
-I’m rebuilding fifteen places in Copenhagen and Aarhus, one at a time. I start with maps and reference photos, and the agents build and render the scene in Blender. I look through the pictures, point out what feels off and decide when they’re ready.
+I started with Nyhavn. I used maps and photos to show the agents where the houses stood and what they looked like. They built the scene in Blender. I went through the pictures and sent them back when something was off, like the person on the quay who seemed to be sitting on nothing.
 
 ## Run the website locally
 

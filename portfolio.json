@@ -1,8 +1,8 @@
 {
   "name": "Danish Dynamic Wallpapers",
-  "summary": { "en": "Free Mac wallpapers of Denmark that follow the sun. Follow along while each place is rebuilt.", "da": "Gratis wallpapers til Mac med steder i Danmark, der følger solen. Følg med, mens hvert sted bliver bygget om." },
+  "summary": { "en": "Free Mac wallpapers of Danish places. The light changes as the sun moves.", "da": "Gratis Mac-baggrunde fra Danmark. Lyset skifter med solen." },
   "stage": "in development",
-  "highlight": { "en": "Download Nyhavn for summer, Christmas and New Year, and read how I made it.", "da": "Hent Nyhavn til sommer, jul og nytår, og læs, hvordan jeg byggede den." },
+  "highlight": { "en": "I started with Nyhavn. You can download the summer, Christmas and New Year editions.", "da": "Jeg begyndte med Nyhavn. Du kan hente sommer-, jule- og nytårsudgaven." },
   "updated": "2026-12-28",
   "url": "https://christianellehammer.github.io/danish-dynamic-wallpapers/",
   "code": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers"

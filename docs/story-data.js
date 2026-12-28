@@ -64,14 +64,14 @@ const storyScenes = {
         credit: { title: "Sergej Majboroda / Poly Haven · CC0", url: "https://polyhaven.com/a/sunset_in_the_chalk_quarry" },
       },
     ],
-    counts: [[6, "Versions in the site history", "Versioner i sidens historik"], [570, "Saved tests, all places", "Gemte prøver, alle steder"], [6, "Days covered by project notes", "Dage dækket af projektnotater"]],
+    counts: [],
     en: [
-      ["I asked for a Mac wallpaper of Copenhagen that would change with the sun. The first picture showed a row of made-up houses across the water.", "The agents used maps to place the buildings and photos to see what the façades looked like."],
+      ["I wanted a view of Copenhagen on my Mac that would change with the sun. The first picture had a harbour and towers, but the houses were made up.", "It started to look like Nyhavn once we pulled up a map and some photos of the buildings."],
       ["The request gave the agent a city and a format. The agent chose the skyline, the colours and the day-to-night sequence. It wrote the drawing code and packaged the pictures into one Mac wallpaper.", "The street was rebuilt after checking maps and photos.", "What the agent chose"],
       ["The first prototype drew the skyline on a 2560 × 1664 canvas, with export at twice that resolution. Sun height and bearing changed the sky, window lights and reflections.", "Blender later replaced the flat drawing with 3D buildings, boats and water. Cycles, the part of Blender that traces light, drew the scene from a fixed camera.", "From drawing to 3D"],
     ],
     da: [
-      ["Jeg bad om en Mac-baggrund med København, der skiftede med solen. Det første billede viste en opdigtet husrække på den anden side af vandet.", "Agenterne brugte kort til at placere husene og fotos til at se, hvordan facaderne så ud."],
+      ["Jeg bad om København som baggrund på min Mac. Den skulle skifte med solen. Det første billede havde både havn og tårne, men husene var opdigtede.", "Først da vi fik kortet og billederne af facaderne frem, begyndte det at ligne Nyhavn."],
       ["Opgaven gav agenten en by og et format. Agenten valgte silhuetten, farverne og rækken af billeder fra dag til nat. Den skrev tegnekoden og samlede billederne i én Mac-baggrund.", "Gaden blev bygget om efter kort og fotos.", "Det valgte agenten"],
       ["Den første prototype tegnede byens silhuet på et lærred på 2560 × 1664 og kunne gemme i dobbelt opløsning. Solens højde og retning styrede himlen, vinduernes lys og spejlingerne.", "Senere erstattede Blender den flade tegning med bygninger, både og vand i 3D. Cycles, den del af Blender der beregner lysets veje, tegnede motivet fra et fast kamera.", "Fra tegning til 3D"],
     ],
@@ -97,12 +97,12 @@ const storyScenes = {
     ],
     counts: [[5, "Saved rounds at this spot", "Gemte runder på dette sted"]],
     en: [
-      ["The same faces kept turning up on the quay. Then people stood too close, and one person seemed to sit in mid-air.", "I pointed out where to look. The agents made room between people and gave them something to do."],
+      ["I kept seeing the same faces on the quay. I asked the agents to look at the people again.", "After a few changes, there was room to walk past and people had something to do besides stare at the camera."],
       ["My comments turned into specific checks. Look for repeated faces, give walkers room, and check that each person touches their chair.", "The project recipe gives a different agent the close-up inspection. They look at small squares for mistakes the builder might miss.", "Who checks the work"],
       ["The street plan gave walking lanes, standing groups and café guests separate positions. The crowd script swapped lookalike faces. Bodies, clothes and seated poses were revised.", "The seat check measured the points that make up the chair and the person's position in the chair's own coordinates. That exposed people hovering or sitting off-centre.", "How the seats were checked"],
     ],
     da: [
-      ["De samme ansigter dukkede op igen og igen på kajen. Så stod folk for tæt, og en sad tilsyneladende i luften.", "Jeg pegede på, hvor agenterne skulle kigge. Agenterne gav folk mere plads og noget at tage sig til."],
+      ["Jeg blev ved med at se de samme ansigter på kajen. Så bad jeg agenterne kigge på folkene igen.", "Efter rettelserne var der plads til at gå forbi, og folk havde noget andet at lave end at kigge ind i kameraet."],
       ["Mine kommentarer blev til konkrete tjek. Find ens ansigter, giv folk plads til at gå, og se efter, om hver person rører sin stol.", "Opskriften giver en anden agent opgaven med at kigge tæt på. Små felter afslører fejl, som den, der byggede scenen, kan have overset.", "Hvem tjekker arbejdet"],
       ["Gadeplanen gav egne pladser til gående, stående grupper og cafégæster. Et script byttede om på ansigter, der lignede hinanden. Kroppe, tøj og siddestillinger blev rettet.", "Punkterne i stolens model og personens placering blev målt i stolens egne koordinater. Det afslørede folk, der svævede eller sad skævt.", "Sådan blev stolene tjekket"],
     ],
@@ -127,12 +127,12 @@ const storyScenes = {
     ],
     counts: [[5, "Computed cloud rounds", "Runder med beregnede skyer"], [4, "Saved comparison renders", "Gemte billeder til sammenligning"]],
     en: [
-      ["First came a sky photo. Then the agents made the clouds themselves. In the tests, their shapes still looked too alike.", "The team went back to real clouds and matched their light to the sun over Copenhagen. Drag the line to see the same roofs at midday."],
+      ["We tried making the clouds ourselves. I kept seeing the same shapes, so we went back to photos.", "The light follows the sun over Copenhagen. Drag across the picture to see what it does to the roofs at noon."],
       ["Two methods were tested in the same scene. One agent worked on computed clouds. Another used clouds from freely licensed sky photos.", "The team compared the renders at the same times. The chosen method kept the photographed cloud shapes and placed the sun for Nyhavn.", "How the two methods were judged"],
       ["The computed method baked turbulent cloud volumes and measured how much sunlight went through. The photographed method used full-sphere HDR images, which keep a wider range of light values. The code aligned the daylight with the calculated sun and recoloured the clouds for the scene.", "The resulting sky was used for light and reflections as well as the visible clouds.", "One sky for light and reflections"],
     ],
     da: [
-      ["Først kom et foto af himlen. Så lavede agenterne selv skyerne. I prøverne lignede skyernes former stadig hinanden for meget.", "Holdet vendte tilbage til rigtige skyer og tilpassede lyset efter solen over København. Træk i linjen for at se de samme tage ved middagstid."],
+      ["Vi prøvede at lave skyerne selv. Jeg kunne se de samme former gå igen, så vi gik tilbage til fotos.", "Lyset passer til solen over København. Træk i billedet, hvis du vil se, hvordan det falder på tagene midt på dagen."],
       ["To metoder blev prøvet i samme scene. Én agent arbejdede med beregnede skyer. En anden brugte skyer fra himmelfotos med fri licens.", "Holdet sammenlignede billederne på de samme tidspunkter. Den valgte metode beholdt skyernes former fra fotografierne og placerede solen efter Nyhavn.", "Sådan blev metoderne bedømt"],
       ["Den beregnede metode gemte lufturo i skyernes rumfang og målte, hvor meget sollys der kom igennem. Fotometoden brugte HDR-billeder af hele himmelkuglen, som gemmer et bredere spænd af lysværdier. Programmet rettede dagslyset ind efter den beregnede sol og tilpassede skyernes farver.", "Himlen blev også brugt som lyskilde og kunne ses i vandets spejling.", "Én himmel til lys og spejling"],
     ],
@@ -202,8 +202,8 @@ const storyScenes = {
     "counts": [],
     "en": [
       [
-        "The first houses could have stood anywhere. The map showed where the canal bends and where the real houses stand.",
-        "The camera moved to the end of the canal, where you could look along both quays."
+        "Those first houses could have been anywhere. On the map we could see where the canal actually bends and where the houses stand.",
+        "We moved the camera to the end of the canal, where you can see both quays."
       ],
       [
         "The agents looked up building outlines and compared the street with reference photos.",
@@ -218,8 +218,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "De første huse kunne have stået hvor som helst. Kortet viste, hvor kanalen drejer, og hvor de rigtige huse står.",
-        "Kameraet flyttede til enden af kanalen, hvor man kan se langs begge kajer."
+        "De første huse kunne have stået hvor som helst. På kortet kunne vi se, hvor kanalen faktisk drejer, og hvor husene ligger.",
+        "Vi flyttede kameraet ned for enden af kanalen. Derfra kan man se begge kajer."
       ],
       [
         "Agenterne slog husenes omrids op og sammenlignede gaden med fotos.",
@@ -265,8 +265,8 @@ const storyScenes = {
     "counts": [],
     "en": [
       [
-        "The first sign had the right name. The dragons, the hanging drum and the lantern made it look like the place people know.",
-        "Drag across the model to see which pieces had to be built again."
+        "The sign had the right name from the start. Look a little closer and you can see the dragons, the drum and the lantern too.",
+        "Drag across the picture to see what we added."
       ],
       [
         "I compared the render with a photo and pointed out that small features made the street recognisable.",
@@ -281,8 +281,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Det første skilt havde det rigtige navn. Dragerne, den hængende tromme og lygten fik stedet til at ligne det, folk kender.",
-        "Træk hen over modellen for at se, hvilke dele der blev bygget om."
+        "Navnet på skiltet var rigtigt fra starten. Kigger du lidt efter, kan du også se dragerne, trommen og lygten.",
+        "Træk i billedet og se, hvad der kom til."
       ],
       [
         "Jeg sammenlignede billedet med et foto og pegede på, at små detaljer gjorde gaden genkendelig.",
@@ -353,8 +353,8 @@ const storyScenes = {
     "counts": [],
     "en": [
       [
-        "A flag stuck straight out when the wind was barely blowing. A bicycle stood upright with nothing to hold it.",
-        "The new flag hangs in folds. The bicycle gets a kickstand."
+        "The flag was flying straight out in barely any wind. And what exactly was holding that bike up?",
+        "Now the flag hangs in folds and the bike has a kickstand."
       ],
       [
         "A complaint about a stiff flag became a test of how the cloth hangs. The other check was support under feet, wheels and objects.",
@@ -369,8 +369,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Et flag stod lige ud, selv om det næsten ikke blæste. En cykel stod oprejst uden støtte.",
-        "Det nye flag hænger i folder. Cyklen får støtteben."
+        "Flaget stod lige ud, selv om det næsten ikke blæste. Og hvad holdt egentlig den cykel oppe?",
+        "Nu hænger flaget i folder, og cyklen har fået et støtteben."
       ],
       [
         "En kommentar om et stift flag blev til en prøve af, hvordan stoffet hænger. Samtidig blev støtten under fødder, hjul og ting tjekket.",
@@ -442,8 +442,8 @@ const storyScenes = {
     ],
     "en": [
       [
-        "The early fireworks filled the sky with big, round bursts. The team wanted the uneven flashes and smoke of a street at New Year.",
-        "In the later picture, the bursts overlap and the trails disappear behind the roofs."
+        "At first the fireworks were big, round bursts with plenty of space between them. I wanted the smoke and the uneven flashes you see on New Year’s Eve.",
+        "Now some bursts overlap and the trails disappear behind the roofs."
       ],
       [
         "The agent checked New Year photos from Copenhagen and compared the test renders from the same view.",
@@ -458,8 +458,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Det tidlige fyrværkeri fyldte himlen med store, runde brag. Holdet ville have de ujævne blink og røgen fra en nytårsgade.",
-        "I det senere billede overlapper bragene, og sporene forsvinder bag tagene."
+        "Fyrværkeriet var først store, runde kugler med god afstand. Jeg ville have røgen og alle de skæve lysglimt, man ser nytårsaften.",
+        "Nu går nogle af bragene ind over hinanden, og raketterne forsvinder bag tagene."
       ],
       [
         "Agenten fandt nytårsfotos fra København og sammenlignede prøvebilleder fra samme synsvinkel.",
@@ -552,8 +552,8 @@ const storyScenes = {
     ],
     "en": [
       [
-        "A yellow bus crosses the bridge. A gull passes over the water. In the snow, tracks show where people have walked.",
-        "Even the boats need signs of use. Compare the ropes and bumpers along the hull."
+        "Look for the yellow bus on the bridge and the gull over the water. In the snow, you can see where people have walked.",
+        "Look along the side of the boat too. We added ropes and fenders."
       ],
       [
         "Agents worked on separate parts of the scene. The boat and bridge work included a bus. Birds and snow tracks had their own builders.",
@@ -568,8 +568,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "En gul bus krydser broen. En måge flyver over vandet. I sneen ses spor efter dem, der er gået forbi.",
-        "Også bådene bærer præg af brug. Sammenlign reb og fendere langs skroget."
+        "Hold øje med den gule bus på broen og mågen over vandet. I sneen kan du se, hvor folk er gået.",
+        "Se også langs siden af båden. Der er kommet reb og fendere på."
       ],
       [
         "Agenterne arbejdede med hver sin del. Arbejdet med både og bro omfattede en bus. Fugle og spor i sneen blev bygget særskilt.",
@@ -694,8 +694,8 @@ const storyScenes = {
     "counts": [],
     "en": [
       [
-        "I chose the places and reviewed the pictures. The agents built the scenes and used my feedback to refine them.",
-        "Step through the diagram to see who did what."
+        "I chose the places. The agents built them in 3D and sent pictures back. I looked through them and asked for another pass when something looked off.",
+        "The diagram shows who did what."
       ],
       [
         "A coordinator split up the work and joined the parts into one scene. Render jobs went into a queue.",
@@ -710,8 +710,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Jeg valgte stederne og gennemgik billederne. Agenterne byggede scenerne og brugte mine kommentarer til at rette dem til.",
-        "Gå gennem diagrammet for at se, hvem der gjorde hvad."
+        "Jeg valgte stederne. Agenterne byggede dem i 3D og sendte billeder tilbage. Jeg kiggede på dem og bad om en ny omgang, når noget så forkert ud.",
+        "Diagrammet viser, hvem der gjorde hvad."
       ],
       [
         "En tovholder delte arbejdet op og samlede delene i én scene. Job til billedberegning kom i en kø.",
@@ -791,8 +791,8 @@ const storyScenes = {
     ],
     "en": [
       [
-        "From a distance, the street looked finished. Close up, roof tiles covered part of a window.",
-        "The team split the picture into squares. Open the grid, then compare the roof before and after the fix."
+        "From a distance, the street looked finished. Zoom in and you could see roof tiles covering part of a window.",
+        "We split the picture into squares and looked at one at a time. Compare the roof before and after."
       ],
       [
         "A second agent inspected crops of the image. Small squares made it possible to give a precise location for a fault.",
@@ -807,8 +807,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "På afstand så gaden færdig ud. Tæt på dækkede tagsten en del af et vindue.",
-        "Holdet delte billedet op i felter. Se felterne, og sammenlign derefter taget før og efter rettelsen."
+        "På afstand så gaden færdig ud. Da vi gik tættere på, lå der tagsten hen over en del af et vindue.",
+        "Vi delte billedet op og kiggede på et felt ad gangen. Prøv at sammenligne taget før og efter."
       ],
       [
         "En anden agent gennemgik udsnit af billedet. Små felter gjorde det muligt at pege præcist på en fejl.",
@@ -1165,8 +1165,8 @@ const storyScenes = {
     ],
     "en": [
       [
-        "In the New Year edition, the camera stays put as Nyhavn goes from midnight fireworks through sunrise and back into evening.",
-        "On a Mac, the wallpaper can change by itself as the sun moves."
+        "Press play and keep your eye on the same spot in Nyhavn. There are fireworks first, then the sun comes up, and eventually it’s evening again.",
+        "On a Mac the wallpaper changes by itself during the day."
       ],
       [
         "Before release, the team looks through the entire day, including the awkward transitions around sunrise and dusk.",
@@ -1181,8 +1181,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "I nytårsudgaven bliver kameraet stående, mens lyset over Nyhavn skifter fra midnatsfyrværkeri til solopgang og tilbage til aften.",
-        "På en Mac kan baggrunden skifte af sig selv, mens solen flytter sig."
+        "Tryk på afspil, og læg mærke til, hvad der sker med lyset på husene. Først er der fyrværkeri. Så kommer solen op, og til sidst bliver det aften igen.",
+        "På en Mac skifter baggrunden selv i løbet af dagen."
       ],
       [
         "Før udgivelse gennemgår holdet hele døgnet, også de svære skift omkring solopgang og skumring.",
@@ -1204,8 +1204,8 @@ const storyScenes = {
     "mode": "wall",
     "en": [
       [
-        "I saved earlier versions of Nyhavn, from the first canal view to the New Year edition.",
-        "Each set shows the same view at different times of day."
+        "I kept the pictures as we went. Here’s the first look down the canal and the fireworks version you can download now.",
+        "Pick a version in the archive to see the same view from morning to night."
       ],
       [
         "Agents could build and test many changes, but missed things in their own pictures. Repeated faces, invented signs and floating parts made it through early checks.",
@@ -1220,8 +1220,8 @@ const storyScenes = {
     ],
     "da": [
       [
-        "Jeg har gemt tidligere udgaver af Nyhavn, fra det første kig ned ad kanalen til udgaven med fyrværkeri.",
-        "I hvert sæt kan du se den samme udsigt på forskellige tidspunkter."
+        "Jeg gemte billederne undervejs. Her er både den første tur ned ad kanalen og den udgave med fyrværkeri, du kan hente nu.",
+        "Vælg en udgave i arkivet, hvis du vil se samme udsigt fra morgen til nat."
       ],
       [
         "Agenterne kunne bygge og prøve mange ændringer, men overså ting i deres egne billeder. Ens ansigter, opdigtede skilte og svævende dele slap forbi de første tjek.",

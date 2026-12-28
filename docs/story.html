@@ -215,6 +215,7 @@
       .story-frame.move { animation: none; }
     }
   </style>
+  <script defer src="sentence-wrap.js"></script>
   <script defer src="story-data.js"></script>
   <script defer src="story-depth.js"></script>
   <script defer src="story-archive.js"></script>
@@ -710,6 +711,7 @@
           count.append(item("dt", language === "da" ? daLabel : enLabel), number);
           return count;
         }));
+        wrapProse(document.querySelectorAll(".chapter-copy p, .depth-entries p"), language);
         drawBar();
       }
 

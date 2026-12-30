@@ -130,8 +130,8 @@ const storyArchive = [
       "Nytår i havnen"
     ],
     "description": [
-      "The interim New Year set joins the new boats, clouds and evening fireworks in one scene.",
-      "Prøvebilleder til nytår med nye både og skyer og fyrværkeri over havnen."
+      "All eighteen New Year images from edition 1.1, joining the rebuilt boats, photo clouds and fireworks in one scene.",
+      "Alle 18 nytårsbilleder fra udgave 1.1 med nye både, fotoskyer og fyrværkeri over havnen."
     ],
     "slots": [
       "00",

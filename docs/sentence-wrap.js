@@ -9,7 +9,7 @@ function wrapProse(paragraphs, language) {
     const sentences = Array.from(segmenter.segment(text.data), ({ segment }) => segment);
     if (sentences.length < 2) continue;
 
-    text.data = sentences.map((sentence, index) => {
+    const wrapped = sentences.map((sentence, index) => {
       // Keep two words together on each side of an internal sentence break.
       if (index > 0) sentence = sentence.replace(/^(\S+) (?=\S)/u, "$1\u00a0");
       if (index < sentences.length - 1) {
@@ -17,5 +17,6 @@ function wrapProse(paragraphs, language) {
       }
       return sentence;
     }).join("");
+    if (wrapped !== text.data) text.data = wrapped;
   }
 }

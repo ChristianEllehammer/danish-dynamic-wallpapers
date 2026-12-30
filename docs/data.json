@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "places": [
   {
    "id": "nyhavn",
@@ -7,6 +7,363 @@
    "city": "København",
    "status": "ready",
    "editions": {
+    "ny": {
+     "frames": [
+      [
+       "img/nyhavn-ny12-00.webp",
+       "night",
+       "img/nyhavn-ny12-00-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-01.webp",
+       "night",
+       "img/nyhavn-ny12-01-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-02.webp",
+       "night",
+       "img/nyhavn-ny12-02-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-03.webp",
+       "dawn",
+       "img/nyhavn-ny12-03-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-04.webp",
+       "dawn",
+       "img/nyhavn-ny12-04-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-05.webp",
+       "sunrise",
+       "img/nyhavn-ny12-05-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-06.webp",
+       "sunrise",
+       "img/nyhavn-ny12-06-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-07.webp",
+       "sunrise",
+       "img/nyhavn-ny12-07-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-08.webp",
+       "morning",
+       "img/nyhavn-ny12-08-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-09.webp",
+       "midday",
+       "img/nyhavn-ny12-09-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-10.webp",
+       "afternoon",
+       "img/nyhavn-ny12-10-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-11.webp",
+       "sunset",
+       "img/nyhavn-ny12-11-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-12.webp",
+       "sunset",
+       "img/nyhavn-ny12-12-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-13.webp",
+       "sunset",
+       "img/nyhavn-ny12-13-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-14.webp",
+       "dusk",
+       "img/nyhavn-ny12-14-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-15.webp",
+       "dusk",
+       "img/nyhavn-ny12-15-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-16.webp",
+       "night",
+       "img/nyhavn-ny12-16-s.webp"
+      ],
+      [
+       "img/nyhavn-ny12-17.webp",
+       "night",
+       "img/nyhavn-ny12-17-s.webp"
+      ]
+     ],
+     "play": [
+      "img/nyhavn-ny12-00.webp",
+      "img/nyhavn-ny12-01.webp",
+      "img/nyhavn-ny12-02.webp",
+      "img/nyhavn-ny12-03.webp",
+      "img/nyhavn-ny12-04.webp",
+      "img/nyhavn-ny12-05.webp",
+      "img/nyhavn-ny12-06.webp",
+      "img/nyhavn-ny12-07.webp",
+      "img/nyhavn-ny12-08.webp",
+      "img/nyhavn-ny12-09.webp",
+      "img/nyhavn-ny12-10.webp",
+      "img/nyhavn-ny12-11.webp",
+      "img/nyhavn-ny12-12.webp",
+      "img/nyhavn-ny12-13.webp",
+      "img/nyhavn-ny12-14.webp",
+      "img/nyhavn-ny12-15.webp",
+      "img/nyhavn-ny12-16.webp",
+      "img/nyhavn-ny12-17.webp"
+     ],
+     "start": 0,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar-1.2.heic",
+     "mb": 67,
+     "version": "1.2",
+     "date": "2026-12-30"
+    },
+    "vinter": {
+     "frames": [
+      [
+       "img/nyhavn-vinter-00.webp",
+       "night",
+       "img/nyhavn-vinter-00-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-01.webp",
+       "night",
+       "img/nyhavn-vinter-01-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-02.webp",
+       "night",
+       "img/nyhavn-vinter-02-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-03.webp",
+       "dawn",
+       "img/nyhavn-vinter-03-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-04.webp",
+       "dawn",
+       "img/nyhavn-vinter-04-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-05.webp",
+       "sunrise",
+       "img/nyhavn-vinter-05-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-06.webp",
+       "sunrise",
+       "img/nyhavn-vinter-06-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-07.webp",
+       "morning",
+       "img/nyhavn-vinter-07-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-08.webp",
+       "morning",
+       "img/nyhavn-vinter-08-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-09.webp",
+       "midday",
+       "img/nyhavn-vinter-09-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-10.webp",
+       "afternoon",
+       "img/nyhavn-vinter-10-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-11.webp",
+       "afternoon",
+       "img/nyhavn-vinter-11-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-12.webp",
+       "sunset",
+       "img/nyhavn-vinter-12-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-13.webp",
+       "sunset",
+       "img/nyhavn-vinter-13-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-14.webp",
+       "dusk",
+       "img/nyhavn-vinter-14-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-15.webp",
+       "dusk",
+       "img/nyhavn-vinter-15-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-16.webp",
+       "night",
+       "img/nyhavn-vinter-16-s.webp"
+      ],
+      [
+       "img/nyhavn-vinter-17.webp",
+       "night",
+       "img/nyhavn-vinter-17-s.webp"
+      ]
+     ],
+     "play": [
+      "img/nyhavn-vinter-00.webp",
+      "img/nyhavn-vinter-01.webp",
+      "img/nyhavn-vinter-02.webp",
+      "img/nyhavn-vinter-03.webp",
+      "img/nyhavn-vinter-04.webp",
+      "img/nyhavn-vinter-05.webp",
+      "img/nyhavn-vinter-06.webp",
+      "img/nyhavn-vinter-07.webp",
+      "img/nyhavn-vinter-08.webp",
+      "img/nyhavn-vinter-09.webp",
+      "img/nyhavn-vinter-10.webp",
+      "img/nyhavn-vinter-11.webp",
+      "img/nyhavn-vinter-12.webp",
+      "img/nyhavn-vinter-13.webp",
+      "img/nyhavn-vinter-14.webp",
+      "img/nyhavn-vinter-15.webp",
+      "img/nyhavn-vinter-16.webp",
+      "img/nyhavn-vinter-17.webp"
+     ],
+     "start": 9,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Vinter.heic",
+     "mb": 62,
+     "version": "1.0",
+     "date": "2026-12-30"
+    },
+    "foraar": {
+     "frames": [
+      [
+       "img/nyhavn-foraar-00.webp",
+       "night",
+       "img/nyhavn-foraar-00-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-01.webp",
+       "night",
+       "img/nyhavn-foraar-01-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-02.webp",
+       "night",
+       "img/nyhavn-foraar-02-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-03.webp",
+       "dawn",
+       "img/nyhavn-foraar-03-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-04.webp",
+       "dawn",
+       "img/nyhavn-foraar-04-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-05.webp",
+       "sunrise",
+       "img/nyhavn-foraar-05-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-06.webp",
+       "sunrise",
+       "img/nyhavn-foraar-06-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-07.webp",
+       "morning",
+       "img/nyhavn-foraar-07-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-08.webp",
+       "morning",
+       "img/nyhavn-foraar-08-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-09.webp",
+       "midday",
+       "img/nyhavn-foraar-09-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-10.webp",
+       "afternoon",
+       "img/nyhavn-foraar-10-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-11.webp",
+       "afternoon",
+       "img/nyhavn-foraar-11-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-12.webp",
+       "sunset",
+       "img/nyhavn-foraar-12-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-13.webp",
+       "sunset",
+       "img/nyhavn-foraar-13-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-14.webp",
+       "dusk",
+       "img/nyhavn-foraar-14-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-15.webp",
+       "dusk",
+       "img/nyhavn-foraar-15-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-16.webp",
+       "night",
+       "img/nyhavn-foraar-16-s.webp"
+      ],
+      [
+       "img/nyhavn-foraar-17.webp",
+       "night",
+       "img/nyhavn-foraar-17-s.webp"
+      ]
+     ],
+     "play": [
+      "img/nyhavn-foraar-00.webp",
+      "img/nyhavn-foraar-01.webp",
+      "img/nyhavn-foraar-02.webp",
+      "img/nyhavn-foraar-03.webp",
+      "img/nyhavn-foraar-04.webp",
+      "img/nyhavn-foraar-05.webp",
+      "img/nyhavn-foraar-06.webp",
+      "img/nyhavn-foraar-07.webp",
+      "img/nyhavn-foraar-08.webp",
+      "img/nyhavn-foraar-09.webp",
+      "img/nyhavn-foraar-10.webp",
+      "img/nyhavn-foraar-11.webp",
+      "img/nyhavn-foraar-12.webp",
+      "img/nyhavn-foraar-13.webp",
+      "img/nyhavn-foraar-14.webp",
+      "img/nyhavn-foraar-15.webp",
+      "img/nyhavn-foraar-16.webp",
+      "img/nyhavn-foraar-17.webp"
+     ],
+     "start": 9,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Foraar.heic",
+     "mb": 64,
+     "version": "1.0",
+     "date": "2026-12-30"
+    },
     "n": {
      "frames": [
       [
@@ -246,132 +603,12 @@
      "version": "1.0",
      "date": "2026-12-25",
      "video": "video/nyhavn-jul-preview.mp4"
-    },
-    "ny": {
-     "frames": [
-      [
-       "img/story/day-00.webp",
-       "night",
-       "img/nyhavn-ny11-00-s.webp"
-      ],
-      [
-       "img/story/day-01.webp",
-       "night",
-       "img/nyhavn-ny11-01-s.webp"
-      ],
-      [
-       "img/story/day-02.webp",
-       "night",
-       "img/nyhavn-ny11-02-s.webp"
-      ],
-      [
-       "img/story/day-03.webp",
-       "dawn",
-       "img/nyhavn-ny11-03-s.webp"
-      ],
-      [
-       "img/story/day-04.webp",
-       "dawn",
-       "img/nyhavn-ny11-04-s.webp"
-      ],
-      [
-       "img/story/day-05.webp",
-       "sunrise",
-       "img/nyhavn-ny11-05-s.webp"
-      ],
-      [
-       "img/story/day-06.webp",
-       "sunrise",
-       "img/nyhavn-ny11-06-s.webp"
-      ],
-      [
-       "img/story/day-07.webp",
-       "sunrise",
-       "img/nyhavn-ny11-07-s.webp"
-      ],
-      [
-       "img/story/day-08.webp",
-       "morning",
-       "img/nyhavn-ny11-08-s.webp"
-      ],
-      [
-       "img/story/day-09.webp",
-       "midday",
-       "img/nyhavn-ny11-09-s.webp"
-      ],
-      [
-       "img/story/day-10.webp",
-       "afternoon",
-       "img/nyhavn-ny11-10-s.webp"
-      ],
-      [
-       "img/story/day-11.webp",
-       "sunset",
-       "img/nyhavn-ny11-11-s.webp"
-      ],
-      [
-       "img/story/day-12.webp",
-       "sunset",
-       "img/nyhavn-ny11-12-s.webp"
-      ],
-      [
-       "img/story/day-13.webp",
-       "sunset",
-       "img/nyhavn-ny11-13-s.webp"
-      ],
-      [
-       "img/story/day-14.webp",
-       "dusk",
-       "img/nyhavn-ny11-14-s.webp"
-      ],
-      [
-       "img/story/day-15.webp",
-       "dusk",
-       "img/nyhavn-ny11-15-s.webp"
-      ],
-      [
-       "img/story/day-16.webp",
-       "night",
-       "img/nyhavn-ny11-16-s.webp"
-      ],
-      [
-       "img/story/day-17.webp",
-       "night",
-       "img/nyhavn-ny11-17-s.webp"
-      ]
-     ],
-     "play": [
-      "img/nyhavn-ny11-00-p.webp",
-      "img/nyhavn-ny11-01-p.webp",
-      "img/nyhavn-ny11-02-p.webp",
-      "img/nyhavn-ny11-03-p.webp",
-      "img/nyhavn-ny11-04-p.webp",
-      "img/nyhavn-ny11-05-p.webp",
-      "img/nyhavn-ny11-06-p.webp",
-      "img/nyhavn-ny11-07-p.webp",
-      "img/nyhavn-ny11-08-p.webp",
-      "img/nyhavn-ny11-09-p.webp",
-      "img/nyhavn-ny11-10-p.webp",
-      "img/nyhavn-ny11-11-p.webp",
-      "img/nyhavn-ny11-12-p.webp",
-      "img/nyhavn-ny11-13-p.webp",
-      "img/nyhavn-ny11-14-p.webp",
-      "img/nyhavn-ny11-15-p.webp",
-      "img/nyhavn-ny11-16-p.webp",
-      "img/nyhavn-ny11-17-p.webp"
-     ],
-     "start": 0,
-     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Nytaar-1.1.heic",
-     "mb": 67,
-     "version": "1.1",
-     "date": "2026-12-28",
-     "video": "video/nyhavn-ny11-preview.mp4"
     }
    },
    "thumb": "img/nyhavn-t.webp",
    "note": {
-    "en": "Downloads for summer, Christmas and New Year.",
-    "da": "Sommer, jul og nytår kan hentes."
+    "en": "Downloads for New Year, winter, spring, summer and Christmas.",
+    "da": "Nytår, vinter, forår, sommer og jul kan hentes."
    }
   },
   {
@@ -4453,6 +4690,12 @@
  ],
  "log": [
   {
+   "date": "2026-12-30",
+   "img": "img/nyhavn-foraar-09-s.webp",
+   "en": "Three updated Nyhavn wallpapers are ready to download: winter in January, spring in April, and New Year 1.2 with the real line 26 electric bus crossing Inderhavnsbroen.",
+   "da": "Tre nye Nyhavn-baggrunde er klar til hentning: vinter i januar, forår i april og nytår 1.2 med den rigtige elbus på linje 26 over Inderhavnsbroen."
+  },
+  {
    "date": "2026-12-28",
    "img": "img/nyhavn-ny11-00-s.webp",
    "en": "You can download the new Nyhavn wallpaper now. It starts with fireworks at midnight. Later in the day you can see the snow on the roofs.",
@@ -4547,16 +4790,16 @@
  ],
  "progress": [
   {
-   "en": "I’ve checked the eighteen images in the January edition and made a test file for the Mac.",
-   "da": "Jeg har set alle 18 januarbilleder igennem og samlet dem i en prøvefil til Mac."
+   "en": "The rebuilt summer edition for August is next, with line 26 on the bridge and outdoor seating along the quay.",
+   "da": "Den nye sommerudgave til august er næst i køen med linje 26 på broen og udeservering langs kajen."
   },
   {
-   "en": "I’m looking through the spring pictures from dawn to dusk. I’m using photos for the sky and checking where the sun sits in April.",
-   "da": "Jeg kigger på forårsbillederne fra morgen til aften. Jeg bruger fotos af himlen og tjekker, hvor solen står i april."
+   "en": "Autumn and a rebuilt Christmas edition follow once August is finished.",
+   "da": "Efterår og en ny juleudgave følger, når august er færdig."
   },
   {
-   "en": "I’m working on the tour boats for the spring and summer scenes.",
-   "da": "Jeg arbejder på de både, der sejler kanalrundfart i forårs- og sommerbillederne."
+   "en": "Animated 3D screen savers come last, once all seasonal wallpapers are complete.",
+   "da": "Animerede 3D-pauseskærme kommer til sidst, når alle årstidernes baggrunde er færdige."
   }
  ],
  "order": [
@@ -4585,7 +4828,7 @@
    "da": "Jul"
   }
  ],
- "order_now": 1,
+ "order_now": 3,
  "order_note": {
   "en": "Christianshavn and Søerne are furthest along. Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
   "da": "Så kommer de andre steder. Christianshavn og Søerne er længst fremme, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."

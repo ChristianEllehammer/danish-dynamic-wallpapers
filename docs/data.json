@@ -4790,48 +4790,48 @@
  ],
  "progress": [
   {
-   "en": "The rebuilt summer edition for August is next, with line 26 on the bridge and outdoor seating along the quay.",
-   "da": "Den nye sommerudgave til august er næst i køen med linje 26 på broen og udeservering langs kajen."
+   "en": "Nyhavn is the showcase and will be finished first: next up are the rebuilt summer edition for August, autumn, an overcast winter edition, and a rebuilt Christmas edition.",
+   "da": "Nyhavn er udstillingsvinduet og bliver gjort helt færdig først: næst kommer den nye sommerudgave til august, efterår, en gråvejrsudgave til vinter og en ny juleudgave."
   },
   {
-   "en": "Autumn and a rebuilt Christmas edition follow once August is finished.",
-   "da": "Efterår og en ny juleudgave følger, når august er færdig."
+   "en": "After Nyhavn, every other place gets winter first — in both a snowy edition and a more typical overcast Danish winter edition — followed by spring, summer, and autumn.",
+   "da": "Efter Nyhavn får alle de andre steder først vinter — både en version med sne og en mere realistisk med dansk gråvejr — og derefter forår, sommer og efterår."
   },
   {
-   "en": "Animated 3D screen savers come last, once all seasonal wallpapers are complete.",
-   "da": "Animerede 3D-pauseskærme kommer til sidst, når alle årstidernes baggrunde er færdige."
+   "en": "Animated 3D screen savers come last, once the wallpapers are done.",
+   "da": "Animerede 3D-pauseskærme kommer til sidst, når baggrundene er færdige."
   }
  ],
  "order": [
   {
-   "en": "New Year",
-   "da": "Nytår"
+   "en": "New Year (Nyhavn)",
+   "da": "Nytår (Nyhavn)"
   },
   {
-   "en": "Winter",
-   "da": "Vinter"
+   "en": "Winter, snow (Nyhavn)",
+   "da": "Vinter med sne (Nyhavn)"
   },
   {
-   "en": "Spring",
-   "da": "Forår"
+   "en": "Spring (Nyhavn)",
+   "da": "Forår (Nyhavn)"
   },
   {
-   "en": "Summer",
-   "da": "Sommer"
+   "en": "Summer, autumn, overcast winter and Christmas (Nyhavn)",
+   "da": "Sommer, efterår, gråvejrsvinter og jul (Nyhavn)"
   },
   {
-   "en": "Autumn",
-   "da": "Efterår"
+   "en": "All other places: winter (snow and overcast)",
+   "da": "Alle andre steder: vinter (sne og gråvejr)"
   },
   {
-   "en": "Christmas",
-   "da": "Jul"
+   "en": "All other places: spring, summer and autumn",
+   "da": "Alle andre steder: forår, sommer og efterår"
   }
  ],
  "order_now": 3,
  "order_note": {
-  "en": "Christianshavn and Søerne are furthest along. Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
-  "da": "Så kommer de andre steder. Christianshavn og Søerne er længst fremme, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
+  "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. Christianshavn and Søerne are furthest along, and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
+  "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Christianshavn og Søerne er længst fremme, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
  },
  "later": {
   "en": "Later I would like to build Børsen together with Christiansborg, its neighbour on the canal. Palads, Dyrehaven, Bakken and Tivoli are on my wish list too. These are only ideas. Nothing has been agreed with anyone, and some of the places need permission first.",

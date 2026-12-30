@@ -370,8 +370,8 @@
    },
    "thumb": "img/nyhavn-t.webp",
    "note": {
-    "en": "New Year 1.1 is ready.",
-    "da": "Nytår 1.1 er klar."
+    "en": "Downloads for summer, Christmas and New Year.",
+    "da": "Sommer, jul og nytår kan hentes."
    }
   },
   {
@@ -624,8 +624,8 @@
     }
    },
    "note": {
-    "en": "Continues after Nyhavn",
-    "da": "Fortsætter efter Nyhavn"
+    "en": "After Nyhavn",
+    "da": "Efter Nyhavn"
    }
   },
   {
@@ -4455,8 +4455,8 @@
   {
    "date": "2026-12-28",
    "img": "img/nyhavn-ny11-00-s.webp",
-   "en": "The new Nyhavn New Year wallpaper is ready. It follows 18 moments from midnight fireworks through winter daylight and back into evening.",
-   "da": "Den nye nytårsbaggrund fra Nyhavn er klar. Den følger 18 tidspunkter fra midnatsfyrværkeri gennem vinterdagen og tilbage til aften."
+   "en": "You can download the new Nyhavn wallpaper now. It starts with fireworks at midnight. Later in the day you can see the snow on the roofs.",
+   "da": "Nu kan du hente den nye nytårsbaggrund fra Nyhavn. Den begynder med fyrværkeri ved midnat. Senere på dagen kan du se sneen på tagene."
   },
   {
    "date": "2026-12-27",
@@ -4522,11 +4522,11 @@
    "b": "img/sl-ild-1227-b.webp",
    "en": [
     "Fireworks",
-    "On the left is version 1.0, where every spark was computed. On the right is the new test, cut out of photographs of New Year’s fireworks in Copenhagen. The colour of the sky and the light on the water follow along."
+    "The first picture uses simulated sparks. The second is a test from 27 December with fireworks cut from photographs taken in Copenhagen. You can see the different light in the smoke and on the water."
    ],
    "da": [
     "Fyrværkeri",
-    "Til venstre er version 1.0, hvor hver gnist blev beregnet. Til højre er den nye test, klippet ud af fotografier af nytårsfyrværkeri i København. Himlens farve og lyset på vandet følger med."
+    "I det første billede er gnisterne beregnet. I prøven fra 27. december er fyrværkeriet klippet ud af fotos fra København. Forskellen ses i røgen og på vandet."
    ],
    "r": 1.538
   },
@@ -4547,32 +4547,16 @@
  ],
  "progress": [
   {
-   "en": "Footprints in the snow where people have walked.",
-   "da": "Fodspor i sneen, hvor folk har gået."
+   "en": "I’ve checked the eighteen images in the January edition and made a test file for the Mac.",
+   "da": "Jeg har set alle 18 januarbilleder igennem og samlet dem i en prøvefil til Mac."
   },
   {
-   "en": "Clouds that look real. Two methods are being tried against each other.",
-   "da": "Skyer, der ser rigtige ud. To metoder bliver prøvet mod hinanden."
+   "en": "I’m looking through the spring pictures from dawn to dusk. I’m using photos for the sky and checking where the sun sits in April.",
+   "da": "Jeg kigger på forårsbillederne fra morgen til aften. Jeg bruger fotos af himlen og tjekker, hvor solen står i april."
   },
   {
-   "en": "Flags: fewer on the masts, the Danish flag at the stern where it belongs, and a better red.",
-   "da": "Flag: færre på masterne, Dannebrog agter på skibet, hvor det hører til, og en bedre rød."
-  },
-  {
-   "en": "A city bus on the bridge in some of the pictures.",
-   "da": "En bybus på broen i nogle af billederne."
-  },
-  {
-   "en": "Birds, and aircraft on their way to and from the airport.",
-   "da": "Fugle, og fly på vej til og fra lufthavnen."
-  },
-  {
-   "en": "Canal tour boats and more sailing boats for spring and summer.",
-   "da": "Kanalrundfartsbåde og flere sejlbåde til forår og sommer."
-  },
-  {
-   "en": "Houses, boats and quay, compared with photographs of the real place. The first round found 25 faults.",
-   "da": "Huse, både og kaj, sammenlignet med fotografier af det rigtige sted. Første runde fandt 25 fejl."
+   "en": "I’m working on the tour boats for the spring and summer scenes.",
+   "da": "Jeg arbejder på de både, der sejler kanalrundfart i forårs- og sommerbillederne."
   }
  ],
  "order": [
@@ -4601,9 +4585,9 @@
    "da": "Jul"
   }
  ],
- "order_now": 0,
+ "order_now": 1,
  "order_note": {
-  "en": "Then come the other places. Christianshavn and Søerne are furthest along, and Søerne becomes three wallpapers: Søpavillonen, Dronning Louises Bro and the Planetarium.",
+  "en": "Christianshavn and Søerne are furthest along. Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
   "da": "Så kommer de andre steder. Christianshavn og Søerne er længst fremme, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
  },
  "later": {

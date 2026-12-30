@@ -3,8 +3,8 @@
   {
    "v": "0.1",
    "d": "2026-12-22",
-   "en": "A street in the right style, seen straight on. Pretty at night, but the houses were invented.",
-   "da": "En gade i den rigtige stil, set lige forfra. Pæn om natten, men husene var fundet på.",
+   "en": "An imagined street by the harbour, seen head-on at night.",
+   "da": "En tegning af en havnegade om natten, set lige forfra.",
    "img": "img/ver-0.webp",
    "thumb": "img/ver-0-t.webp"
   },
@@ -12,7 +12,7 @@
    "v": "0.2",
    "d": "2026-12-23",
    "en": "New angle and the real houses, built from photographs and OpenStreetMap. The sky was still a photo.",
-   "da": "Ny vinkel og de rigtige huse, bygget efter fotos og OpenStreetMap. Himlen var stadig et foto.",
+   "da": "Kameraet blev flyttet ned for enden af kanalen. Husene følger nu fotografier og kortet fra OpenStreetMap.",
    "img": "img/ver-1.webp",
    "thumb": "img/ver-1-t.webp"
   },
@@ -20,7 +20,7 @@
    "v": "0.3",
    "d": "2026-12-24",
    "en": "The photo is gone. Sky and clouds are computed, the sun stands where it does in Copenhagen, and the first new people have moved in.",
-   "da": "Fotoet er væk. Himmel og skyer bliver beregnet, solen står, hvor den står i København, og de første nye mennesker er flyttet ind.",
+   "da": "Vi prøvede at lave himlen og skyerne i Blender. Solen fik den placering, den har over København på det tidspunkt, og der kom folk på kajen.",
    "img": "img/ver-2.webp",
    "thumb": "img/ver-2-t.webp"
   },
@@ -28,7 +28,7 @@
    "v": "0.4",
    "d": "2026-12-24",
    "en": "Flags and parasols hang like cloth, walls have rain marks, and the signs are measured from photos of the street.",
-   "da": "Flag og parasoller hænger som stof, murene har spor af regn, og skiltene er målt efter fotos af gaden.",
+   "da": "Flag og parasoller fik folder. Der kom spor af regn på murene, og skiltene blev lavet efter billeder fra gaden.",
    "img": "img/ver-3.webp",
    "thumb": "img/ver-3-t.webp"
   },
@@ -36,7 +36,7 @@
    "v": "0.5",
    "d": "2026-12-24",
    "en": "Faces, eyes and hair were redone. The far end of the canal now shows the buildings and bridges that are there.",
-   "da": "Ansigter, øjne og hår er lavet om. For enden af kanalen står nu de bygninger og broer, der er der i virkeligheden.",
+   "da": "Jeg bad om nye ansigter, øjne og hår. Vi fik også de rigtige bygninger og broer med for enden af kanalen.",
    "img": "img/ver-4.webp",
    "thumb": "img/ver-4-t.webp"
   },
@@ -44,14 +44,14 @@
    "v": "1.0",
    "d": "2026-12-25",
    "en": "First release. The whole picture was searched for faults, the clouds got sharp edges, and Christmas and New Year came along.",
-   "da": "Første udgivelse. Hele billedet er gennemgået for fejl, skyerne har fået skarpe kanter, og jul og nytår er kommet med.",
+   "da": "Den første udgave til download. Vi gik billederne igennem, arbejdede videre med skyerne og lagde jule- og nytårsudgaverne ud.",
    "img": "img/ver-5.webp",
    "thumb": "img/ver-5-t.webp"
   }
  ],
  "next": {
-  "en": "Version 1.1 for New Year is being made now. You can see the test pictures on the front page.",
-  "da": "Version 1.1 til nytår er i gang nu. Du kan se testbillederne på forsiden."
+  "en": "Version 1.1 of the New Year wallpaper is available on the homepage. The pictures here show the work leading up to it.",
+  "da": "Du kan hente nytårsudgaven 1.1 på forsiden. Her kan du se de billeder, vi lavede før den."
  },
  "challenges": [
   {
@@ -63,8 +63,8 @@
     "Each spark moved the way it should, and the whole thing still looked like a big professional show under a blue sky. Photographs of a real New Year’s night show small, uneven bursts with tails from the street and a lot of smoke. The new fireworks are cut out of those photographs. It is a test picture, and the red tail still ends in front of a roof."
    ],
    "da": [
-    "Fyrværkeri, der stadig lignede en tegning",
-    "Hver gnist bevægede sig rigtigt, og alligevel lignede det et stort, professionelt show under en blå himmel. Fotografier fra en rigtig nytårsnat viser små, skæve brag med haler fra gaden og masser af røg. Det nye fyrværkeri er klippet ud af de fotografier. Det er et testbillede, og den røde hale ender stadig foran et tag."
+    "Fyrværkeriet lignede et show",
+    "Gnisterne fulgte den bane, vi havde regnet ud, og alligevel lignede billedet et planlagt show. På fotos fra nytår i København så man røg og brag tæt på hinanden. Det prøvede vi at få med i næste billede. På prøven ender det røde spor stadig foran taget."
    ],
    "r": 1.538
   },
@@ -77,8 +77,8 @@
     "There were 32 people on Christianshavn, and most of them stood where you couldn’t see them. A map of every spot in view showed where there was room. Now there are 73 by day and 127 at midnight."
    ],
    "da": [
-    "Hvor er menneskerne?",
-    "Der var 32 mennesker på Christianshavn, og de fleste stod, hvor man ikke kunne se dem. Et kort over alle de steder, der er med i billedet, viste, hvor der var plads. Nu er der 73 om dagen og 127 ved midnat."
+    "Hvor blev folk af?",
+    "Vi havde sat 32 personer ind på Christianshavn. De fleste stod uden for billedet eller gemt bag andre ting. Ved at tegne det område op, kameraet kunne se, fandt vi plads til 73 om dagen og 127 ved midnat."
    ],
    "r": 1.538
   },
@@ -91,8 +91,8 @@
     "One model in eight colours filled every rack. Now there are 33 kinds, built from measured parts, with different frames, saddles and baskets. The new picture is a small test in brighter light."
    ],
    "da": [
-    "Den samme cykel igen og igen",
-    "Én model i otte farver fyldte alle stativer. Nu er der 33 slags, bygget af opmålte dele, med forskellige stel, sadler og kurve. Det nye billede er en lille test i lysere vejr."
+    "Den samme cykel",
+    "Alle cyklerne havde samme stel og fandtes i otte farver. Vi lavede 33 forskellige modeller, blandt andet med andre sadler, kurve og stel. Her er en prøve i lysere vejr."
    ],
    "r": 1.538
   },
@@ -105,8 +105,8 @@
     "Every place used photos of skies, so the light on the houses never quite matched. Now the air, the clouds and the sun are computed together, and the same sun lights everything."
    ],
    "da": [
-    "Himlen lignede noget, der var klistret på",
-    "Alle steder brugte fotos af himmel, så lyset på husene passede aldrig helt. Nu bliver luft, skyer og sol beregnet sammen, og den samme sol lyser på det hele."
+    "Lyset på husene",
+    "Da vi satte et himmelfoto ind, passede lyset på husene ikke altid til billedet af himlen. I det her forsøg beregnede vi sollys og skyer sammen."
    ],
    "r": 1.538
   },
@@ -119,8 +119,8 @@
     "Sixteen figures filled the whole street, some of them walking into each other. More than 200 different people took their place, with room between them and bikes on kickstands."
    ],
    "da": [
-    "De samme mennesker overalt",
-    "Seksten figurer fyldte hele gaden, og nogle af dem gik ind i hinanden. Mere end 200 forskellige mennesker har taget deres plads med luft imellem sig og cykler på støtteben."
+    "De samme ansigter",
+    "De samme seksten personer gik igen gennem gaden, og nogle stod så tæt, at de gik ind i hinanden. I næste udgave satte vi over 200 forskellige personer ind og gav dem plads på kajen. Cyklerne fik støtteben."
    ],
    "r": 1.337
   },
@@ -133,8 +133,8 @@
     "It stood straight out with no wind to hold it. The new one is cloth with weight, hung from the pole in a light breeze and left to settle."
    ],
    "da": [
-    "Et flag af pap",
-    "Det stod lige ud, uden at der var vind til at holde det. Det nye er stof med vægt, hængt op på stangen i en let brise."
+    "Flaget stod lige ud",
+    "Det så ud, som om flaget var stift. Vi lod Blender beregne, hvordan stoffet ville hænge på stangen i en let vind."
    ],
    "r": 1.119
   },
@@ -147,8 +147,8 @@
     "The paint was perfect and the glass was flat. The first attempt at wear made the street look abandoned, so most of it was turned down again until it matched photos."
    ],
    "da": [
-    "For pænt til at være sandt",
-    "Malingen var perfekt, og glasset var helt fladt. Første forsøg med slid fik gaden til at se forladt ud, så det meste blev skruet ned igen, indtil det passede med fotos."
+    "Spor af regn og slid",
+    "I begyndelsen var murene rene og ruderne flade. Da vi lagde slid på, kom gaden til at se forladt ud. Vi tog noget af det af igen med fotografierne ved siden af."
    ],
    "r": 1.593
   },
@@ -161,8 +161,8 @@
     "The computer wrote Hong Kong in red letters and was satisfied. The real sign has dragons, a hanging drum and a copper lantern, so it was built again from photos."
    ],
    "da": [
-    "Rigtigt navn, forkert skilt",
-    "Computeren skrev Hong Kong med røde bogstaver og var tilfreds. Det rigtige skilt har drager, en hængende tromle og en kobberlygte, så det blev bygget igen efter fotos."
+    "Skiltet ved Hong Kong",
+    "De røde bogstaver var med fra starten. På billeder af facaden kunne vi også se dragerne, den hængende tromme og kobberlygten. De kom med i næste udgave."
    ],
    "r": 1.495
   },
@@ -176,7 +176,7 @@
    ],
    "da": [
     "Skyer som vat",
-    "De var beregnet for groft til så stort et billede. Med flere detaljer fik de de små, flossede kanter, som rigtige skyer har."
+    "Skyerne fik runde, bløde kanter i det første forsøg. I næste udgave lagde vi flere små ujævnheder ind langs kanterne."
    ],
    "r": 2.091
   },
@@ -189,8 +189,8 @@
     "The sparks were thick and all moved alike. Now each one is slowed by the air, pulled down by gravity and pushed by the wind."
    ],
    "da": [
-    "Fyrværkeri fra en tegnefilm",
-    "Gnisterne var tykke og bevægede sig ens. Nu bliver hver enkelt bremset af luften, trukket ned af tyngdekraften og skubbet af vinden."
+    "Da vi lavede gnisterne i Blender",
+    "Gnisterne var tykke og fulgtes ad. I næste forsøg blev hver gnist bremset af luften, trukket ned af tyngden og skubbet af vinden."
    ],
    "r": 1.538
   },
@@ -203,8 +203,8 @@
     "The first background was a guess. The warehouse, both bridges and the trees now follow photographs of the harbour."
    ],
    "da": [
-    "Hvad er der for enden af kanalen?",
-    "Den første baggrund var et gæt. Pakhuset, begge broer og træerne følger nu fotos af havnen."
+    "For enden af kanalen",
+    "Først gættede vi på, hvad der lå der. Bagefter fandt vi billeder af pakhuset, træerne og de to broer og rettede modellen efter dem."
    ],
    "r": 1.906
   },
@@ -217,8 +217,8 @@
     "Early in the morning in Christianshavn the stern of Kirstine turned white. The paint was as shiny as a window. A duller, older coat brought the name back."
    ],
    "da": [
-    "En båd, der spejlede solen",
-    "Tidligt om morgenen på Christianshavn blev agterenden på Kirstine helt hvid. Malingen var lige så blank som en rude. En mattere, ældre maling fik navnet tilbage."
+    "Navnet på Kirstine",
+    "Morgensolen gjorde agterenden af Kirstine helt hvid på billederne fra Christianshavn. Malingen spejlede lyset som en rude. Da vi gjorde den mattere, kunne man læse navnet igen."
    ],
    "r": 1.538
   }

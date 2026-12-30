@@ -41,6 +41,20 @@ for (const path of ["index.html", "history.html", "credits.html", "story.html"])
   }
 }
 
+const sentenceContext = createContext({ Node: { TEXT_NODE: 3 } });
+runInContext(read("sentence-wrap.js"), sentenceContext, { filename: "sentence-wrap.js" });
+for (const [language, input, expected] of [
+  ["da", "Nyhavn er klar. Den følger solen.", "Nyhavn er\u00a0klar. Den\u00a0følger solen."],
+  ["en", "The winter scene is ready. It follows the sun.", "The winter scene is\u00a0ready. It\u00a0follows the sun."],
+]) {
+  const text = { nodeType: 3, data: input };
+  const paragraph = { firstChild: text, childNodes: [text] };
+  sentenceContext.wrapProse([paragraph], language);
+  assert.equal(text.data, expected);
+  sentenceContext.wrapProse([paragraph], language);
+  assert.equal(text.data, expected);
+}
+
 function checkMedia(value, source) {
   if (value === null || typeof value !== "object") return;
   for (const [field, child] of Object.entries(value)) {

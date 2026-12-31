@@ -724,122 +724,121 @@
     "jul": {
      "frames": [
       [
-       "img/nyhavn-jul-00.webp",
+       "img/nyhavn-jul20-00.webp",
        "night",
-       "img/nyhavn-jul-00-s.webp"
+       "img/nyhavn-jul20-00-s.webp"
       ],
       [
-       "img/nyhavn-jul-01.webp",
+       "img/nyhavn-jul20-01.webp",
        "night",
-       "img/nyhavn-jul-01-s.webp"
+       "img/nyhavn-jul20-01-s.webp"
       ],
       [
-       "img/nyhavn-jul-02.webp",
+       "img/nyhavn-jul20-02.webp",
        "night",
-       "img/nyhavn-jul-02-s.webp"
+       "img/nyhavn-jul20-02-s.webp"
       ],
       [
-       "img/nyhavn-jul-03.webp",
+       "img/nyhavn-jul20-03.webp",
        "dawn",
-       "img/nyhavn-jul-03-s.webp"
+       "img/nyhavn-jul20-03-s.webp"
       ],
       [
-       "img/nyhavn-jul-04.webp",
+       "img/nyhavn-jul20-04.webp",
        "dawn",
-       "img/nyhavn-jul-04-s.webp"
+       "img/nyhavn-jul20-04-s.webp"
       ],
       [
-       "img/nyhavn-jul-05.webp",
+       "img/nyhavn-jul20-05.webp",
        "sunrise",
-       "img/nyhavn-jul-05-s.webp"
+       "img/nyhavn-jul20-05-s.webp"
       ],
       [
-       "img/nyhavn-jul-06.webp",
+       "img/nyhavn-jul20-06.webp",
        "sunrise",
-       "img/nyhavn-jul-06-s.webp"
+       "img/nyhavn-jul20-06-s.webp"
       ],
       [
-       "img/nyhavn-jul-07.webp",
-       "sunrise",
-       "img/nyhavn-jul-07-s.webp"
-      ],
-      [
-       "img/nyhavn-jul-08.webp",
+       "img/nyhavn-jul20-07.webp",
        "morning",
-       "img/nyhavn-jul-08-s.webp"
+       "img/nyhavn-jul20-07-s.webp"
       ],
       [
-       "img/nyhavn-jul-09.webp",
+       "img/nyhavn-jul20-08.webp",
+       "morning",
+       "img/nyhavn-jul20-08-s.webp"
+      ],
+      [
+       "img/nyhavn-jul20-09.webp",
        "midday",
-       "img/nyhavn-jul-09-s.webp"
+       "img/nyhavn-jul20-09-s.webp"
       ],
       [
-       "img/nyhavn-jul-10.webp",
+       "img/nyhavn-jul20-10.webp",
        "afternoon",
-       "img/nyhavn-jul-10-s.webp"
+       "img/nyhavn-jul20-10-s.webp"
       ],
       [
-       "img/nyhavn-jul-11.webp",
+       "img/nyhavn-jul20-11.webp",
+       "afternoon",
+       "img/nyhavn-jul20-11-s.webp"
+      ],
+      [
+       "img/nyhavn-jul20-12.webp",
        "sunset",
-       "img/nyhavn-jul-11-s.webp"
+       "img/nyhavn-jul20-12-s.webp"
       ],
       [
-       "img/nyhavn-jul-12.webp",
+       "img/nyhavn-jul20-13.webp",
        "sunset",
-       "img/nyhavn-jul-12-s.webp"
+       "img/nyhavn-jul20-13-s.webp"
       ],
       [
-       "img/nyhavn-jul-13.webp",
-       "sunset",
-       "img/nyhavn-jul-13-s.webp"
-      ],
-      [
-       "img/nyhavn-jul-14.webp",
+       "img/nyhavn-jul20-14.webp",
        "dusk",
-       "img/nyhavn-jul-14-s.webp"
+       "img/nyhavn-jul20-14-s.webp"
       ],
       [
-       "img/nyhavn-jul-15.webp",
+       "img/nyhavn-jul20-15.webp",
        "dusk",
-       "img/nyhavn-jul-15-s.webp"
+       "img/nyhavn-jul20-15-s.webp"
       ],
       [
-       "img/nyhavn-jul-16.webp",
+       "img/nyhavn-jul20-16.webp",
        "night",
-       "img/nyhavn-jul-16-s.webp"
+       "img/nyhavn-jul20-16-s.webp"
       ],
       [
-       "img/nyhavn-jul-17.webp",
+       "img/nyhavn-jul20-17.webp",
        "night",
-       "img/nyhavn-jul-17-s.webp"
+       "img/nyhavn-jul20-17-s.webp"
       ]
      ],
      "play": [
-      "img/nyhavn-jul-00-p.webp",
-      "img/nyhavn-jul-01-p.webp",
-      "img/nyhavn-jul-02-p.webp",
-      "img/nyhavn-jul-03-p.webp",
-      "img/nyhavn-jul-04-p.webp",
-      "img/nyhavn-jul-05-p.webp",
-      "img/nyhavn-jul-06-p.webp",
-      "img/nyhavn-jul-07-p.webp",
-      "img/nyhavn-jul-08-p.webp",
-      "img/nyhavn-jul-09-p.webp",
-      "img/nyhavn-jul-10-p.webp",
-      "img/nyhavn-jul-11-p.webp",
-      "img/nyhavn-jul-12-p.webp",
-      "img/nyhavn-jul-13-p.webp",
-      "img/nyhavn-jul-14-p.webp",
-      "img/nyhavn-jul-15-p.webp",
-      "img/nyhavn-jul-16-p.webp",
-      "img/nyhavn-jul-17-p.webp"
+      "img/nyhavn-jul20-00.webp",
+      "img/nyhavn-jul20-01.webp",
+      "img/nyhavn-jul20-02.webp",
+      "img/nyhavn-jul20-03.webp",
+      "img/nyhavn-jul20-04.webp",
+      "img/nyhavn-jul20-05.webp",
+      "img/nyhavn-jul20-06.webp",
+      "img/nyhavn-jul20-07.webp",
+      "img/nyhavn-jul20-08.webp",
+      "img/nyhavn-jul20-09.webp",
+      "img/nyhavn-jul20-10.webp",
+      "img/nyhavn-jul20-11.webp",
+      "img/nyhavn-jul20-12.webp",
+      "img/nyhavn-jul20-13.webp",
+      "img/nyhavn-jul20-14.webp",
+      "img/nyhavn-jul20-15.webp",
+      "img/nyhavn-jul20-16.webp",
+      "img/nyhavn-jul20-17.webp"
      ],
-     "start": 16,
-     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Jul.heic",
-     "mb": 88,
-     "version": "1.0",
-     "date": "2026-12-25",
-     "video": "video/nyhavn-jul-preview.mp4"
+     "start": 9,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Jul-2.0.heic",
+     "mb": 65,
+     "version": "2.0",
+     "date": "2026-12-31"
     }
    },
    "thumb": "img/nyhavn-t.webp",
@@ -4928,6 +4927,12 @@
  "log": [
   {
    "date": "2026-12-31",
+   "en": "Nyhavn Christmas 2.0 is ready to download, completing all seven Nyhavn editions. Rebuilt for 24 December with photographed skies, illuminated Christmas tree and gløgg stalls, mast light chains, snow footprints, attached hair and line 26 crossing Nyhavnsbroen.",
+   "da": "Nyhavn Jul 2.0 er klar til download, og dermed er alle syv udgaver af Nyhavn færdige. Genopbygget til den 24. december med fotograferede himle, oplyst juletræ og gløggboder, lyskæder i masterne, snefodspor, fastgjort hår og linje 26 over Nyhavnsbroen.",
+   "img": "img/nyhavn-jul20-00.webp"
+  },
+  {
+   "date": "2026-12-31",
    "en": "Nyhavn overcast winter is ready to download. Built for a typical snow-free Danish January day (26 January) with overcast skies, damp cobblestones, evergreen planters, folded unheated parasols, warm indoor lights, attached hair and line 26 crossing Nyhavnsbroen.",
    "da": "Nyhavn i dansk gråvejrsvinter er klar til download. Bygget til en typisk snefri dansk januardag (26. januar) med overskyede himle, fugtige brosten, stedsegrønne kummer, sammenklappede uopvarmede parasoller, varme vindueslys, fastgjort hår og linje 26 over Nyhavnsbroen.",
    "img": "img/nyhavn-vinter-graa-09.webp"
@@ -5045,12 +5050,12 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is the showcase and nearly complete: only the rebuilt Christmas edition remains before moving on to the rest of the places.",
-   "da": "Nyhavn er udstillingsvinduet og næsten færdig: kun den nye juleudgave mangler, før turen kommer til de øvrige steder."
+   "en": "Nyhavn is complete in all seven editions: New Year, snowy winter, overcast winter, spring, summer, autumn and Christmas.",
+   "da": "Nyhavn er nu færdig i alle syv udgaver: nytår, vinter med sne, vinter i gråvejr, forår, sommer, efterår og jul."
   },
   {
-   "en": "After Nyhavn, every other place gets winter first — in both a snowy edition and a more typical overcast Danish winter edition — followed by spring, summer, and autumn.",
-   "da": "Efter Nyhavn får alle de andre steder først vinter — både en version med sne og en mere realistisk med dansk gråvejr — og derefter forår, sommer og efterår."
+   "en": "Now rolling out winter across the remaining places — starting with Christianshavn in both snowy and overcast editions — followed by spring, summer and autumn.",
+   "da": "Nu ruller vinteren ud til de øvrige steder — med Christianshavn først i både sne og dansk gråvejr — og derefter forår, sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",
@@ -5083,7 +5088,7 @@
    "da": "Alle andre steder: forår, sommer og efterår"
   }
  ],
- "order_now": 3,
+ "order_now": 4,
  "order_note": {
   "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. Christianshavn and Søerne are furthest along, and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
   "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Christianshavn og Søerne er længst fremme, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."

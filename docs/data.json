@@ -953,6 +953,105 @@
       ]
      ]
     },
+    "vinter_graa": {
+     "version": "1.0",
+     "date": "2026-12-31",
+     "mb": 64,
+     "start": 9,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Christianshavn-Vinter-Graavejr.heic",
+     "frames": [
+      [
+       "img/christianshavn2-vinter_graa-00.webp",
+       "night",
+       "img/christianshavn2-vinter_graa-00-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-01.webp",
+       "night",
+       "img/christianshavn2-vinter_graa-01-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-02.webp",
+       "night",
+       "img/christianshavn2-vinter_graa-02-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-03.webp",
+       "dawn",
+       "img/christianshavn2-vinter_graa-03-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-04.webp",
+       "dawn",
+       "img/christianshavn2-vinter_graa-04-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-05.webp",
+       "sunrise",
+       "img/christianshavn2-vinter_graa-05-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-06.webp",
+       "sunrise",
+       "img/christianshavn2-vinter_graa-06-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-07.webp",
+       "morning",
+       "img/christianshavn2-vinter_graa-07-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-08.webp",
+       "morning",
+       "img/christianshavn2-vinter_graa-08-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-09.webp",
+       "midday",
+       "img/christianshavn2-vinter_graa-09-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-10.webp",
+       "afternoon",
+       "img/christianshavn2-vinter_graa-10-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-11.webp",
+       "afternoon",
+       "img/christianshavn2-vinter_graa-11-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-12.webp",
+       "sunset",
+       "img/christianshavn2-vinter_graa-12-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-13.webp",
+       "sunset",
+       "img/christianshavn2-vinter_graa-13-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-14.webp",
+       "dusk",
+       "img/christianshavn2-vinter_graa-14-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-15.webp",
+       "dusk",
+       "img/christianshavn2-vinter_graa-15-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-16.webp",
+       "night",
+       "img/christianshavn2-vinter_graa-16-s.webp"
+      ],
+      [
+       "img/christianshavn2-vinter_graa-17.webp",
+       "night",
+       "img/christianshavn2-vinter_graa-17-s.webp"
+      ]
+     ]
+    },
     "n": {
      "frames": [
       [
@@ -1196,7 +1295,8 @@
     }
    },
    "ready": [
-    "vinter"
+    "vinter",
+    "vinter_graa"
    ]
   },
   {
@@ -5025,6 +5125,12 @@
  "log": [
   {
    "date": "2026-12-31",
+   "en": "Christianshavn Winter (overcast) 1.0 is ready to download — completing both winter editions for Christianshavn. Built for 26 January under grey Danish winter skies with snow removed, damp winter cobbles, bare trees and canal reflections.",
+   "da": "Christianshavn Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver for Christianshavn færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige brosten, nøgne træer og spejlinger i kanalen.",
+   "img": "img/christianshavn2-vinter_graa-09.webp"
+  },
+  {
+   "date": "2026-12-31",
    "en": "Christianshavn Winter (snow) 1.0 is ready to download — the second place to ship at full 5K. Built for 26 January along Christianshavns Kanal looking toward Vor Frelsers Kirke with photographed skies, snow on roofs and boats, bare winter trees and canal reflections.",
    "da": "Christianshavn Vinter (sne) 1.0 er klar til download — det andet sted i fuld 5K. Bygget til den 26. januar langs Christianshavns Kanal med udsigt mod Vor Frelsers Kirke, fotograferede himle, sne på tage og både, nøgne vintertræer og spejlinger i kanalen.",
    "img": "img/christianshavn2-vinter-09.webp"
@@ -5040,15 +5146,15 @@
    "en": "Nyhavn overcast winter is ready to download. Built for a typical snow-free Danish January day (26 January) with overcast skies, damp cobblestones, evergreen planters, folded unheated parasols, warm indoor lights, attached hair and line 26 crossing Nyhavnsbroen.",
    "da": "Nyhavn i dansk gråvejrsvinter er klar til download. Bygget til en typisk snefri dansk januardag (26. januar) med overskyede himle, fugtige brosten, stedsegrønne kummer, sammenklappede uopvarmede parasoller, varme vindueslys, fastgjort hår og linje 26 over Nyhavnsbroen.",
    "img": "img/nyhavn-vinter-graa-09.webp"
-  },
+  }
+ ],
+ "older": [
   {
    "date": "2026-12-31",
    "en": "Nyhavn autumn is ready to download. Built for 20 October with photographed skies, autumn coats, tartan blankets, glowing patio heaters, heather in the planters, attached hair and line 26 crossing Nyhavnsbroen.",
    "da": "Nyhavn i efterår er klar til download. Bygget til den 20. oktober med fotograferede himle, efterårsfrakker, ternede tæpper, varmelamper under parasollerne, lyng i kummerne, fastgjort hår og linje 26 over Nyhavnsbroen.",
    "img": "img/nyhavn-efteraar-09.webp"
-  }
- ],
- "older": [
+  },
   {
    "date": "2026-12-31",
    "img": "img/nyhavn-sommer20-09-s.webp",
@@ -5154,12 +5260,12 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is complete in all seven editions, and Christianshavn Winter (snow) 1.0 is now ready to download as the second place.",
-   "da": "Nyhavn er færdig i alle syv udgaver, og Christianshavn Vinter (sne) 1.0 er nu klar til download som det andet sted."
+   "en": "Nyhavn is complete in all seven editions, and Christianshavn is ready in both winter editions: snow and overcast.",
+   "da": "Nyhavn er færdig i alle syv udgaver, og Christianshavn er nu klar i begge vinterudgaver: sne og dansk gråvejr."
   },
   {
-   "en": "Next up: Christianshavn Winter (overcast) and winter in both snow and overcast across the remaining places, followed by spring, summer and autumn.",
-   "da": "Næste skridt: Christianshavn Vinter (gråvejr) og vinter i både sne og gråvejr til de øvrige steder, derefter forår, sommer og efterår."
+   "en": "Next up: winter in both snow and overcast for Søerne (Dronning Louises Bro) and the remaining places, followed by spring, summer and autumn.",
+   "da": "Næste skridt: vinter i både sne og gråvejr til Søerne (Dronning Louises Bro) og de øvrige steder, derefter forår, sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",

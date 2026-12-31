@@ -483,6 +483,125 @@
      "version": "2.0",
      "date": "2026-12-31"
     },
+    "efteraar": {
+     "frames": [
+      [
+       "img/nyhavn-efteraar-00.webp",
+       "night",
+       "img/nyhavn-efteraar-00-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-01.webp",
+       "night",
+       "img/nyhavn-efteraar-01-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-02.webp",
+       "night",
+       "img/nyhavn-efteraar-02-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-03.webp",
+       "dawn",
+       "img/nyhavn-efteraar-03-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-04.webp",
+       "dawn",
+       "img/nyhavn-efteraar-04-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-05.webp",
+       "sunrise",
+       "img/nyhavn-efteraar-05-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-06.webp",
+       "sunrise",
+       "img/nyhavn-efteraar-06-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-07.webp",
+       "morning",
+       "img/nyhavn-efteraar-07-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-08.webp",
+       "morning",
+       "img/nyhavn-efteraar-08-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-09.webp",
+       "midday",
+       "img/nyhavn-efteraar-09-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-10.webp",
+       "afternoon",
+       "img/nyhavn-efteraar-10-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-11.webp",
+       "afternoon",
+       "img/nyhavn-efteraar-11-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-12.webp",
+       "sunset",
+       "img/nyhavn-efteraar-12-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-13.webp",
+       "sunset",
+       "img/nyhavn-efteraar-13-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-14.webp",
+       "dusk",
+       "img/nyhavn-efteraar-14-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-15.webp",
+       "dusk",
+       "img/nyhavn-efteraar-15-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-16.webp",
+       "night",
+       "img/nyhavn-efteraar-16-s.webp"
+      ],
+      [
+       "img/nyhavn-efteraar-17.webp",
+       "night",
+       "img/nyhavn-efteraar-17-s.webp"
+      ]
+     ],
+     "play": [
+      "img/nyhavn-efteraar-00.webp",
+      "img/nyhavn-efteraar-01.webp",
+      "img/nyhavn-efteraar-02.webp",
+      "img/nyhavn-efteraar-03.webp",
+      "img/nyhavn-efteraar-04.webp",
+      "img/nyhavn-efteraar-05.webp",
+      "img/nyhavn-efteraar-06.webp",
+      "img/nyhavn-efteraar-07.webp",
+      "img/nyhavn-efteraar-08.webp",
+      "img/nyhavn-efteraar-09.webp",
+      "img/nyhavn-efteraar-10.webp",
+      "img/nyhavn-efteraar-11.webp",
+      "img/nyhavn-efteraar-12.webp",
+      "img/nyhavn-efteraar-13.webp",
+      "img/nyhavn-efteraar-14.webp",
+      "img/nyhavn-efteraar-15.webp",
+      "img/nyhavn-efteraar-16.webp",
+      "img/nyhavn-efteraar-17.webp"
+     ],
+     "start": 9,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Efteraar.heic",
+     "mb": 63,
+     "version": "1.0",
+     "date": "2026-12-31"
+    },
     "jul": {
      "frames": [
       [
@@ -4690,6 +4809,12 @@
  "log": [
   {
    "date": "2026-12-31",
+   "en": "Nyhavn autumn is ready to download. Built for 20 October with photographed skies, autumn coats, tartan blankets, glowing patio heaters, heather in the planters, attached hair and line 26 crossing Nyhavnsbroen.",
+   "da": "Nyhavn i efterår er klar til download. Bygget til den 20. oktober med fotograferede himle, efterårsfrakker, ternede tæpper, varmelamper under parasollerne, lyng i kummerne, fastgjort hår og linje 26 over Nyhavnsbroen.",
+   "img": "img/nyhavn-efteraar-09.webp"
+  },
+  {
+   "date": "2026-12-31",
    "img": "img/nyhavn-sommer20-09-s.webp",
    "en": "The rebuilt summer edition of Nyhavn (version 2.0) is ready to download, with August skies, outdoor seating along the quay, warm mast lights at night, and line 26 crossing Nyhavnsbroen.",
    "da": "Den nye sommerudgave af Nyhavn (version 2.0) er klar til hentning med augusthimler, udeservering langs kajen, lyskæder i masterne om aftenen og linje 26 over Nyhavnsbroen."
@@ -4795,8 +4920,8 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is the showcase and is nearly complete: next up are autumn, a realistic overcast winter edition, and a rebuilt Christmas edition.",
-   "da": "Nyhavn er udstillingsvinduet og næsten færdig: næst kommer efterår, en gråvejrsudgave til vinter og en ny juleudgave."
+   "en": "Nyhavn is the showcase and nearly complete: next up are a realistic overcast winter edition and a rebuilt Christmas edition.",
+   "da": "Nyhavn er udstillingsvinduet og næsten færdig: næst kommer en gråvejrsudgave til vinter og en ny juleudgave."
   },
   {
    "en": "After Nyhavn, every other place gets winter first — in both a snowy edition and a more typical overcast Danish winter edition — followed by spring, summer, and autumn.",
@@ -4821,8 +4946,8 @@
    "da": "Forår (Nyhavn)"
   },
   {
-   "en": "Autumn, overcast winter and Christmas (Nyhavn)",
-   "da": "Efterår, gråvejrsvinter og jul (Nyhavn)"
+   "en": "Overcast winter and rebuilt Christmas (Nyhavn)",
+   "da": "Gråvejrsvinter og ny jul (Nyhavn)"
   },
   {
    "en": "All other places: winter (snow and overcast)",

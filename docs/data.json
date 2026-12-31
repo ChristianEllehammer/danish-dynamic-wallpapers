@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "places": [
   {
    "id": "nyhavn",
@@ -367,122 +367,121 @@
     "n": {
      "frames": [
       [
-       "img/nyhavn-n-00.webp",
+       "img/nyhavn-sommer20-00.webp",
        "night",
-       "img/nyhavn-n-00-s.webp"
+       "img/nyhavn-sommer20-00-s.webp"
       ],
       [
-       "img/nyhavn-n-01.webp",
+       "img/nyhavn-sommer20-01.webp",
        "night",
-       "img/nyhavn-n-01-s.webp"
+       "img/nyhavn-sommer20-01-s.webp"
       ],
       [
-       "img/nyhavn-n-02.webp",
+       "img/nyhavn-sommer20-02.webp",
        "night",
-       "img/nyhavn-n-02-s.webp"
+       "img/nyhavn-sommer20-02-s.webp"
       ],
       [
-       "img/nyhavn-n-03.webp",
+       "img/nyhavn-sommer20-03.webp",
        "dawn",
-       "img/nyhavn-n-03-s.webp"
+       "img/nyhavn-sommer20-03-s.webp"
       ],
       [
-       "img/nyhavn-n-04.webp",
+       "img/nyhavn-sommer20-04.webp",
        "dawn",
-       "img/nyhavn-n-04-s.webp"
+       "img/nyhavn-sommer20-04-s.webp"
       ],
       [
-       "img/nyhavn-n-05.webp",
+       "img/nyhavn-sommer20-05.webp",
        "sunrise",
-       "img/nyhavn-n-05-s.webp"
+       "img/nyhavn-sommer20-05-s.webp"
       ],
       [
-       "img/nyhavn-n-06.webp",
+       "img/nyhavn-sommer20-06.webp",
        "sunrise",
-       "img/nyhavn-n-06-s.webp"
+       "img/nyhavn-sommer20-06-s.webp"
       ],
       [
-       "img/nyhavn-n-07.webp",
+       "img/nyhavn-sommer20-07.webp",
        "morning",
-       "img/nyhavn-n-07-s.webp"
+       "img/nyhavn-sommer20-07-s.webp"
       ],
       [
-       "img/nyhavn-n-08.webp",
+       "img/nyhavn-sommer20-08.webp",
        "morning",
-       "img/nyhavn-n-08-s.webp"
+       "img/nyhavn-sommer20-08-s.webp"
       ],
       [
-       "img/nyhavn-n-09.webp",
+       "img/nyhavn-sommer20-09.webp",
        "midday",
-       "img/nyhavn-n-09-s.webp"
+       "img/nyhavn-sommer20-09-s.webp"
       ],
       [
-       "img/nyhavn-n-10.webp",
+       "img/nyhavn-sommer20-10.webp",
        "afternoon",
-       "img/nyhavn-n-10-s.webp"
+       "img/nyhavn-sommer20-10-s.webp"
       ],
       [
-       "img/nyhavn-n-11.webp",
+       "img/nyhavn-sommer20-11.webp",
        "afternoon",
-       "img/nyhavn-n-11-s.webp"
+       "img/nyhavn-sommer20-11-s.webp"
       ],
       [
-       "img/nyhavn-n-12.webp",
+       "img/nyhavn-sommer20-12.webp",
        "sunset",
-       "img/nyhavn-n-12-s.webp"
+       "img/nyhavn-sommer20-12-s.webp"
       ],
       [
-       "img/nyhavn-n-13.webp",
+       "img/nyhavn-sommer20-13.webp",
        "sunset",
-       "img/nyhavn-n-13-s.webp"
+       "img/nyhavn-sommer20-13-s.webp"
       ],
       [
-       "img/nyhavn-n-14.webp",
+       "img/nyhavn-sommer20-14.webp",
        "dusk",
-       "img/nyhavn-n-14-s.webp"
+       "img/nyhavn-sommer20-14-s.webp"
       ],
       [
-       "img/nyhavn-n-15.webp",
+       "img/nyhavn-sommer20-15.webp",
        "dusk",
-       "img/nyhavn-n-15-s.webp"
+       "img/nyhavn-sommer20-15-s.webp"
       ],
       [
-       "img/nyhavn-n-16.webp",
+       "img/nyhavn-sommer20-16.webp",
        "night",
-       "img/nyhavn-n-16-s.webp"
+       "img/nyhavn-sommer20-16-s.webp"
       ],
       [
-       "img/nyhavn-n-17.webp",
+       "img/nyhavn-sommer20-17.webp",
        "night",
-       "img/nyhavn-n-17-s.webp"
+       "img/nyhavn-sommer20-17-s.webp"
       ]
      ],
      "play": [
-      "img/nyhavn-n-00-p.webp",
-      "img/nyhavn-n-01-p.webp",
-      "img/nyhavn-n-02-p.webp",
-      "img/nyhavn-n-03-p.webp",
-      "img/nyhavn-n-04-p.webp",
-      "img/nyhavn-n-05-p.webp",
-      "img/nyhavn-n-06-p.webp",
-      "img/nyhavn-n-07-p.webp",
-      "img/nyhavn-n-08-p.webp",
-      "img/nyhavn-n-09-p.webp",
-      "img/nyhavn-n-10-p.webp",
-      "img/nyhavn-n-11-p.webp",
-      "img/nyhavn-n-12-p.webp",
-      "img/nyhavn-n-13-p.webp",
-      "img/nyhavn-n-14-p.webp",
-      "img/nyhavn-n-15-p.webp",
-      "img/nyhavn-n-16-p.webp",
-      "img/nyhavn-n-17-p.webp"
+      "img/nyhavn-sommer20-00.webp",
+      "img/nyhavn-sommer20-01.webp",
+      "img/nyhavn-sommer20-02.webp",
+      "img/nyhavn-sommer20-03.webp",
+      "img/nyhavn-sommer20-04.webp",
+      "img/nyhavn-sommer20-05.webp",
+      "img/nyhavn-sommer20-06.webp",
+      "img/nyhavn-sommer20-07.webp",
+      "img/nyhavn-sommer20-08.webp",
+      "img/nyhavn-sommer20-09.webp",
+      "img/nyhavn-sommer20-10.webp",
+      "img/nyhavn-sommer20-11.webp",
+      "img/nyhavn-sommer20-12.webp",
+      "img/nyhavn-sommer20-13.webp",
+      "img/nyhavn-sommer20-14.webp",
+      "img/nyhavn-sommer20-15.webp",
+      "img/nyhavn-sommer20-16.webp",
+      "img/nyhavn-sommer20-17.webp"
      ],
-     "start": 10,
-     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn.heic",
-     "mb": 85,
-     "version": "1.0",
-     "date": "2026-12-25",
-     "video": "video/nyhavn-n-preview.mp4"
+     "start": 9,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Nyhavn-Sommer-2.0.heic",
+     "mb": 67,
+     "version": "2.0",
+     "date": "2026-12-31"
     },
     "jul": {
      "frames": [
@@ -4690,6 +4689,12 @@
  ],
  "log": [
   {
+   "date": "2026-12-31",
+   "img": "img/nyhavn-sommer20-09-s.webp",
+   "en": "The rebuilt summer edition of Nyhavn (version 2.0) is ready to download, with August skies, outdoor seating along the quay, warm mast lights at night, and line 26 crossing Nyhavnsbroen.",
+   "da": "Den nye sommerudgave af Nyhavn (version 2.0) er klar til hentning med augusthimler, udeservering langs kajen, lyskæder i masterne om aftenen og linje 26 over Nyhavnsbroen."
+  },
+  {
    "date": "2026-12-30",
    "img": "img/nyhavn-foraar-09-s.webp",
    "en": "Three updated Nyhavn wallpapers are ready to download: winter in January, spring in April, and New Year 1.2 with the real line 26 electric bus crossing Nyhavnsbroen.",
@@ -4790,8 +4795,8 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is the showcase and will be finished first: next up are the rebuilt summer edition for August, autumn, an overcast winter edition, and a rebuilt Christmas edition.",
-   "da": "Nyhavn er udstillingsvinduet og bliver gjort helt færdig først: næst kommer den nye sommerudgave til august, efterår, en gråvejrsudgave til vinter og en ny juleudgave."
+   "en": "Nyhavn is the showcase and is nearly complete: next up are autumn, a realistic overcast winter edition, and a rebuilt Christmas edition.",
+   "da": "Nyhavn er udstillingsvinduet og næsten færdig: næst kommer efterår, en gråvejrsudgave til vinter og en ny juleudgave."
   },
   {
    "en": "After Nyhavn, every other place gets winter first — in both a snowy edition and a more typical overcast Danish winter edition — followed by spring, summer, and autumn.",
@@ -4816,8 +4821,8 @@
    "da": "Forår (Nyhavn)"
   },
   {
-   "en": "Summer, autumn, overcast winter and Christmas (Nyhavn)",
-   "da": "Sommer, efterår, gråvejrsvinter og jul (Nyhavn)"
+   "en": "Autumn, overcast winter and Christmas (Nyhavn)",
+   "da": "Efterår, gråvejrsvinter og jul (Nyhavn)"
   },
   {
    "en": "All other places: winter (snow and overcast)",

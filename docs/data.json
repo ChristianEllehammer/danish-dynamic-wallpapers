@@ -1800,8 +1800,107 @@
    "name": "Operaen",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/opera2-t.webp",
+   "thumb": "img/opera2-vinter-t.webp",
    "editions": {
+    "vinter": {
+     "version": "1.0",
+     "date": "2026-12-31",
+     "mb": 61,
+     "start": 9,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Operaen-Vinter-Sne.heic",
+     "frames": [
+      [
+       "img/opera2-vinter-00.webp",
+       "night",
+       "img/opera2-vinter-00-s.webp"
+      ],
+      [
+       "img/opera2-vinter-01.webp",
+       "night",
+       "img/opera2-vinter-01-s.webp"
+      ],
+      [
+       "img/opera2-vinter-02.webp",
+       "night",
+       "img/opera2-vinter-02-s.webp"
+      ],
+      [
+       "img/opera2-vinter-03.webp",
+       "dawn",
+       "img/opera2-vinter-03-s.webp"
+      ],
+      [
+       "img/opera2-vinter-04.webp",
+       "dawn",
+       "img/opera2-vinter-04-s.webp"
+      ],
+      [
+       "img/opera2-vinter-05.webp",
+       "sunrise",
+       "img/opera2-vinter-05-s.webp"
+      ],
+      [
+       "img/opera2-vinter-06.webp",
+       "sunrise",
+       "img/opera2-vinter-06-s.webp"
+      ],
+      [
+       "img/opera2-vinter-07.webp",
+       "morning",
+       "img/opera2-vinter-07-s.webp"
+      ],
+      [
+       "img/opera2-vinter-08.webp",
+       "morning",
+       "img/opera2-vinter-08-s.webp"
+      ],
+      [
+       "img/opera2-vinter-09.webp",
+       "midday",
+       "img/opera2-vinter-09-s.webp"
+      ],
+      [
+       "img/opera2-vinter-10.webp",
+       "afternoon",
+       "img/opera2-vinter-10-s.webp"
+      ],
+      [
+       "img/opera2-vinter-11.webp",
+       "afternoon",
+       "img/opera2-vinter-11-s.webp"
+      ],
+      [
+       "img/opera2-vinter-12.webp",
+       "sunset",
+       "img/opera2-vinter-12-s.webp"
+      ],
+      [
+       "img/opera2-vinter-13.webp",
+       "sunset",
+       "img/opera2-vinter-13-s.webp"
+      ],
+      [
+       "img/opera2-vinter-14.webp",
+       "dusk",
+       "img/opera2-vinter-14-s.webp"
+      ],
+      [
+       "img/opera2-vinter-15.webp",
+       "dusk",
+       "img/opera2-vinter-15-s.webp"
+      ],
+      [
+       "img/opera2-vinter-16.webp",
+       "night",
+       "img/opera2-vinter-16-s.webp"
+      ],
+      [
+       "img/opera2-vinter-17.webp",
+       "night",
+       "img/opera2-vinter-17-s.webp"
+      ]
+     ]
+    },
     "n": {
      "frames": [
       [
@@ -2087,7 +2186,10 @@
      ],
      "start": 0
     }
-   }
+   },
+   "ready": [
+    "vinter"
+   ]
   },
   {
    "id": "rosenborg",
@@ -5327,6 +5429,12 @@
  "log": [
   {
    "date": "2026-12-31",
+   "en": "Operaen Winter (snow) 1.0 is ready to download — the fourth place to ship at full 5K. Built for 26 January at Holmen looking across the snow-covered waterfront plaza toward the Copenhagen Opera House, with photographed winter skies, bare trees, warm auditorium lighting, wooden ships and the harbour bus.",
+   "da": "Operaen Vinter (sne) 1.0 er klar til download — det fjerde sted i fuld 5K. Bygget til den 26. januar på Holmen over den snedækkede forplads mod Operaen med fotograferede vinterhimle, nøgne træer, varmt lys under taget, træskibe og havnebussen.",
+   "img": "img/opera2-vinter-09.webp"
+  },
+  {
+   "date": "2026-12-31",
    "en": "Søerne Winter (overcast) 1.0 is ready to download — completing both winter editions for Dronning Louises Bro and Peblinge Sø. Built for 26 January under grey Danish winter skies with snow removed, damp stone and asphalt, cyclists, pedestrians and lake reflections.",
    "da": "Søerne Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver for Dronning Louises Bro og Peblinge Sø færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige sten og asfalt, cyklister, fodgængere og spejlinger i søen.",
    "img": "img/soerne2-vinter_graa-09.webp"
@@ -5342,15 +5450,15 @@
    "en": "Christianshavn Winter (overcast) 1.0 is ready to download — completing both winter editions for Christianshavn. Built for 26 January under grey Danish winter skies with snow removed, damp winter cobbles, bare trees and canal reflections.",
    "da": "Christianshavn Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver for Christianshavn færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige brosten, nøgne træer og spejlinger i kanalen.",
    "img": "img/christianshavn2-vinter_graa-09.webp"
-  },
+  }
+ ],
+ "older": [
   {
    "date": "2026-12-31",
    "en": "Christianshavn Winter (snow) 1.0 is ready to download — the second place to ship at full 5K. Built for 26 January along Christianshavns Kanal looking toward Vor Frelsers Kirke with photographed skies, snow on roofs and boats, bare winter trees and canal reflections.",
    "da": "Christianshavn Vinter (sne) 1.0 er klar til download — det andet sted i fuld 5K. Bygget til den 26. januar langs Christianshavns Kanal med udsigt mod Vor Frelsers Kirke, fotograferede himle, sne på tage og både, nøgne vintertræer og spejlinger i kanalen.",
    "img": "img/christianshavn2-vinter-09.webp"
-  }
- ],
- "older": [
+  },
   {
    "date": "2026-12-31",
    "en": "Nyhavn Christmas 2.0 is ready to download, completing all seven Nyhavn editions. Rebuilt for 24 December with photographed skies, illuminated Christmas tree and gløgg stalls, mast light chains, snow footprints, attached hair and line 26 crossing Nyhavnsbroen.",
@@ -5474,12 +5582,12 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is complete in all seven editions, and both Christianshavn and Søerne (Dronning Louises Bro) are now ready in both winter editions: snow and overcast.",
-   "da": "Nyhavn er færdig i alle syv udgaver, og både Christianshavn og Søerne (Dronning Louises Bro) er nu klar i begge vinterudgaver: sne og dansk gråvejr."
+   "en": "Nyhavn is complete in all seven editions, Christianshavn and Søerne are ready in both winter editions, and Operaen Winter (snow) 1.0 is now ready to download as the fourth place.",
+   "da": "Nyhavn er færdig i alle syv udgaver, Christianshavn og Søerne er klar i begge vinterudgaver, og Operaen Vinter (sne) 1.0 er nu klar til download som det fjerde sted."
   },
   {
-   "en": "Next up: winter in both snow and overcast for Operaen, Rosenborg and the remaining places, followed by spring, summer and autumn.",
-   "da": "Næste skridt: vinter i både sne og gråvejr til Operaen, Rosenborg og de øvrige steder, derefter forår, sommer og efterår."
+   "en": "Next up: Operaen Winter (overcast) and winter in both snow and overcast for Rosenborg and the remaining places, followed by spring, summer and autumn.",
+   "da": "Næste skridt: Operaen Vinter (gråvejr) og vinter i både sne og gråvejr til Rosenborg og de øvrige steder, derefter forår, sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",

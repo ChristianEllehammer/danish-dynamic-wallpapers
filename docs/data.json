@@ -4440,8 +4440,127 @@
    "name": "CopenHill",
    "city": "København",
    "status": "waiting",
-   "thumb": "img/copenhill2-t.webp",
+   "thumb": "img/copenhill2-vinter_graa-t.webp",
    "editions": {
+    "vinter_graa": {
+     "frames": [
+      [
+       "img/copenhill2-vinter_graa-00.webp",
+       "night",
+       "img/copenhill2-vinter_graa-00-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-01.webp",
+       "night",
+       "img/copenhill2-vinter_graa-01-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-02.webp",
+       "night",
+       "img/copenhill2-vinter_graa-02-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-03.webp",
+       "dawn",
+       "img/copenhill2-vinter_graa-03-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-04.webp",
+       "dawn",
+       "img/copenhill2-vinter_graa-04-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-05.webp",
+       "sunrise",
+       "img/copenhill2-vinter_graa-05-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-06.webp",
+       "sunrise",
+       "img/copenhill2-vinter_graa-06-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-07.webp",
+       "morning",
+       "img/copenhill2-vinter_graa-07-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-08.webp",
+       "morning",
+       "img/copenhill2-vinter_graa-08-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-09.webp",
+       "midday",
+       "img/copenhill2-vinter_graa-09-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-10.webp",
+       "afternoon",
+       "img/copenhill2-vinter_graa-10-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-11.webp",
+       "afternoon",
+       "img/copenhill2-vinter_graa-11-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-12.webp",
+       "sunset",
+       "img/copenhill2-vinter_graa-12-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-13.webp",
+       "sunset",
+       "img/copenhill2-vinter_graa-13-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-14.webp",
+       "dusk",
+       "img/copenhill2-vinter_graa-14-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-15.webp",
+       "dusk",
+       "img/copenhill2-vinter_graa-15-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-16.webp",
+       "night",
+       "img/copenhill2-vinter_graa-16-s.webp"
+      ],
+      [
+       "img/copenhill2-vinter_graa-17.webp",
+       "night",
+       "img/copenhill2-vinter_graa-17-s.webp"
+      ]
+     ],
+     "play": [
+      "img/copenhill2-vinter_graa-00.webp",
+      "img/copenhill2-vinter_graa-01.webp",
+      "img/copenhill2-vinter_graa-02.webp",
+      "img/copenhill2-vinter_graa-03.webp",
+      "img/copenhill2-vinter_graa-04.webp",
+      "img/copenhill2-vinter_graa-05.webp",
+      "img/copenhill2-vinter_graa-06.webp",
+      "img/copenhill2-vinter_graa-07.webp",
+      "img/copenhill2-vinter_graa-08.webp",
+      "img/copenhill2-vinter_graa-09.webp",
+      "img/copenhill2-vinter_graa-10.webp",
+      "img/copenhill2-vinter_graa-11.webp",
+      "img/copenhill2-vinter_graa-12.webp",
+      "img/copenhill2-vinter_graa-13.webp",
+      "img/copenhill2-vinter_graa-14.webp",
+      "img/copenhill2-vinter_graa-15.webp",
+      "img/copenhill2-vinter_graa-16.webp",
+      "img/copenhill2-vinter_graa-17.webp"
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-01",
+     "mb": 59,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-CopenHill-Vinter-Graavejr.heic"
+    },
     "n": {
      "frames": [
       [
@@ -4727,7 +4846,10 @@
      ],
      "start": 0
     }
-   }
+   },
+   "ready": [
+    "vinter_graa"
+   ]
   },
   {
    "id": "aaen",
@@ -6496,6 +6618,12 @@
  ],
  "log": [
   {
+   "date": "2027-01-01",
+   "img": "img/copenhill2-vinter_graa-09.webp",
+   "en": "CopenHill Winter (overcast) 1.0 is ready to download — the ninth place to ship at full 5K, making all nine Copenhagen places downloadable. Built for 26 January without snow, with overcast winter skies, the green dry ski slope and climbing wall, bare shoreline trees, winter steam plume, moored boats, swans and harbour reflections.",
+   "da": "CopenHill Vinter (gråvejr) 1.0 er klar til download — det niende sted i fuld 5K, så alle ni steder i København nu kan hentes. Bygget til den 26. januar uden sne med overskyede vinterhimle, den grønne kunstskibakke og klatrevæggen, nøgne kysttræer, dampfane fra skorstenen, fortøjede både, svaner og spejlinger i havnen."
+  },
+  {
    "date": "2026-12-31",
    "img": "img/langelinie2-vinter_graa-09.webp",
    "en": "Langelinie Winter (overcast) 1.0 is ready to download — completing both winter editions for St Alban’s Church, the Gefion Fountain and Kastellet’s moat. Built for 26 January without snow, with damp stone and pantile roofs, overcast winter skies, dormant reeds, bare trees, winter visitors on Gefionbroen, swans and ducks.",
@@ -6512,15 +6640,15 @@
    "img": "img/amalien2-vinter_graa-09.webp",
    "en": "Amalienborg Winter (overcast) 1.0 is ready to download — completing both winter editions for the royal palace square. Built for 26 January without snow, with damp reddish granite setts, overcast winter skies, Frederik V’s equestrian statue, Royal Lifeguards by the red sentry boxes, winter visitors, pigeons and Dannebrog flying during daylight hours.",
    "da": "Amalienborg Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til slotspladsen. Bygget til den 26. januar uden sne med fugtige rødlige granitbrosten, overskyede vinterhimle, rytterstatuen af Frederik V, livgardere ved de røde skilderhuse, vintergæster, duer og Dannebrog i dagtimerne."
-  },
+  }
+ ],
+ "older": [
   {
    "date": "2026-12-31",
    "img": "img/amalien2-vinter-09.webp",
    "en": "Amalienborg Winter (snow) 1.0 is ready to download — the seventh place to ship at full 5K. Built for 26 January across the octagonal palace square toward the Marble Church dome, with snow-covered roofs and square, Frederik V’s equestrian statue, Royal Lifeguards by the red sentry boxes, winter visitors, pigeons and Dannebrog flying during daylight hours.",
    "da": "Amalienborg Vinter (sne) 1.0 er klar til download — det syvende sted i fuld 5K. Bygget til den 26. januar over den ottekantede slotsplads mod Marmorkirkens kuppel med snedækkede tage og plads, rytterstatuen af Frederik V, livgardere ved de røde skilderhuse, vintergæster, duer og Dannebrog i dagtimerne."
-  }
- ],
- "older": [
+  },
   {
    "date": "2026-12-31",
    "img": "img/aerial2-vinter_graa-09.webp",
@@ -6704,12 +6832,12 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is complete in all seven editions, and Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg and Langelinie are now all ready in both winter editions: snow and overcast.",
-   "da": "Nyhavn er færdig i alle syv udgaver, og Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg og Langelinie er nu alle klar i begge vinterudgaver: sne og gråvejr."
+   "en": "Nyhavn is complete in all seven editions; Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg and Langelinie are ready in both winter editions (snow and overcast), and CopenHill is now ready in Winter (overcast).",
+   "da": "Nyhavn er færdig i alle syv udgaver; Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg og Langelinie er klar i begge vinterudgaver (sne og gråvejr), og CopenHill er nu klar i Vinter (gråvejr)."
   },
   {
-   "en": "Next up: winter in both snow and overcast for CopenHill and the Aarhus places, followed by spring, summer and autumn.",
-   "da": "Næste skridt: vinter med både sne og gråvejr til CopenHill og stederne i Aarhus, fulgt af forår, sommer og efterår."
+   "en": "Next up: Winter (snow) for CopenHill, then winter in both snow and overcast for all six Aarhus places, followed by spring, summer and autumn.",
+   "da": "Næste skridt: Vinter (sne) til CopenHill, derefter vinter med både sne og gråvejr til alle seks steder i Aarhus, fulgt af forår, sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",
@@ -6744,8 +6872,8 @@
  ],
  "order_now": 4,
  "order_note": {
-  "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg and Langelinie are now ready in both winter editions, and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
-  "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg og Langelinie er nu klar i begge vinterudgaver, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
+  "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg and Langelinie are ready in both winter editions, CopenHill is now ready in Winter (overcast), and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
+  "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Christianshavn, Søerne, Operaen, Rosenborg Slot, Fra luften, Amalienborg og Langelinie er klar i begge vinterudgaver, CopenHill er nu klar i Vinter (gråvejr), og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
  },
  "later": {
   "en": "Later I would like to build Børsen together with Christiansborg, its neighbour on the canal. Palads, Dyrehaven, Bakken and Tivoli are on my wish list too. These are only ideas. Nothing has been agreed with anyone, and some of the places need permission first.",

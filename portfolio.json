@@ -6,10 +6,10 @@
   },
   "stage": "in development",
   "highlight": {
-    "en": "Langelinie is now ready in both snowy and overcast winter, alongside Nyhavn, Christianshavn, Søerne, Operaen, Rosenborg, Fra luften and Amalienborg.",
-    "da": "Langelinie er nu klar i både sne og gråvejr sammen med Nyhavn, Christianshavn, Søerne, Operaen, Rosenborg, Fra luften og Amalienborg."
+    "en": "Every Copenhagen location is now ready to download, from Nyhavn and Christianshavn to Amalienborg, Langelinie and CopenHill.",
+    "da": "Alle motiverne i København kan nu hentes, fra Nyhavn og Christianshavn til Amalienborg, Langelinie og CopenHill."
   },
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "url": "https://christianellehammer.github.io/danish-dynamic-wallpapers/",
   "code": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers"
 }

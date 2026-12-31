@@ -2,7 +2,7 @@
   "name": "Danish Dynamic Wallpapers",
   "summary": { "en": "Free Mac wallpapers of Denmark. The view changes throughout the day.", "da": "Gratis Mac-baggrunde fra Danmark. Billedet skifter i løbet af døgnet." },
   "stage": "in development",
-  "highlight": { "en": "Nyhavn is ready in seven editions, now including overcast Danish winter with line 26.", "da": "Nyhavn er klar i syv udgaver, nu også vinter i dansk gråvejr med linje 26." },
+  "highlight": { "en": "All seven Nyhavn editions are ready, including rebuilt Christmas 2.0 and overcast winter.", "da": "Alle syv Nyhavn-udgaver er klar, inkl. ny jul 2.0 og dansk gråvejrsvinter." },
   "updated": "2026-12-31",
   "url": "https://christianellehammer.github.io/danish-dynamic-wallpapers/",
   "code": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers"

@@ -7656,8 +7656,127 @@
    "name": "ARoS",
    "city": "Aarhus",
    "status": "waiting",
-   "thumb": "img/aros2-t.webp",
+   "thumb": "img/aros2-vinter-t.webp",
    "editions": {
+    "vinter": {
+     "frames": [
+      [
+       "img/aros2-vinter-00.webp",
+       "night",
+       "img/aros2-vinter-00-s.webp"
+      ],
+      [
+       "img/aros2-vinter-01.webp",
+       "night",
+       "img/aros2-vinter-01-s.webp"
+      ],
+      [
+       "img/aros2-vinter-02.webp",
+       "night",
+       "img/aros2-vinter-02-s.webp"
+      ],
+      [
+       "img/aros2-vinter-03.webp",
+       "dawn",
+       "img/aros2-vinter-03-s.webp"
+      ],
+      [
+       "img/aros2-vinter-04.webp",
+       "dawn",
+       "img/aros2-vinter-04-s.webp"
+      ],
+      [
+       "img/aros2-vinter-05.webp",
+       "sunrise",
+       "img/aros2-vinter-05-s.webp"
+      ],
+      [
+       "img/aros2-vinter-06.webp",
+       "sunrise",
+       "img/aros2-vinter-06-s.webp"
+      ],
+      [
+       "img/aros2-vinter-07.webp",
+       "morning",
+       "img/aros2-vinter-07-s.webp"
+      ],
+      [
+       "img/aros2-vinter-08.webp",
+       "morning",
+       "img/aros2-vinter-08-s.webp"
+      ],
+      [
+       "img/aros2-vinter-09.webp",
+       "midday",
+       "img/aros2-vinter-09-s.webp"
+      ],
+      [
+       "img/aros2-vinter-10.webp",
+       "afternoon",
+       "img/aros2-vinter-10-s.webp"
+      ],
+      [
+       "img/aros2-vinter-11.webp",
+       "afternoon",
+       "img/aros2-vinter-11-s.webp"
+      ],
+      [
+       "img/aros2-vinter-12.webp",
+       "sunset",
+       "img/aros2-vinter-12-s.webp"
+      ],
+      [
+       "img/aros2-vinter-13.webp",
+       "sunset",
+       "img/aros2-vinter-13-s.webp"
+      ],
+      [
+       "img/aros2-vinter-14.webp",
+       "dusk",
+       "img/aros2-vinter-14-s.webp"
+      ],
+      [
+       "img/aros2-vinter-15.webp",
+       "dusk",
+       "img/aros2-vinter-15-s.webp"
+      ],
+      [
+       "img/aros2-vinter-16.webp",
+       "night",
+       "img/aros2-vinter-16-s.webp"
+      ],
+      [
+       "img/aros2-vinter-17.webp",
+       "night",
+       "img/aros2-vinter-17-s.webp"
+      ]
+     ],
+     "play": [
+      "img/aros2-vinter-00.webp",
+      "img/aros2-vinter-01.webp",
+      "img/aros2-vinter-02.webp",
+      "img/aros2-vinter-03.webp",
+      "img/aros2-vinter-04.webp",
+      "img/aros2-vinter-05.webp",
+      "img/aros2-vinter-06.webp",
+      "img/aros2-vinter-07.webp",
+      "img/aros2-vinter-08.webp",
+      "img/aros2-vinter-09.webp",
+      "img/aros2-vinter-10.webp",
+      "img/aros2-vinter-11.webp",
+      "img/aros2-vinter-12.webp",
+      "img/aros2-vinter-13.webp",
+      "img/aros2-vinter-14.webp",
+      "img/aros2-vinter-15.webp",
+      "img/aros2-vinter-16.webp",
+      "img/aros2-vinter-17.webp"
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-01",
+     "mb": 57,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Aarhus-ARoS-Vinter-Sne.heic"
+    },
     "n": {
      "frames": [
       [
@@ -7943,10 +8062,19 @@
      ],
      "start": 0
     }
-   }
+   },
+   "ready": [
+    "vinter"
+   ]
   }
  ],
  "log": [
+  {
+   "date": "2027-01-01",
+   "img": "img/aros2-vinter-09.webp",
+   "en": "ARoS Aarhus Kunstmuseum Winter (snow) 1.0 is ready to download — making all fifteen places across Copenhagen and Aarhus downloadable at full 5K. Built for 26 January looking south along snow-covered Vester Allé toward the brick museum facade, glass museum street, Your rainbow panorama with visitors inside the glowing glass ring, bare winter trees, winter visitors and winter skies.",
+   "da": "ARoS Aarhus Kunstmuseum Vinter (sne) 1.0 er klar til download — nu kan alle femten steder i København og Aarhus hentes i fuld 5K. Bygget til den 26. januar mod syd langs det snedækkede Vester Allé mod museets teglstensfacade, glasstrøget, Your rainbow panorama med gæster i den lysende glasring, nøgne vintertræer, vintergæster og vinterhimle."
+  },
   {
    "date": "2027-01-01",
    "img": "img/moesgaard2-vinter_graa-09.webp",
@@ -7964,12 +8092,6 @@
    "img": "img/domkirken2-vinter_graa-09.webp",
    "en": "Aarhus Domkirke Winter (overcast) 1.0 is ready to download — completing both winter editions for Store Torv. Built for 26 January without snow toward the red-brick west front, clock and green copper spire of Aarhus Cathedral, with damp cobblestones and paving bands, suspended street lamps, bare winter trees, evergreen planters, winter visitors, pigeons and overcast winter skies.",
    "da": "Aarhus Domkirke Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til Store Torv. Bygget til den 26. januar uden sne mod Aarhus Domkirkes røde teglstensfacade, tårnur og grønne kobberspir med fugtige brosten og belægningsbånd, ophængte gadelamper, nøgne vintertræer, stedsegrønne plantekasser, vintergæster, duer og overskyede vinterhimle."
-  },
-  {
-   "date": "2027-01-01",
-   "img": "img/domkirken2-vinter-09.webp",
-   "en": "Aarhus Domkirke Winter (snow) 1.0 is ready to download — the thirteenth place to ship at full 5K and the fourth in Aarhus. Built for 26 January down Store Torv toward the red-brick west front, clock and green copper spire of Aarhus Cathedral, with snow-covered paving, suspended street lamps, bare winter trees, evergreen planters, winter visitors, pigeons and winter skies.",
-   "da": "Aarhus Domkirke Vinter (sne) 1.0 er klar til download — det trettende sted i fuld 5K og det fjerde i Aarhus. Bygget til den 26. januar ned ad Store Torv mod Aarhus Domkirkes røde teglstensfacade, tårnur og grønne kobberspir med snedækket torv, ophængte gadelamper, nøgne vintertræer, stedsegrønne plantekasser, vintergæster, duer og vinterhimle."
   }
  ],
  "older": [
@@ -8222,12 +8344,12 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is complete in all seven editions, and all eight other Copenhagen places plus Åen, Isbjerget, Den Gamle By, Aarhus Domkirke and Moesgaard Museum in Aarhus are ready in both winter editions.",
-   "da": "Nyhavn er færdig i alle syv udgaver, og alle otte øvrige steder i København samt Åen, Isbjerget, Den Gamle By, Aarhus Domkirke og Moesgaard Museum i Aarhus er klar i begge vinterudgaver."
+   "en": "All fifteen places across Copenhagen and Aarhus are now downloadable at full 5K: Nyhavn is complete in all seven editions, all eight other Copenhagen places plus Åen, Isbjerget, Den Gamle By, Aarhus Domkirke and Moesgaard Museum are ready in both winter editions, and ARoS now has Winter (snow).",
+   "da": "Alle femten steder i København og Aarhus kan nu hentes i fuld 5K: Nyhavn er færdig i alle syv udgaver, alle otte øvrige steder i København samt Åen, Isbjerget, Den Gamle By, Aarhus Domkirke og Moesgaard Museum er klar i begge vinterudgaver, og ARoS har nu Vinter (sne)."
   },
   {
-   "en": "Next up: both winter editions for ARoS — the final place to complete winter across all fifteen locations — followed by spring, summer and autumn.",
-   "da": "Næste skridt: begge vinterudgaver til ARoS — det sidste sted før alle femten steder er færdige i vinter — og derefter forår, sommer og efterår."
+   "en": "Next up: Winter (overcast) for ARoS — the final edition to finish winter across all fifteen locations — followed by spring, summer and autumn.",
+   "da": "Næste skridt: Vinter (gråvejr) til ARoS — den sidste udgave før alle femten steder er færdige i vinter — og derefter forår, sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",
@@ -8262,8 +8384,8 @@
  ],
  "order_now": 4,
  "order_note": {
-  "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. All nine Copenhagen places plus Åen, Isbjerget, Den Gamle By, Aarhus Domkirke and Moesgaard Museum in Aarhus are complete in winter, and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
-  "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Alle ni steder i København samt Åen, Isbjerget, Den Gamle By, Aarhus Domkirke og Moesgaard Museum i Aarhus er færdige i vinter, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
+  "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. All nine Copenhagen places plus Åen, Isbjerget, Den Gamle By, Aarhus Domkirke and Moesgaard Museum in Aarhus are complete in winter, ARoS now has Winter (snow), and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
+  "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Alle ni steder i København samt Åen, Isbjerget, Den Gamle By, Aarhus Domkirke og Moesgaard Museum i Aarhus er færdige i vinter, ARoS har nu Vinter (sne), og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
  },
  "later": {
   "en": "Later I would like to build Børsen together with Christiansborg, its neighbour on the canal. Palads, Dyrehaven, Bakken and Tivoli are on my wish list too. These are only ideas. Nothing has been agreed with anyone, and some of the places need permission first.",

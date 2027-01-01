@@ -5633,6 +5633,125 @@
      "mb": 56,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Aarhus-Isbjerget-Vinter-Sne.heic"
     },
+    "vinter_graa": {
+     "frames": [
+      [
+       "img/aarhus_o2-vinter_graa-00.webp",
+       "night",
+       "img/aarhus_o2-vinter_graa-00-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-01.webp",
+       "night",
+       "img/aarhus_o2-vinter_graa-01-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-02.webp",
+       "night",
+       "img/aarhus_o2-vinter_graa-02-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-03.webp",
+       "dawn",
+       "img/aarhus_o2-vinter_graa-03-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-04.webp",
+       "dawn",
+       "img/aarhus_o2-vinter_graa-04-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-05.webp",
+       "sunrise",
+       "img/aarhus_o2-vinter_graa-05-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-06.webp",
+       "sunrise",
+       "img/aarhus_o2-vinter_graa-06-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-07.webp",
+       "morning",
+       "img/aarhus_o2-vinter_graa-07-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-08.webp",
+       "morning",
+       "img/aarhus_o2-vinter_graa-08-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-09.webp",
+       "midday",
+       "img/aarhus_o2-vinter_graa-09-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-10.webp",
+       "afternoon",
+       "img/aarhus_o2-vinter_graa-10-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-11.webp",
+       "afternoon",
+       "img/aarhus_o2-vinter_graa-11-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-12.webp",
+       "sunset",
+       "img/aarhus_o2-vinter_graa-12-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-13.webp",
+       "sunset",
+       "img/aarhus_o2-vinter_graa-13-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-14.webp",
+       "dusk",
+       "img/aarhus_o2-vinter_graa-14-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-15.webp",
+       "dusk",
+       "img/aarhus_o2-vinter_graa-15-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-16.webp",
+       "night",
+       "img/aarhus_o2-vinter_graa-16-s.webp"
+      ],
+      [
+       "img/aarhus_o2-vinter_graa-17.webp",
+       "night",
+       "img/aarhus_o2-vinter_graa-17-s.webp"
+      ]
+     ],
+     "play": [
+      "img/aarhus_o2-vinter_graa-00.webp",
+      "img/aarhus_o2-vinter_graa-01.webp",
+      "img/aarhus_o2-vinter_graa-02.webp",
+      "img/aarhus_o2-vinter_graa-03.webp",
+      "img/aarhus_o2-vinter_graa-04.webp",
+      "img/aarhus_o2-vinter_graa-05.webp",
+      "img/aarhus_o2-vinter_graa-06.webp",
+      "img/aarhus_o2-vinter_graa-07.webp",
+      "img/aarhus_o2-vinter_graa-08.webp",
+      "img/aarhus_o2-vinter_graa-09.webp",
+      "img/aarhus_o2-vinter_graa-10.webp",
+      "img/aarhus_o2-vinter_graa-11.webp",
+      "img/aarhus_o2-vinter_graa-12.webp",
+      "img/aarhus_o2-vinter_graa-13.webp",
+      "img/aarhus_o2-vinter_graa-14.webp",
+      "img/aarhus_o2-vinter_graa-15.webp",
+      "img/aarhus_o2-vinter_graa-16.webp",
+      "img/aarhus_o2-vinter_graa-17.webp"
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-01",
+     "mb": 54,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Aarhus-Isbjerget-Vinter-Graavejr.heic"
+    },
     "n": {
      "frames": [
       [
@@ -5920,7 +6039,8 @@
     }
    },
    "ready": [
-    "vinter"
+    "vinter",
+    "vinter_graa"
    ]
   },
   {
@@ -7103,6 +7223,12 @@
  "log": [
   {
    "date": "2027-01-01",
+   "img": "img/aarhus_o2-vinter_graa-09.webp",
+   "en": "Isbjerget on Aarhus Ø Winter (overcast) 1.0 is ready to download — completing both winter editions for Aarhus Ø. Built for 26 January without snow from the footbridge at the mouth of the canal, with Isbjerget’s white faceted blocks and turquoise glass balconies, damp timber footbridge and concrete promenade, overcast winter skies, bare trees, winter visitors and harbour reflections.",
+   "da": "Isbjerget på Aarhus Ø Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til Aarhus Ø. Bygget til den 26. januar uden sne fra gangbroen ved kanalmundingen med Isbjergets hvide, skrå facader og turkise glasaltaner, fugtig trægangbro og betonpromenade, overskyede vinterhimle, nøgne træer, vintergæster og spejlinger i havnen."
+  },
+  {
+   "date": "2027-01-01",
    "img": "img/aarhus_o2-vinter-09.webp",
    "en": "Isbjerget on Aarhus Ø Winter (snow) 1.0 is ready to download — the eleventh place to ship at full 5K and the second in Aarhus. Built for 26 January from the footbridge at the mouth of the canal, with Isbjerget’s white faceted blocks and turquoise glass balconies, snow-covered footbridge, raised terrace and promenade, bare winter trees, winter visitors and harbour reflections.",
    "da": "Isbjerget på Aarhus Ø Vinter (sne) 1.0 er klar til download — det ellevte sted i fuld 5K og det andet i Aarhus. Bygget til den 26. januar fra gangbroen ved kanalmundingen med Isbjergets hvide, skrå facader og turkise glasaltaner, snedækket gangbro, hævet terrasse og promenade, nøgne vintertræer, vintergæster og spejlinger i havnen."
@@ -7118,15 +7244,15 @@
    "img": "img/aaen2-vinter-09.webp",
    "en": "Åen in Aarhus Winter (snow) 1.0 is ready to download — the tenth place to ship at full 5K and the first in Aarhus. Built for 26 January from Sankt Clemens Bro looking east along Åboulevarden toward Dokk1, with snow-covered quays and footbridges, evergreen planters, bare winter trees, winter visitors and reflections in Aarhus Å.",
    "da": "Åen i Aarhus Vinter (sne) 1.0 er klar til download — det tiende sted i fuld 5K og det første i Aarhus. Bygget til den 26. januar fra Sankt Clemens Bro mod øst langs Åboulevarden mod Dokk1 med snedækkede kajer og gangbroer, stedsegrønne plantekasser, nøgne vintertræer, vintergæster og spejlinger i Aarhus Å."
-  },
+  }
+ ],
+ "older": [
   {
    "date": "2027-01-01",
    "img": "img/copenhill2-vinter-09.webp",
    "en": "CopenHill Winter (snow) 1.0 is ready to download — completing both winter editions for all nine Copenhagen places. Built for 26 January with snow on the ski slope and shoreline, photographed winter skies, bare shoreline trees, winter steam plume, moored boats, swans and harbour reflections.",
    "da": "CopenHill Vinter (sne) 1.0 er klar til download — dermed er begge vinterudgaver færdige til alle ni steder i København. Bygget til den 26. januar med sne på skibakken og kysten, fotograferede vinterhimle, nøgne kysttræer, dampfane fra skorstenen, fortøjede både, svaner og spejlinger i havnen."
-  }
- ],
- "older": [
+  },
   {
    "date": "2027-01-01",
    "img": "img/copenhill2-vinter_graa-09.webp",
@@ -7340,12 +7466,12 @@
  ],
  "progress": [
   {
-   "en": "Nyhavn is complete in all seven editions, all eight other Copenhagen places plus Åen in Aarhus are ready in both winter editions, and Isbjerget on Aarhus Ø now has Winter (snow).",
-   "da": "Nyhavn er færdig i alle syv udgaver, alle otte øvrige steder i København samt Åen i Aarhus er klar i begge vinterudgaver, og Isbjerget på Aarhus Ø har nu Vinter (sne)."
+   "en": "Nyhavn is complete in all seven editions, and all eight other Copenhagen places plus Åen and Isbjerget in Aarhus are now ready in both winter editions: snow and overcast.",
+   "da": "Nyhavn er færdig i alle syv udgaver, og alle otte øvrige steder i København samt Åen og Isbjerget i Aarhus er nu klar i begge vinterudgaver: sne og gråvejr."
   },
   {
-   "en": "Next up: Winter (overcast) for Isbjerget, followed by both winter editions for Den Gamle By, Aarhus Domkirke, Moesgaard Museum and ARoS, then spring, summer and autumn.",
-   "da": "Næste skridt: Vinter (gråvejr) til Isbjerget, fulgt af begge vinterudgaver til Den Gamle By, Aarhus Domkirke, Moesgaard Museum og ARoS, og derefter forår, sommer og efterår."
+   "en": "Next up: winter in both snow and overcast for Den Gamle By, Aarhus Domkirke, Moesgaard Museum and ARoS, followed by spring, summer and autumn.",
+   "da": "Næste skridt: vinter med både sne og gråvejr til Den Gamle By, Aarhus Domkirke, Moesgaard Museum og ARoS, fulgt af forår, sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",
@@ -7380,8 +7506,8 @@
  ],
  "order_now": 4,
  "order_note": {
-  "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. All nine Copenhagen places and Åen in Aarhus are complete in winter, Isbjerget now has Winter (snow), and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
-  "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Alle ni steder i København samt Åen i Aarhus er færdige i vinter, Isbjerget har nu Vinter (sne), og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
+  "en": "Nyhavn is finished first as the showcase. Then every other place gets winter in two versions (snow and overcast), followed by spring, summer and autumn. All nine Copenhagen places plus Åen and Isbjerget in Aarhus are complete in winter, and Søerne will have three wallpapers: Søpavillonen, the Planetarium and Dronning Louises Bro.",
+  "da": "Nyhavn bliver gjort færdig først som udstillingsvindue. Derefter får hvert af de andre steder vinter i to udgaver (sne og gråvejr), fulgt af forår, sommer og efterår. Alle ni steder i København samt Åen og Isbjerget i Aarhus er færdige i vinter, og Søerne bliver til tre wallpapers: Søpavillonen, Dronning Louises Bro og Planetariet."
  },
  "later": {
   "en": "Later I would like to build Børsen together with Christiansborg, its neighbour on the canal. Palads, Dyrehaven, Bakken and Tivoli are on my wish list too. These are only ideas. Nothing has been agreed with anyone, and some of the places need permission first.",

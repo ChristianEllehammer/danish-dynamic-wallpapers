@@ -1604,6 +1604,105 @@
       ]
      ]
     },
+    "foraar": {
+     "frames": [
+      [
+       "img/soerne2-foraar-00.webp",
+       "night",
+       "img/soerne2-foraar-00-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-01.webp",
+       "night",
+       "img/soerne2-foraar-01-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-02.webp",
+       "night",
+       "img/soerne2-foraar-02-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-03.webp",
+       "dawn",
+       "img/soerne2-foraar-03-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-04.webp",
+       "dawn",
+       "img/soerne2-foraar-04-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-05.webp",
+       "sunrise",
+       "img/soerne2-foraar-05-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-06.webp",
+       "sunrise",
+       "img/soerne2-foraar-06-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-07.webp",
+       "morning",
+       "img/soerne2-foraar-07-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-08.webp",
+       "morning",
+       "img/soerne2-foraar-08-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-09.webp",
+       "midday",
+       "img/soerne2-foraar-09-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-10.webp",
+       "afternoon",
+       "img/soerne2-foraar-10-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-11.webp",
+       "afternoon",
+       "img/soerne2-foraar-11-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-12.webp",
+       "sunset",
+       "img/soerne2-foraar-12-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-13.webp",
+       "sunset",
+       "img/soerne2-foraar-13-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-14.webp",
+       "dusk",
+       "img/soerne2-foraar-14-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-15.webp",
+       "dusk",
+       "img/soerne2-foraar-15-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-16.webp",
+       "night",
+       "img/soerne2-foraar-16-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-17.webp",
+       "night",
+       "img/soerne2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 61,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Soerne-Foraar.heic"
+    },
     "n": {
      "frames": [
       [
@@ -1892,7 +1991,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -2099,6 +2199,105 @@
        "img/opera2-vinter_graa-17-s.webp"
       ]
      ]
+    },
+    "foraar": {
+     "frames": [
+      [
+       "img/opera2-foraar-00.webp",
+       "night",
+       "img/opera2-foraar-00-s.webp"
+      ],
+      [
+       "img/opera2-foraar-01.webp",
+       "night",
+       "img/opera2-foraar-01-s.webp"
+      ],
+      [
+       "img/opera2-foraar-02.webp",
+       "night",
+       "img/opera2-foraar-02-s.webp"
+      ],
+      [
+       "img/opera2-foraar-03.webp",
+       "dawn",
+       "img/opera2-foraar-03-s.webp"
+      ],
+      [
+       "img/opera2-foraar-04.webp",
+       "dawn",
+       "img/opera2-foraar-04-s.webp"
+      ],
+      [
+       "img/opera2-foraar-05.webp",
+       "sunrise",
+       "img/opera2-foraar-05-s.webp"
+      ],
+      [
+       "img/opera2-foraar-06.webp",
+       "sunrise",
+       "img/opera2-foraar-06-s.webp"
+      ],
+      [
+       "img/opera2-foraar-07.webp",
+       "morning",
+       "img/opera2-foraar-07-s.webp"
+      ],
+      [
+       "img/opera2-foraar-08.webp",
+       "morning",
+       "img/opera2-foraar-08-s.webp"
+      ],
+      [
+       "img/opera2-foraar-09.webp",
+       "midday",
+       "img/opera2-foraar-09-s.webp"
+      ],
+      [
+       "img/opera2-foraar-10.webp",
+       "afternoon",
+       "img/opera2-foraar-10-s.webp"
+      ],
+      [
+       "img/opera2-foraar-11.webp",
+       "afternoon",
+       "img/opera2-foraar-11-s.webp"
+      ],
+      [
+       "img/opera2-foraar-12.webp",
+       "sunset",
+       "img/opera2-foraar-12-s.webp"
+      ],
+      [
+       "img/opera2-foraar-13.webp",
+       "sunset",
+       "img/opera2-foraar-13-s.webp"
+      ],
+      [
+       "img/opera2-foraar-14.webp",
+       "dusk",
+       "img/opera2-foraar-14-s.webp"
+      ],
+      [
+       "img/opera2-foraar-15.webp",
+       "dusk",
+       "img/opera2-foraar-15-s.webp"
+      ],
+      [
+       "img/opera2-foraar-16.webp",
+       "night",
+       "img/opera2-foraar-16-s.webp"
+      ],
+      [
+       "img/opera2-foraar-17.webp",
+       "night",
+       "img/opera2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 60,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Operaen-Foraar.heic"
     },
     "n": {
      "frames": [
@@ -2388,7 +2587,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -2635,6 +2835,105 @@
      "date": "2026-12-31",
      "mb": 66,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Rosenborg-Vinter-Graavejr.heic"
+    },
+    "foraar": {
+     "frames": [
+      [
+       "img/rosenborg2-foraar-00.webp",
+       "night",
+       "img/rosenborg2-foraar-00-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-01.webp",
+       "night",
+       "img/rosenborg2-foraar-01-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-02.webp",
+       "night",
+       "img/rosenborg2-foraar-02-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-03.webp",
+       "dawn",
+       "img/rosenborg2-foraar-03-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-04.webp",
+       "dawn",
+       "img/rosenborg2-foraar-04-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-05.webp",
+       "sunrise",
+       "img/rosenborg2-foraar-05-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-06.webp",
+       "sunrise",
+       "img/rosenborg2-foraar-06-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-07.webp",
+       "morning",
+       "img/rosenborg2-foraar-07-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-08.webp",
+       "morning",
+       "img/rosenborg2-foraar-08-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-09.webp",
+       "midday",
+       "img/rosenborg2-foraar-09-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-10.webp",
+       "afternoon",
+       "img/rosenborg2-foraar-10-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-11.webp",
+       "afternoon",
+       "img/rosenborg2-foraar-11-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-12.webp",
+       "sunset",
+       "img/rosenborg2-foraar-12-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-13.webp",
+       "sunset",
+       "img/rosenborg2-foraar-13-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-14.webp",
+       "dusk",
+       "img/rosenborg2-foraar-14-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-15.webp",
+       "dusk",
+       "img/rosenborg2-foraar-15-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-16.webp",
+       "night",
+       "img/rosenborg2-foraar-16-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-17.webp",
+       "night",
+       "img/rosenborg2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 67,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Rosenborg-Foraar.heic"
     },
     "n": {
      "frames": [
@@ -2924,7 +3223,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -8291,6 +8591,12 @@
  "log": [
   {
    "date": "2027-01-02",
+   "img": "img/rosenborg2-foraar-09.webp",
+   "en": "The spring editions of Søerne, the Opera House and Rosenborg are now available to download. The scenes are set on 25 April. Spring reuses the winter figures without their hats, and some of them turned out to have no hair underneath. I swapped those figures for others and had the pictures made again.",
+   "da": "Søerne, Operaen og Rosenborg kan nu hentes i forårsudgaven. Motiverne viser den 25. april. Foråret genbruger vinterfigurerne uden hue, og nogle af dem viste sig ikke at have hår under den. Jeg skiftede de figurer ud med andre og fik billederne lavet igen."
+  },
+  {
+   "date": "2027-01-02",
    "img": "img/christianshavn2-foraar-11.webp",
    "en": "Christianshavn in spring can now be downloaded. It is set on 25 April, with trees coming into leaf, tulips on the quay and people sitting by the water. In the first version, a sky photo put a hill with trees on the horizon, so I had the morning pictures made again with a clean sky.",
    "da": "Christianshavn i forårsudgaven kan nu hentes. Motivet viser Christianshavn den 25. april med nyudsprungne træer, tulipaner på kajen og folk, der sidder ved vandet. I den første udgave gav himmelfotoet en bakke med træer i horisonten, så jeg fik morgenbillederne lavet om med en ren himmel."
@@ -8298,153 +8604,153 @@
   {
    "date": "2027-01-01",
    "img": "img/aros2-vinter_graa-09.webp",
-   "en": "ARoS Aarhus Kunstmuseum Winter (overcast) 1.0 is ready to download — completing both winter editions across all fifteen places in Copenhagen and Aarhus. Built for 26 January without snow looking south along damp Vester Allé toward the brick museum facade, glass museum street, Your rainbow panorama with visitors inside the glowing glass ring, bare winter trees, winter visitors and overcast winter skies.",
-   "da": "ARoS Aarhus Kunstmuseum Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige for alle femten steder i København og Aarhus. Bygget til den 26. januar uden sne mod syd langs det fugtige Vester Allé mod museets teglstensfacade, glasstrøget, Your rainbow panorama med gæster i den lysende glasring, nøgne vintertræer, vintergæster og overskyede vinterhimle."
+   "en": "ARoS Aarhus Kunstmuseum Winter (overcast) 1.0 is ready to download, completing both winter editions across all fifteen places in Copenhagen and Aarhus. Built for 26 January without snow looking south along damp Vester Allé toward the brick museum facade, glass museum street, Your rainbow panorama with visitors inside the glowing glass ring, bare winter trees, winter visitors and overcast winter skies.",
+   "da": "ARoS Aarhus Kunstmuseum Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige for alle femten steder i København og Aarhus. Bygget til den 26. januar uden sne mod syd langs det fugtige Vester Allé mod museets teglstensfacade, glasstrøget, Your rainbow panorama med gæster i den lysende glasring, nøgne vintertræer, vintergæster og overskyede vinterhimle."
   },
   {
    "date": "2027-01-01",
    "img": "img/aros2-vinter-09.webp",
-   "en": "ARoS Aarhus Kunstmuseum Winter (snow) 1.0 is ready to download — making all fifteen places across Copenhagen and Aarhus downloadable at full 5K. Built for 26 January looking south along snow-covered Vester Allé toward the brick museum facade, glass museum street, Your rainbow panorama with visitors inside the glowing glass ring, bare winter trees, winter visitors and winter skies.",
-   "da": "ARoS Aarhus Kunstmuseum Vinter (sne) 1.0 er klar til download — nu kan alle femten steder i København og Aarhus hentes i fuld 5K. Bygget til den 26. januar mod syd langs det snedækkede Vester Allé mod museets teglstensfacade, glasstrøget, Your rainbow panorama med gæster i den lysende glasring, nøgne vintertræer, vintergæster og vinterhimle."
+   "en": "ARoS Aarhus Kunstmuseum Winter (snow) 1.0 is ready to download, making all fifteen places across Copenhagen and Aarhus downloadable at full 5K. Built for 26 January looking south along snow-covered Vester Allé toward the brick museum facade, glass museum street, Your rainbow panorama with visitors inside the glowing glass ring, bare winter trees, winter visitors and winter skies.",
+   "da": "ARoS Aarhus Kunstmuseum Vinter (sne) 1.0 er klar til download. Nu kan alle femten steder i København og Aarhus hentes i fuld 5K. Bygget til den 26. januar mod syd langs det snedækkede Vester Allé mod museets teglstensfacade, glasstrøget, Your rainbow panorama med gæster i den lysende glasring, nøgne vintertræer, vintergæster og vinterhimle."
   },
   {
    "date": "2027-01-01",
    "img": "img/moesgaard2-vinter_graa-09.webp",
-   "en": "Moesgaard Museum in Aarhus Winter (overcast) 1.0 is ready to download — completing both winter editions for Moesgaard. Built for 26 January without snow across the sloping dormant grass roof, sunken courtyards, concrete and glass facade, bare winter forest toward Aarhus Bay, winter visitors, warm roof lights and overcast winter skies.",
-   "da": "Moesgaard Museum i Aarhus Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til Moesgaard. Bygget til den 26. januar uden sne ud over det skrånende visne græstag, forsænkede gårdrum, beton- og glasfacade, nøgen vinterskov mod Aarhus Bugt, vintergæster, varme taglys og overskyede vinterhimle."
+   "en": "Moesgaard Museum in Aarhus Winter (overcast) 1.0 is ready to download, completing both winter editions for Moesgaard. Built for 26 January without snow across the sloping dormant grass roof, sunken courtyards, concrete and glass facade, bare winter forest toward Aarhus Bay, winter visitors, warm roof lights and overcast winter skies.",
+   "da": "Moesgaard Museum i Aarhus Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til Moesgaard. Bygget til den 26. januar uden sne ud over det skrånende visne græstag, forsænkede gårdrum, beton- og glasfacade, nøgen vinterskov mod Aarhus Bugt, vintergæster, varme taglys og overskyede vinterhimle."
   },
   {
    "date": "2027-01-01",
    "img": "img/moesgaard2-vinter-09.webp",
-   "en": "Moesgaard Museum in Aarhus Winter (snow) 1.0 is ready to download — the fourteenth place to ship at full 5K and the fifth in Aarhus. Built for 26 January looking across the sloping snow-covered roof, sunken courtyards, concrete and glass facade, dormant meadow grass, bare winter forest toward Aarhus Bay, winter visitors, warm roof lights and winter skies.",
-   "da": "Moesgaard Museum i Aarhus Vinter (sne) 1.0 er klar til download — det fjortende sted i fuld 5K og det femte i Aarhus. Bygget til den 26. januar ud over det skrånende snedækkede tag, forsænkede gårdrum, beton- og glasfacade, vissent enggræs, nøgen vinterskov mod Aarhus Bugt, vintergæster, varme taglys og vinterhimle."
+   "en": "Moesgaard Museum in Aarhus Winter (snow) 1.0 is ready to download. It is the fourteenth place to ship at full 5K and the fifth in Aarhus. Built for 26 January looking across the sloping snow-covered roof, sunken courtyards, concrete and glass facade, dormant meadow grass, bare winter forest toward Aarhus Bay, winter visitors, warm roof lights and winter skies.",
+   "da": "Moesgaard Museum i Aarhus Vinter (sne) 1.0 er klar til download. Det er det fjortende sted i fuld 5K og det femte i Aarhus. Bygget til den 26. januar ud over det skrånende snedækkede tag, forsænkede gårdrum, beton- og glasfacade, vissent enggræs, nøgen vinterskov mod Aarhus Bugt, vintergæster, varme taglys og vinterhimle."
   }
  ],
  "older": [
   {
    "date": "2027-01-01",
    "img": "img/gamleby2-vinter-09.webp",
-   "en": "Den Gamle By in Aarhus Winter (snow) 1.0 is ready to download — the twelfth place to ship at full 5K and the third in Aarhus. Built for 26 January on Torvet facing Møntmestergården and the surrounding half-timbered houses, with snow-covered tiled roofs and square, the wooden well, warm lanterns and windows, winter visitors and winter skies.",
-   "da": "Den Gamle By i Aarhus Vinter (sne) 1.0 er klar til download — det tolvte sted i fuld 5K og det tredje i Aarhus. Bygget til den 26. januar på Torvet mod Møntmestergården og de omkringliggende bindingsværkshuse med snedækkede tegltage og torv, træbrønden, varme lygter og vinduer, vintergæster og vinterhimle."
+   "en": "Den Gamle By in Aarhus Winter (snow) 1.0 is ready to download. It is the twelfth place to ship at full 5K and the third in Aarhus. Built for 26 January on Torvet facing Møntmestergården and the surrounding half-timbered houses, with snow-covered tiled roofs and square, the wooden well, warm lanterns and windows, winter visitors and winter skies.",
+   "da": "Den Gamle By i Aarhus Vinter (sne) 1.0 er klar til download. Det er det tolvte sted i fuld 5K og det tredje i Aarhus. Bygget til den 26. januar på Torvet mod Møntmestergården og de omkringliggende bindingsværkshuse med snedækkede tegltage og torv, træbrønden, varme lygter og vinduer, vintergæster og vinterhimle."
   },
   {
    "date": "2027-01-01",
    "img": "img/aarhus_o2-vinter_graa-09.webp",
-   "en": "Isbjerget on Aarhus Ø Winter (overcast) 1.0 is ready to download — completing both winter editions for Aarhus Ø. Built for 26 January without snow from the footbridge at the mouth of the canal, with Isbjerget’s white faceted blocks and turquoise glass balconies, damp timber footbridge and concrete promenade, overcast winter skies, bare trees, winter visitors and harbour reflections.",
-   "da": "Isbjerget på Aarhus Ø Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til Aarhus Ø. Bygget til den 26. januar uden sne fra gangbroen ved kanalmundingen med Isbjergets hvide, skrå facader og turkise glasaltaner, fugtig trægangbro og betonpromenade, overskyede vinterhimle, nøgne træer, vintergæster og spejlinger i havnen."
+   "en": "Isbjerget on Aarhus Ø Winter (overcast) 1.0 is ready to download, completing both winter editions for Aarhus Ø. Built for 26 January without snow from the footbridge at the mouth of the canal, with Isbjerget’s white faceted blocks and turquoise glass balconies, damp timber footbridge and concrete promenade, overcast winter skies, bare trees, winter visitors and harbour reflections.",
+   "da": "Isbjerget på Aarhus Ø Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til Aarhus Ø. Bygget til den 26. januar uden sne fra gangbroen ved kanalmundingen med Isbjergets hvide, skrå facader og turkise glasaltaner, fugtig trægangbro og betonpromenade, overskyede vinterhimle, nøgne træer, vintergæster og spejlinger i havnen."
   },
   {
    "date": "2027-01-01",
    "img": "img/aarhus_o2-vinter-09.webp",
-   "en": "Isbjerget on Aarhus Ø Winter (snow) 1.0 is ready to download — the eleventh place to ship at full 5K and the second in Aarhus. Built for 26 January from the footbridge at the mouth of the canal, with Isbjerget’s white faceted blocks and turquoise glass balconies, snow-covered footbridge, raised terrace and promenade, bare winter trees, winter visitors and harbour reflections.",
-   "da": "Isbjerget på Aarhus Ø Vinter (sne) 1.0 er klar til download — det ellevte sted i fuld 5K og det andet i Aarhus. Bygget til den 26. januar fra gangbroen ved kanalmundingen med Isbjergets hvide, skrå facader og turkise glasaltaner, snedækket gangbro, hævet terrasse og promenade, nøgne vintertræer, vintergæster og spejlinger i havnen."
+   "en": "Isbjerget on Aarhus Ø Winter (snow) 1.0 is ready to download. It is the eleventh place to ship at full 5K and the second in Aarhus. Built for 26 January from the footbridge at the mouth of the canal, with Isbjerget’s white faceted blocks and turquoise glass balconies, snow-covered footbridge, raised terrace and promenade, bare winter trees, winter visitors and harbour reflections.",
+   "da": "Isbjerget på Aarhus Ø Vinter (sne) 1.0 er klar til download. Det er det ellevte sted i fuld 5K og det andet i Aarhus. Bygget til den 26. januar fra gangbroen ved kanalmundingen med Isbjergets hvide, skrå facader og turkise glasaltaner, snedækket gangbro, hævet terrasse og promenade, nøgne vintertræer, vintergæster og spejlinger i havnen."
   },
   {
    "date": "2027-01-01",
    "img": "img/aaen2-vinter_graa-09.webp",
-   "en": "Åen in Aarhus Winter (overcast) 1.0 is ready to download — completing both winter editions for Åboulevarden and Aarhus Å. Built for 26 January without snow, with damp stone quays and bridges, overcast winter skies toward Dokk1, evergreen planters, bare trees, winter visitors and canal reflections.",
-   "da": "Åen i Aarhus Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til Åboulevarden og Aarhus Å. Bygget til den 26. januar uden sne med fugtige stenkajer og broer, overskyede vinterhimle mod Dokk1, stedsegrønne plantekasser, nøgne træer, vintergæster og spejlinger i åen."
+   "en": "Åen in Aarhus Winter (overcast) 1.0 is ready to download, completing both winter editions for Åboulevarden and Aarhus Å. Built for 26 January without snow, with damp stone quays and bridges, overcast winter skies toward Dokk1, evergreen planters, bare trees, winter visitors and canal reflections.",
+   "da": "Åen i Aarhus Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til Åboulevarden og Aarhus Å. Bygget til den 26. januar uden sne med fugtige stenkajer og broer, overskyede vinterhimle mod Dokk1, stedsegrønne plantekasser, nøgne træer, vintergæster og spejlinger i åen."
   },
   {
    "date": "2027-01-01",
    "img": "img/aaen2-vinter-09.webp",
-   "en": "Åen in Aarhus Winter (snow) 1.0 is ready to download — the tenth place to ship at full 5K and the first in Aarhus. Built for 26 January from Sankt Clemens Bro looking east along Åboulevarden toward Dokk1, with snow-covered quays and footbridges, evergreen planters, bare winter trees, winter visitors and reflections in Aarhus Å.",
-   "da": "Åen i Aarhus Vinter (sne) 1.0 er klar til download — det tiende sted i fuld 5K og det første i Aarhus. Bygget til den 26. januar fra Sankt Clemens Bro mod øst langs Åboulevarden mod Dokk1 med snedækkede kajer og gangbroer, stedsegrønne plantekasser, nøgne vintertræer, vintergæster og spejlinger i Aarhus Å."
+   "en": "Åen in Aarhus Winter (snow) 1.0 is ready to download. It is the tenth place to ship at full 5K and the first in Aarhus. Built for 26 January from Sankt Clemens Bro looking east along Åboulevarden toward Dokk1, with snow-covered quays and footbridges, evergreen planters, bare winter trees, winter visitors and reflections in Aarhus Å.",
+   "da": "Åen i Aarhus Vinter (sne) 1.0 er klar til download. Det er det tiende sted i fuld 5K og det første i Aarhus. Bygget til den 26. januar fra Sankt Clemens Bro mod øst langs Åboulevarden mod Dokk1 med snedækkede kajer og gangbroer, stedsegrønne plantekasser, nøgne vintertræer, vintergæster og spejlinger i Aarhus Å."
   },
   {
    "date": "2027-01-01",
    "img": "img/copenhill2-vinter-09.webp",
-   "en": "CopenHill Winter (snow) 1.0 is ready to download — completing both winter editions for all nine Copenhagen places. Built for 26 January with snow on the ski slope and shoreline, photographed winter skies, bare shoreline trees, winter steam plume, moored boats, swans and harbour reflections.",
-   "da": "CopenHill Vinter (sne) 1.0 er klar til download — dermed er begge vinterudgaver færdige til alle ni steder i København. Bygget til den 26. januar med sne på skibakken og kysten, fotograferede vinterhimle, nøgne kysttræer, dampfane fra skorstenen, fortøjede både, svaner og spejlinger i havnen."
+   "en": "CopenHill Winter (snow) 1.0 is ready to download, completing both winter editions for all nine Copenhagen places. Built for 26 January with snow on the ski slope and shoreline, photographed winter skies, bare shoreline trees, winter steam plume, moored boats, swans and harbour reflections.",
+   "da": "CopenHill Vinter (sne) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til alle ni steder i København. Bygget til den 26. januar med sne på skibakken og kysten, fotograferede vinterhimle, nøgne kysttræer, dampfane fra skorstenen, fortøjede både, svaner og spejlinger i havnen."
   },
   {
    "date": "2027-01-01",
    "img": "img/copenhill2-vinter_graa-09.webp",
-   "en": "CopenHill Winter (overcast) 1.0 is ready to download — the ninth place to ship at full 5K, making all nine Copenhagen places downloadable. Built for 26 January without snow, with overcast winter skies, the green dry ski slope and climbing wall, bare shoreline trees, winter steam plume, moored boats, swans and harbour reflections.",
-   "da": "CopenHill Vinter (gråvejr) 1.0 er klar til download — det niende sted i fuld 5K, så alle ni steder i København nu kan hentes. Bygget til den 26. januar uden sne med overskyede vinterhimle, den grønne kunstskibakke og klatrevæggen, nøgne kysttræer, dampfane fra skorstenen, fortøjede både, svaner og spejlinger i havnen."
+   "en": "CopenHill Winter (overcast) 1.0 is ready to download. It is the ninth place to ship at full 5K, making all nine Copenhagen places downloadable. Built for 26 January without snow, with overcast winter skies, the green dry ski slope and climbing wall, bare shoreline trees, winter steam plume, moored boats, swans and harbour reflections.",
+   "da": "CopenHill Vinter (gråvejr) 1.0 er klar til download. Det er det niende sted i fuld 5K, så alle ni steder i København nu kan hentes. Bygget til den 26. januar uden sne med overskyede vinterhimle, den grønne kunstskibakke og klatrevæggen, nøgne kysttræer, dampfane fra skorstenen, fortøjede både, svaner og spejlinger i havnen."
   },
   {
    "date": "2026-12-31",
    "img": "img/langelinie2-vinter_graa-09.webp",
-   "en": "Langelinie Winter (overcast) 1.0 is ready to download — completing both winter editions for St Alban’s Church, the Gefion Fountain and Kastellet’s moat. Built for 26 January without snow, with damp stone and pantile roofs, overcast winter skies, dormant reeds, bare trees, winter visitors on Gefionbroen, swans and ducks.",
-   "da": "Langelinie Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til St. Albans Kirke, Gefionspringvandet og Kastellets voldgrav. Bygget til den 26. januar uden sne med fugtige sten og tegltage, overskyede vinterhimle, visne vinterrør, nøgne træer, vintergæster på Gefionbroen, svaner og ænder."
+   "en": "Langelinie Winter (overcast) 1.0 is ready to download, completing both winter editions for St Alban’s Church, the Gefion Fountain and Kastellet’s moat. Built for 26 January without snow, with damp stone and pantile roofs, overcast winter skies, dormant reeds, bare trees, winter visitors on Gefionbroen, swans and ducks.",
+   "da": "Langelinie Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til St. Albans Kirke, Gefionspringvandet og Kastellets voldgrav. Bygget til den 26. januar uden sne med fugtige sten og tegltage, overskyede vinterhimle, visne vinterrør, nøgne træer, vintergæster på Gefionbroen, svaner og ænder."
   },
   {
    "date": "2026-12-31",
    "img": "img/langelinie2-vinter-09.webp",
-   "en": "Langelinie Winter (snow) 1.0 is ready to download — the eighth place to ship at full 5K. Built for 26 January across Kastellet’s moat toward St Alban’s Church and the Gefion Fountain, with snow on the roofs and ramparts, dormant winter reeds, bare trees, winter visitors on Gefionbroen, swans and ducks on the water, and CopenHill in the distance.",
-   "da": "Langelinie Vinter (sne) 1.0 er klar til download — det ottende sted i fuld 5K. Bygget til den 26. januar over Kastellets voldgrav mod St. Albans Kirke og Gefionspringvandet med sne på tage og volde, visne vinterrør, nøgne træer, vintergæster på Gefionbroen, svaner og ænder i vandet og CopenHill i baggrunden."
+   "en": "Langelinie Winter (snow) 1.0 is ready to download. It is the eighth place to ship at full 5K. Built for 26 January across Kastellet’s moat toward St Alban’s Church and the Gefion Fountain, with snow on the roofs and ramparts, dormant winter reeds, bare trees, winter visitors on Gefionbroen, swans and ducks on the water, and CopenHill in the distance.",
+   "da": "Langelinie Vinter (sne) 1.0 er klar til download. Det er det ottende sted i fuld 5K. Bygget til den 26. januar over Kastellets voldgrav mod St. Albans Kirke og Gefionspringvandet med sne på tage og volde, visne vinterrør, nøgne træer, vintergæster på Gefionbroen, svaner og ænder i vandet og CopenHill i baggrunden."
   },
   {
    "date": "2026-12-31",
    "img": "img/amalien2-vinter_graa-09.webp",
-   "en": "Amalienborg Winter (overcast) 1.0 is ready to download — completing both winter editions for the royal palace square. Built for 26 January without snow, with damp reddish granite setts, overcast winter skies, Frederik V’s equestrian statue, Royal Lifeguards by the red sentry boxes, winter visitors, pigeons and Dannebrog flying during daylight hours.",
-   "da": "Amalienborg Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til slotspladsen. Bygget til den 26. januar uden sne med fugtige rødlige granitbrosten, overskyede vinterhimle, rytterstatuen af Frederik V, livgardere ved de røde skilderhuse, vintergæster, duer og Dannebrog i dagtimerne."
+   "en": "Amalienborg Winter (overcast) 1.0 is ready to download, completing both winter editions for the royal palace square. Built for 26 January without snow, with damp reddish granite setts, overcast winter skies, Frederik V’s equestrian statue, Royal Lifeguards by the red sentry boxes, winter visitors, pigeons and Dannebrog flying during daylight hours.",
+   "da": "Amalienborg Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til slotspladsen. Bygget til den 26. januar uden sne med fugtige rødlige granitbrosten, overskyede vinterhimle, rytterstatuen af Frederik V, livgardere ved de røde skilderhuse, vintergæster, duer og Dannebrog i dagtimerne."
   },
   {
    "date": "2026-12-31",
    "img": "img/amalien2-vinter-09.webp",
-   "en": "Amalienborg Winter (snow) 1.0 is ready to download — the seventh place to ship at full 5K. Built for 26 January across the octagonal palace square toward the Marble Church dome, with snow-covered roofs and square, Frederik V’s equestrian statue, Royal Lifeguards by the red sentry boxes, winter visitors, pigeons and Dannebrog flying during daylight hours.",
-   "da": "Amalienborg Vinter (sne) 1.0 er klar til download — det syvende sted i fuld 5K. Bygget til den 26. januar over den ottekantede slotsplads mod Marmorkirkens kuppel med snedækkede tage og plads, rytterstatuen af Frederik V, livgardere ved de røde skilderhuse, vintergæster, duer og Dannebrog i dagtimerne."
+   "en": "Amalienborg Winter (snow) 1.0 is ready to download. It is the seventh place to ship at full 5K. Built for 26 January across the octagonal palace square toward the Marble Church dome, with snow-covered roofs and square, Frederik V’s equestrian statue, Royal Lifeguards by the red sentry boxes, winter visitors, pigeons and Dannebrog flying during daylight hours.",
+   "da": "Amalienborg Vinter (sne) 1.0 er klar til download. Det er det syvende sted i fuld 5K. Bygget til den 26. januar over den ottekantede slotsplads mod Marmorkirkens kuppel med snedækkede tage og plads, rytterstatuen af Frederik V, livgardere ved de røde skilderhuse, vintergæster, duer og Dannebrog i dagtimerne."
   },
   {
    "date": "2026-12-31",
    "img": "img/aerial2-vinter_graa-09.webp",
-   "en": "Fra luften Winter (overcast) 1.0 is ready to download — completing both winter editions for Copenhagen from the air. Built for 26 January without snow, with damp terracotta and slate roofs, overcast winter skies, bare trees across Havnegade and Kongens Nytorv, Inderhavnsbroen, the harbour bus and a covered canal boat.",
-   "da": "Fra luften Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til udsigten over Indre By fra luften. Bygget til den 26. januar uden sne med fugtige tegl- og skifertage, overskyede vinterhimle, nøgne træer langs Havnegade og Kongens Nytorv, Inderhavnsbroen, havnebussen og en overdækket kanalbåd."
+   "en": "Fra luften Winter (overcast) 1.0 is ready to download, completing both winter editions for Copenhagen from the air. Built for 26 January without snow, with damp terracotta and slate roofs, overcast winter skies, bare trees across Havnegade and Kongens Nytorv, Inderhavnsbroen, the harbour bus and a covered canal boat.",
+   "da": "Fra luften Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til udsigten over Indre By fra luften. Bygget til den 26. januar uden sne med fugtige tegl- og skifertage, overskyede vinterhimle, nøgne træer langs Havnegade og Kongens Nytorv, Inderhavnsbroen, havnebussen og en overdækket kanalbåd."
   },
   {
    "date": "2026-12-31",
    "img": "img/aerial2-vinter-09.webp",
-   "en": "Fra luften Winter (snow) 1.0 is ready to download — the sixth place to ship at full 5K. Built for 26 January high above the harbour looking straight down Nyhavn toward Kongens Nytorv and Indre By, with snow-covered roofs, photographed winter skies, bare trees, Inderhavnsbroen, the harbour bus and a covered canal boat.",
-   "da": "Fra luften Vinter (sne) 1.0 er klar til download — det sjette sted i fuld 5K. Bygget til den 26. januar højt over havnen ind langs Nyhavn mod Kongens Nytorv og Indre By med snedækkede tage, fotograferede vinterhimle, nøgne træer, Inderhavnsbroen, havnebussen og en overdækket kanalbåd."
+   "en": "Fra luften Winter (snow) 1.0 is ready to download. It is the sixth place to ship at full 5K. Built for 26 January high above the harbour looking straight down Nyhavn toward Kongens Nytorv and Indre By, with snow-covered roofs, photographed winter skies, bare trees, Inderhavnsbroen, the harbour bus and a covered canal boat.",
+   "da": "Fra luften Vinter (sne) 1.0 er klar til download. Det er det sjette sted i fuld 5K. Bygget til den 26. januar højt over havnen ind langs Nyhavn mod Kongens Nytorv og Indre By med snedækkede tage, fotograferede vinterhimle, nøgne træer, Inderhavnsbroen, havnebussen og en overdækket kanalbåd."
   },
   {
    "date": "2026-12-31",
    "img": "img/rosenborg2-vinter_graa-09.webp",
-   "en": "Rosenborg Slot Winter (overcast) 1.0 is ready to download — completing both winter editions for the castle. Built for 26 January without snow, with damp verdigris copper roofs, overcast winter skies, bare trees, winter visitors, swans on the moat and Dannebrog flying during daylight hours.",
-   "da": "Rosenborg Slot Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver færdige til slottet. Bygget til den 26. januar uden sne med fugtige grønne kobbertage, overskyede vinterhimle, nøgne træer, vintergæster, svaner i voldgraven og Dannebrog i dagtimerne."
+   "en": "Rosenborg Slot Winter (overcast) 1.0 is ready to download, completing both winter editions for the castle. Built for 26 January without snow, with damp verdigris copper roofs, overcast winter skies, bare trees, winter visitors, swans on the moat and Dannebrog flying during daylight hours.",
+   "da": "Rosenborg Slot Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver færdige til slottet. Bygget til den 26. januar uden sne med fugtige grønne kobbertage, overskyede vinterhimle, nøgne træer, vintergæster, svaner i voldgraven og Dannebrog i dagtimerne."
   },
   {
    "date": "2026-12-31",
    "img": "img/rosenborg2-vinter-09.webp",
-   "en": "Rosenborg Slot Winter (snow) 1.0 is ready to download — the fifth place to ship at full 5K. Built for 26 January across the moat toward the red-brick Dutch Renaissance castle and its green copper spires, with photographed winter skies, bare trees, winter visitors, swans on the moat and Dannebrog flying during daylight hours.",
-   "da": "Rosenborg Slot Vinter (sne) 1.0 er klar til download — det femte sted i fuld 5K. Bygget til den 26. januar over voldgraven mod det røde renæssanceslot med grønne kobberspir, fotograferede vinterhimle, nøgne træer, vintergæster, svaner i voldgraven og Dannebrog i dagtimerne."
+   "en": "Rosenborg Slot Winter (snow) 1.0 is ready to download. It is the fifth place to ship at full 5K. Built for 26 January across the moat toward the red-brick Dutch Renaissance castle and its green copper spires, with photographed winter skies, bare trees, winter visitors, swans on the moat and Dannebrog flying during daylight hours.",
+   "da": "Rosenborg Slot Vinter (sne) 1.0 er klar til download. Det er det femte sted i fuld 5K. Bygget til den 26. januar over voldgraven mod det røde renæssanceslot med grønne kobberspir, fotograferede vinterhimle, nøgne træer, vintergæster, svaner i voldgraven og Dannebrog i dagtimerne."
   },
   {
    "date": "2026-12-31",
-   "en": "Operaen Winter (overcast) 1.0 is ready to download — completing both winter editions for the Copenhagen Opera House at Holmen. Built for 26 January under grey Danish winter skies with snow removed, damp granite paving, bare trees, warm roof uplighting and harbour reflections.",
-   "da": "Operaen Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver for Operaen på Holmen færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige granitfliser, nøgne træer, varmt lys under taget og spejlinger i havnen.",
+   "en": "Operaen Winter (overcast) 1.0 is ready to download, completing both winter editions for the Copenhagen Opera House at Holmen. Built for 26 January under grey Danish winter skies with snow removed, damp granite paving, bare trees, warm roof uplighting and harbour reflections.",
+   "da": "Operaen Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver for Operaen på Holmen færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige granitfliser, nøgne træer, varmt lys under taget og spejlinger i havnen.",
    "img": "img/opera2-vinter_graa-09.webp"
   },
   {
    "date": "2026-12-31",
-   "en": "Operaen Winter (snow) 1.0 is ready to download — the fourth place to ship at full 5K. Built for 26 January at Holmen looking across the snow-covered waterfront plaza toward the Copenhagen Opera House, with photographed winter skies, bare trees, warm auditorium lighting, wooden ships and the harbour bus.",
-   "da": "Operaen Vinter (sne) 1.0 er klar til download — det fjerde sted i fuld 5K. Bygget til den 26. januar på Holmen over den snedækkede forplads mod Operaen med fotograferede vinterhimle, nøgne træer, varmt lys under taget, træskibe og havnebussen.",
+   "en": "Operaen Winter (snow) 1.0 is ready to download. It is the fourth place to ship at full 5K. Built for 26 January at Holmen looking across the snow-covered waterfront plaza toward the Copenhagen Opera House, with photographed winter skies, bare trees, warm auditorium lighting, wooden ships and the harbour bus.",
+   "da": "Operaen Vinter (sne) 1.0 er klar til download. Det er det fjerde sted i fuld 5K. Bygget til den 26. januar på Holmen over den snedækkede forplads mod Operaen med fotograferede vinterhimle, nøgne træer, varmt lys under taget, træskibe og havnebussen.",
    "img": "img/opera2-vinter-09.webp"
   },
   {
    "date": "2026-12-31",
-   "en": "Søerne Winter (overcast) 1.0 is ready to download — completing both winter editions for Dronning Louises Bro and Peblinge Sø. Built for 26 January under grey Danish winter skies with snow removed, damp stone and asphalt, cyclists, pedestrians and lake reflections.",
-   "da": "Søerne Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver for Dronning Louises Bro og Peblinge Sø færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige sten og asfalt, cyklister, fodgængere og spejlinger i søen.",
+   "en": "Søerne Winter (overcast) 1.0 is ready to download, completing both winter editions for Dronning Louises Bro and Peblinge Sø. Built for 26 January under grey Danish winter skies with snow removed, damp stone and asphalt, cyclists, pedestrians and lake reflections.",
+   "da": "Søerne Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver for Dronning Louises Bro og Peblinge Sø færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige sten og asfalt, cyklister, fodgængere og spejlinger i søen.",
    "img": "img/soerne2-vinter_graa-09.webp"
   },
   {
    "date": "2026-12-31",
-   "en": "Søerne Winter (snow) 1.0 is ready to download — the third place to ship at full 5K. Built for 26 January along Dronning Louises Bro looking toward Søtorvet with photographed skies, cleared bridge lanes and snowbanks, cyclists, parked cargo bikes and reflections in Peblinge Sø.",
-   "da": "Søerne Vinter (sne) 1.0 er klar til download — det tredje sted i fuld 5K. Bygget til den 26. januar langs Dronning Louises Bro mod Søtorvet med fotograferede himle, ryddede baner og snevolde, cyklister, parkerede ladcykler og spejlinger i Peblinge Sø.",
+   "en": "Søerne Winter (snow) 1.0 is ready to download. It is the third place to ship at full 5K. Built for 26 January along Dronning Louises Bro looking toward Søtorvet with photographed skies, cleared bridge lanes and snowbanks, cyclists, parked cargo bikes and reflections in Peblinge Sø.",
+   "da": "Søerne Vinter (sne) 1.0 er klar til download. Det er det tredje sted i fuld 5K. Bygget til den 26. januar langs Dronning Louises Bro mod Søtorvet med fotograferede himle, ryddede baner og snevolde, cyklister, parkerede ladcykler og spejlinger i Peblinge Sø.",
    "img": "img/soerne2-vinter-09.webp"
   },
   {
    "date": "2026-12-31",
-   "en": "Christianshavn Winter (overcast) 1.0 is ready to download — completing both winter editions for Christianshavn. Built for 26 January under grey Danish winter skies with snow removed, damp winter cobbles, bare trees and canal reflections.",
-   "da": "Christianshavn Vinter (gråvejr) 1.0 er klar til download — dermed er begge vinterudgaver for Christianshavn færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige brosten, nøgne træer og spejlinger i kanalen.",
+   "en": "Christianshavn Winter (overcast) 1.0 is ready to download, completing both winter editions for Christianshavn. Built for 26 January under grey Danish winter skies with snow removed, damp winter cobbles, bare trees and canal reflections.",
+   "da": "Christianshavn Vinter (gråvejr) 1.0 er klar til download. Dermed er begge vinterudgaver for Christianshavn færdige. Bygget til den 26. januar under dansk gråvejrshimmel uden sne, med fugtige brosten, nøgne træer og spejlinger i kanalen.",
    "img": "img/christianshavn2-vinter_graa-09.webp"
   },
   {
    "date": "2026-12-31",
-   "en": "Christianshavn Winter (snow) 1.0 is ready to download — the second place to ship at full 5K. Built for 26 January along Christianshavns Kanal looking toward Vor Frelsers Kirke with photographed skies, snow on roofs and boats, bare winter trees and canal reflections.",
-   "da": "Christianshavn Vinter (sne) 1.0 er klar til download — det andet sted i fuld 5K. Bygget til den 26. januar langs Christianshavns Kanal med udsigt mod Vor Frelsers Kirke, fotograferede himle, sne på tage og både, nøgne vintertræer og spejlinger i kanalen.",
+   "en": "Christianshavn Winter (snow) 1.0 is ready to download. It is the second place to ship at full 5K. Built for 26 January along Christianshavns Kanal looking toward Vor Frelsers Kirke with photographed skies, snow on roofs and boats, bare winter trees and canal reflections.",
+   "da": "Christianshavn Vinter (sne) 1.0 er klar til download. Det er det andet sted i fuld 5K. Bygget til den 26. januar langs Christianshavns Kanal med udsigt mod Vor Frelsers Kirke, fotograferede himle, sne på tage og både, nøgne vintertræer og spejlinger i kanalen.",
    "img": "img/christianshavn2-vinter-09.webp"
   },
   {
@@ -8574,8 +8880,8 @@
    "da": "Vinteren er nu helt færdig for alle femten steder i København og Aarhus: Nyhavn er færdig i alle syv udgaver, og hvert af de øvrige steder kan nu hentes i både Vinter (sne) og Vinter (gråvejr) i fuld 5K."
   },
   {
-   "en": "Spring has started: Christianshavn is ready. Søerne, the Opera House and Rosenborg come next, then the other places, followed by summer and autumn.",
-   "da": "Foråret er i gang: Christianshavn er klar. Søerne, Operaen og Rosenborg kommer nu, derefter de andre steder, og så sommer og efterår."
+   "en": "Spring is ready for Christianshavn, Søerne, the Opera House and Rosenborg. The other places come next, followed by summer and autumn.",
+   "da": "Christianshavn, Søerne, Operaen og Rosenborg kan nu hentes i forårsudgaver. De andre steder kommer nu, og derefter sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",

@@ -4744,6 +4744,105 @@
      "mb": 65,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Langelinie-Vinter-Graavejr.heic"
     },
+    "foraar": {
+     "frames": [
+      [
+       "img/langelinie2-foraar-00.webp",
+       "night",
+       "img/langelinie2-foraar-00-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-01.webp",
+       "night",
+       "img/langelinie2-foraar-01-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-02.webp",
+       "night",
+       "img/langelinie2-foraar-02-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-03.webp",
+       "dawn",
+       "img/langelinie2-foraar-03-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-04.webp",
+       "dawn",
+       "img/langelinie2-foraar-04-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-05.webp",
+       "sunrise",
+       "img/langelinie2-foraar-05-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-06.webp",
+       "sunrise",
+       "img/langelinie2-foraar-06-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-07.webp",
+       "morning",
+       "img/langelinie2-foraar-07-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-08.webp",
+       "morning",
+       "img/langelinie2-foraar-08-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-09.webp",
+       "midday",
+       "img/langelinie2-foraar-09-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-10.webp",
+       "afternoon",
+       "img/langelinie2-foraar-10-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-11.webp",
+       "afternoon",
+       "img/langelinie2-foraar-11-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-12.webp",
+       "sunset",
+       "img/langelinie2-foraar-12-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-13.webp",
+       "sunset",
+       "img/langelinie2-foraar-13-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-14.webp",
+       "dusk",
+       "img/langelinie2-foraar-14-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-15.webp",
+       "dusk",
+       "img/langelinie2-foraar-15-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-16.webp",
+       "night",
+       "img/langelinie2-foraar-16-s.webp"
+      ],
+      [
+       "img/langelinie2-foraar-17.webp",
+       "night",
+       "img/langelinie2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 68,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Langelinie-Foraar.heic"
+    },
     "n": {
      "frames": [
       [
@@ -5032,7 +5131,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -5279,6 +5379,105 @@
      "date": "2027-01-01",
      "mb": 59,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-CopenHill-Vinter-Graavejr.heic"
+    },
+    "foraar": {
+     "frames": [
+      [
+       "img/copenhill2-foraar-00.webp",
+       "night",
+       "img/copenhill2-foraar-00-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-01.webp",
+       "night",
+       "img/copenhill2-foraar-01-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-02.webp",
+       "night",
+       "img/copenhill2-foraar-02-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-03.webp",
+       "dawn",
+       "img/copenhill2-foraar-03-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-04.webp",
+       "dawn",
+       "img/copenhill2-foraar-04-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-05.webp",
+       "sunrise",
+       "img/copenhill2-foraar-05-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-06.webp",
+       "sunrise",
+       "img/copenhill2-foraar-06-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-07.webp",
+       "morning",
+       "img/copenhill2-foraar-07-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-08.webp",
+       "morning",
+       "img/copenhill2-foraar-08-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-09.webp",
+       "midday",
+       "img/copenhill2-foraar-09-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-10.webp",
+       "afternoon",
+       "img/copenhill2-foraar-10-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-11.webp",
+       "afternoon",
+       "img/copenhill2-foraar-11-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-12.webp",
+       "sunset",
+       "img/copenhill2-foraar-12-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-13.webp",
+       "sunset",
+       "img/copenhill2-foraar-13-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-14.webp",
+       "dusk",
+       "img/copenhill2-foraar-14-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-15.webp",
+       "dusk",
+       "img/copenhill2-foraar-15-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-16.webp",
+       "night",
+       "img/copenhill2-foraar-16-s.webp"
+      ],
+      [
+       "img/copenhill2-foraar-17.webp",
+       "night",
+       "img/copenhill2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 63,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-CopenHill-Foraar.heic"
     },
     "n": {
      "frames": [
@@ -5568,7 +5767,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -8791,6 +8991,12 @@
  "log": [
   {
    "date": "2027-01-02",
+   "img": "img/langelinie2-foraar-09.webp",
+   "en": "Langelinie and CopenHill are now available to download as spring wallpapers, set on 25 April. At CopenHill, dark hill shapes from one of the sky photos showed up beside the building in the evening, so I removed them from three pictures.",
+   "da": "Langelinie og CopenHill kan nu hentes i forårsudgaver, der viser den 25. april. Ved CopenHill dukkede mørke bakkeformer fra et af himmelfotoene op ved siden af bygningen om aftenen, så jeg fjernede dem fra tre billeder."
+  },
+  {
+   "date": "2027-01-02",
    "img": "img/amalien2-foraar-09.webp",
    "en": "The view over the city from above and Amalienborg are now available to download as spring wallpapers. The scenes are set on 25 April. On the view from above, a dark mountain ridge from one of the sky photos hung over the city in the evening, so I painted it out of three pictures.",
    "da": "Udsigten over byen fra luften og Amalienborg kan nu hentes i forårsudgaver. Motiverne viser den 25. april. På luftbilledet hang en mørk bjergkam fra et af himmelfotoene over byen om aftenen, så jeg fjernede den fra tre billeder."
@@ -9086,8 +9292,8 @@
    "da": "Vinteren er nu helt færdig for alle femten steder i København og Aarhus: Nyhavn er færdig i alle syv udgaver, og hvert af de øvrige steder kan nu hentes i både Vinter (sne) og Vinter (gråvejr) i fuld 5K."
   },
   {
-   "en": "Seven of the fifteen places are now ready in spring. The other eight come next, followed by summer and autumn.",
-   "da": "Syv af de femten steder kan nu hentes i forårsudgaver. De otte andre kommer nu, og derefter sommer og efterår."
+   "en": "Nine of the fifteen places are now ready in spring. The other six come next, followed by summer and autumn.",
+   "da": "Ni af de femten steder kan nu hentes i forårsudgaver. De seks andre kommer nu, og derefter sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",

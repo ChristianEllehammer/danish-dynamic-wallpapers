@@ -3472,6 +3472,105 @@
      "mb": 64,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Indre-By-Vinter-Graavejr.heic"
     },
+    "foraar": {
+     "frames": [
+      [
+       "img/aerial2-foraar-00.webp",
+       "night",
+       "img/aerial2-foraar-00-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-01.webp",
+       "night",
+       "img/aerial2-foraar-01-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-02.webp",
+       "night",
+       "img/aerial2-foraar-02-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-03.webp",
+       "dawn",
+       "img/aerial2-foraar-03-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-04.webp",
+       "dawn",
+       "img/aerial2-foraar-04-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-05.webp",
+       "sunrise",
+       "img/aerial2-foraar-05-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-06.webp",
+       "sunrise",
+       "img/aerial2-foraar-06-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-07.webp",
+       "morning",
+       "img/aerial2-foraar-07-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-08.webp",
+       "morning",
+       "img/aerial2-foraar-08-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-09.webp",
+       "midday",
+       "img/aerial2-foraar-09-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-10.webp",
+       "afternoon",
+       "img/aerial2-foraar-10-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-11.webp",
+       "afternoon",
+       "img/aerial2-foraar-11-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-12.webp",
+       "sunset",
+       "img/aerial2-foraar-12-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-13.webp",
+       "sunset",
+       "img/aerial2-foraar-13-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-14.webp",
+       "dusk",
+       "img/aerial2-foraar-14-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-15.webp",
+       "dusk",
+       "img/aerial2-foraar-15-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-16.webp",
+       "night",
+       "img/aerial2-foraar-16-s.webp"
+      ],
+      [
+       "img/aerial2-foraar-17.webp",
+       "night",
+       "img/aerial2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 66,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Indre-By-Foraar.heic"
+    },
     "n": {
      "frames": [
       [
@@ -3760,7 +3859,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -4007,6 +4107,105 @@
      "date": "2026-12-31",
      "mb": 53,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Amalienborg-Vinter-Graavejr.heic"
+    },
+    "foraar": {
+     "frames": [
+      [
+       "img/amalien2-foraar-00.webp",
+       "night",
+       "img/amalien2-foraar-00-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-01.webp",
+       "night",
+       "img/amalien2-foraar-01-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-02.webp",
+       "night",
+       "img/amalien2-foraar-02-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-03.webp",
+       "dawn",
+       "img/amalien2-foraar-03-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-04.webp",
+       "dawn",
+       "img/amalien2-foraar-04-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-05.webp",
+       "sunrise",
+       "img/amalien2-foraar-05-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-06.webp",
+       "sunrise",
+       "img/amalien2-foraar-06-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-07.webp",
+       "morning",
+       "img/amalien2-foraar-07-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-08.webp",
+       "morning",
+       "img/amalien2-foraar-08-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-09.webp",
+       "midday",
+       "img/amalien2-foraar-09-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-10.webp",
+       "afternoon",
+       "img/amalien2-foraar-10-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-11.webp",
+       "afternoon",
+       "img/amalien2-foraar-11-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-12.webp",
+       "sunset",
+       "img/amalien2-foraar-12-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-13.webp",
+       "sunset",
+       "img/amalien2-foraar-13-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-14.webp",
+       "dusk",
+       "img/amalien2-foraar-14-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-15.webp",
+       "dusk",
+       "img/amalien2-foraar-15-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-16.webp",
+       "night",
+       "img/amalien2-foraar-16-s.webp"
+      ],
+      [
+       "img/amalien2-foraar-17.webp",
+       "night",
+       "img/amalien2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 54,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Amalienborg-Foraar.heic"
     },
     "n": {
      "frames": [
@@ -4296,7 +4495,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -8591,6 +8791,12 @@
  "log": [
   {
    "date": "2027-01-02",
+   "img": "img/amalien2-foraar-09.webp",
+   "en": "The view over the city from above and Amalienborg are now available to download as spring wallpapers. The scenes are set on 25 April. On the view from above, a dark mountain ridge from one of the sky photos hung over the city in the evening, so I painted it out of three pictures.",
+   "da": "Udsigten over byen fra luften og Amalienborg kan nu hentes i forårsudgaver. Motiverne viser den 25. april. På luftbilledet hang en mørk bjergkam fra et af himmelfotoene over byen om aftenen, så jeg fjernede den fra tre billeder."
+  },
+  {
+   "date": "2027-01-02",
    "img": "img/rosenborg2-foraar-09.webp",
    "en": "The spring editions of Søerne, the Opera House and Rosenborg are now available to download. The scenes are set on 25 April. Spring reuses the winter figures without their hats, and some of them turned out to have no hair underneath. I swapped those figures for others and had the pictures made again.",
    "da": "Søerne, Operaen og Rosenborg kan nu hentes i forårsudgaven. Motiverne viser den 25. april. Foråret genbruger vinterfigurerne uden hue, og nogle af dem viste sig ikke at have hår under den. Jeg skiftede de figurer ud med andre og fik billederne lavet igen."
@@ -8880,8 +9086,8 @@
    "da": "Vinteren er nu helt færdig for alle femten steder i København og Aarhus: Nyhavn er færdig i alle syv udgaver, og hvert af de øvrige steder kan nu hentes i både Vinter (sne) og Vinter (gråvejr) i fuld 5K."
   },
   {
-   "en": "Spring is ready for Christianshavn, Søerne, the Opera House and Rosenborg. The other places come next, followed by summer and autumn.",
-   "da": "Christianshavn, Søerne, Operaen og Rosenborg kan nu hentes i forårsudgaver. De andre steder kommer nu, og derefter sommer og efterår."
+   "en": "Seven of the fifteen places are now ready in spring. The other eight come next, followed by summer and autumn.",
+   "da": "Syv af de femten steder kan nu hentes i forårsudgaver. De otte andre kommer nu, og derefter sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",

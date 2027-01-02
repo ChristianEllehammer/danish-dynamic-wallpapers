@@ -1604,6 +1604,105 @@
       ]
      ]
     },
+    "foraar": {
+     "frames": [
+      [
+       "img/soerne2-foraar-00.webp",
+       "night",
+       "img/soerne2-foraar-00-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-01.webp",
+       "night",
+       "img/soerne2-foraar-01-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-02.webp",
+       "night",
+       "img/soerne2-foraar-02-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-03.webp",
+       "dawn",
+       "img/soerne2-foraar-03-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-04.webp",
+       "dawn",
+       "img/soerne2-foraar-04-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-05.webp",
+       "sunrise",
+       "img/soerne2-foraar-05-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-06.webp",
+       "sunrise",
+       "img/soerne2-foraar-06-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-07.webp",
+       "morning",
+       "img/soerne2-foraar-07-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-08.webp",
+       "morning",
+       "img/soerne2-foraar-08-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-09.webp",
+       "midday",
+       "img/soerne2-foraar-09-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-10.webp",
+       "afternoon",
+       "img/soerne2-foraar-10-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-11.webp",
+       "afternoon",
+       "img/soerne2-foraar-11-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-12.webp",
+       "sunset",
+       "img/soerne2-foraar-12-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-13.webp",
+       "sunset",
+       "img/soerne2-foraar-13-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-14.webp",
+       "dusk",
+       "img/soerne2-foraar-14-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-15.webp",
+       "dusk",
+       "img/soerne2-foraar-15-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-16.webp",
+       "night",
+       "img/soerne2-foraar-16-s.webp"
+      ],
+      [
+       "img/soerne2-foraar-17.webp",
+       "night",
+       "img/soerne2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 61,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Soerne-Foraar.heic"
+    },
     "n": {
      "frames": [
       [
@@ -1892,7 +1991,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -2099,6 +2199,105 @@
        "img/opera2-vinter_graa-17-s.webp"
       ]
      ]
+    },
+    "foraar": {
+     "frames": [
+      [
+       "img/opera2-foraar-00.webp",
+       "night",
+       "img/opera2-foraar-00-s.webp"
+      ],
+      [
+       "img/opera2-foraar-01.webp",
+       "night",
+       "img/opera2-foraar-01-s.webp"
+      ],
+      [
+       "img/opera2-foraar-02.webp",
+       "night",
+       "img/opera2-foraar-02-s.webp"
+      ],
+      [
+       "img/opera2-foraar-03.webp",
+       "dawn",
+       "img/opera2-foraar-03-s.webp"
+      ],
+      [
+       "img/opera2-foraar-04.webp",
+       "dawn",
+       "img/opera2-foraar-04-s.webp"
+      ],
+      [
+       "img/opera2-foraar-05.webp",
+       "sunrise",
+       "img/opera2-foraar-05-s.webp"
+      ],
+      [
+       "img/opera2-foraar-06.webp",
+       "sunrise",
+       "img/opera2-foraar-06-s.webp"
+      ],
+      [
+       "img/opera2-foraar-07.webp",
+       "morning",
+       "img/opera2-foraar-07-s.webp"
+      ],
+      [
+       "img/opera2-foraar-08.webp",
+       "morning",
+       "img/opera2-foraar-08-s.webp"
+      ],
+      [
+       "img/opera2-foraar-09.webp",
+       "midday",
+       "img/opera2-foraar-09-s.webp"
+      ],
+      [
+       "img/opera2-foraar-10.webp",
+       "afternoon",
+       "img/opera2-foraar-10-s.webp"
+      ],
+      [
+       "img/opera2-foraar-11.webp",
+       "afternoon",
+       "img/opera2-foraar-11-s.webp"
+      ],
+      [
+       "img/opera2-foraar-12.webp",
+       "sunset",
+       "img/opera2-foraar-12-s.webp"
+      ],
+      [
+       "img/opera2-foraar-13.webp",
+       "sunset",
+       "img/opera2-foraar-13-s.webp"
+      ],
+      [
+       "img/opera2-foraar-14.webp",
+       "dusk",
+       "img/opera2-foraar-14-s.webp"
+      ],
+      [
+       "img/opera2-foraar-15.webp",
+       "dusk",
+       "img/opera2-foraar-15-s.webp"
+      ],
+      [
+       "img/opera2-foraar-16.webp",
+       "night",
+       "img/opera2-foraar-16-s.webp"
+      ],
+      [
+       "img/opera2-foraar-17.webp",
+       "night",
+       "img/opera2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 60,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Operaen-Foraar.heic"
     },
     "n": {
      "frames": [
@@ -2388,7 +2587,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -2635,6 +2835,105 @@
      "date": "2026-12-31",
      "mb": 66,
      "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Rosenborg-Vinter-Graavejr.heic"
+    },
+    "foraar": {
+     "frames": [
+      [
+       "img/rosenborg2-foraar-00.webp",
+       "night",
+       "img/rosenborg2-foraar-00-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-01.webp",
+       "night",
+       "img/rosenborg2-foraar-01-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-02.webp",
+       "night",
+       "img/rosenborg2-foraar-02-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-03.webp",
+       "dawn",
+       "img/rosenborg2-foraar-03-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-04.webp",
+       "dawn",
+       "img/rosenborg2-foraar-04-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-05.webp",
+       "sunrise",
+       "img/rosenborg2-foraar-05-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-06.webp",
+       "sunrise",
+       "img/rosenborg2-foraar-06-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-07.webp",
+       "morning",
+       "img/rosenborg2-foraar-07-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-08.webp",
+       "morning",
+       "img/rosenborg2-foraar-08-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-09.webp",
+       "midday",
+       "img/rosenborg2-foraar-09-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-10.webp",
+       "afternoon",
+       "img/rosenborg2-foraar-10-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-11.webp",
+       "afternoon",
+       "img/rosenborg2-foraar-11-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-12.webp",
+       "sunset",
+       "img/rosenborg2-foraar-12-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-13.webp",
+       "sunset",
+       "img/rosenborg2-foraar-13-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-14.webp",
+       "dusk",
+       "img/rosenborg2-foraar-14-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-15.webp",
+       "dusk",
+       "img/rosenborg2-foraar-15-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-16.webp",
+       "night",
+       "img/rosenborg2-foraar-16-s.webp"
+      ],
+      [
+       "img/rosenborg2-foraar-17.webp",
+       "night",
+       "img/rosenborg2-foraar-17-s.webp"
+      ]
+     ],
+     "start": 9,
+     "version": "1.0",
+     "date": "2027-01-02",
+     "mb": 67,
+     "download": "https://github.com/ChristianEllehammer/danish-dynamic-wallpapers/releases/download/wallpapers/Koebenhavn-Rosenborg-Foraar.heic"
     },
     "n": {
      "frames": [
@@ -2924,7 +3223,8 @@
    },
    "ready": [
     "vinter",
-    "vinter_graa"
+    "vinter_graa",
+    "foraar"
    ]
   },
   {
@@ -8291,6 +8591,12 @@
  "log": [
   {
    "date": "2027-01-02",
+   "img": "img/rosenborg2-foraar-09.webp",
+   "en": "Søerne, the Opera House and Rosenborg can now be downloaded in spring, set on 25 April. Spring reuses the winter figures without their hats, and some of them turned out to have no hair underneath. I swapped those figures for others and had the pictures made again.",
+   "da": "Søerne, Operaen og Rosenborg kan nu hentes i forårsudgaven. Motiverne viser den 25. april. Foråret genbruger vinterfigurerne uden hue, og nogle af dem viste sig ikke at have hår under den. Jeg skiftede de figurer ud med andre og fik billederne lavet igen."
+  },
+  {
+   "date": "2027-01-02",
    "img": "img/christianshavn2-foraar-11.webp",
    "en": "Christianshavn in spring can now be downloaded. It is set on 25 April, with trees coming into leaf, tulips on the quay and people sitting by the water. In the first version, a sky photo put a hill with trees on the horizon, so I had the morning pictures made again with a clean sky.",
    "da": "Christianshavn i forårsudgaven kan nu hentes. Motivet viser Christianshavn den 25. april med nyudsprungne træer, tulipaner på kajen og folk, der sidder ved vandet. I den første udgave gav himmelfotoet en bakke med træer i horisonten, så jeg fik morgenbillederne lavet om med en ren himmel."
@@ -8574,8 +8880,8 @@
    "da": "Vinteren er nu helt færdig for alle femten steder i København og Aarhus: Nyhavn er færdig i alle syv udgaver, og hvert af de øvrige steder kan nu hentes i både Vinter (sne) og Vinter (gråvejr) i fuld 5K."
   },
   {
-   "en": "Spring has started: Christianshavn is ready. Søerne, the Opera House and Rosenborg come next, then the other places, followed by summer and autumn.",
-   "da": "Foråret er i gang: Christianshavn er klar. Søerne, Operaen og Rosenborg kommer nu, derefter de andre steder, og så sommer og efterår."
+   "en": "Spring is ready for Christianshavn, Søerne, the Opera House and Rosenborg. The other places come next, followed by summer and autumn.",
+   "da": "Foråret er klar for Christianshavn, Søerne, Operaen og Rosenborg. De andre steder kommer nu, og derefter sommer og efterår."
   },
   {
    "en": "Animated 3D screen savers come last, once the wallpapers are done.",
